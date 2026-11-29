@@ -38,3 +38,25 @@ html:not(.motion) .stage{height:auto;min-height:100svh;padding-top:75svh}html:no
 .editorial h2{font-weight:300;line-height:1.24;letter-spacing:-.045em}
 .editorial h2 span{margin-left:.28em}
 @media(max-width:759px){.editorial h2{font-size:clamp(35px,9.7vw,42px)}}
+
+/* P72 R8.1: a photographic cover, not a blurred replica of the photograph. */
+:root{--paper:#f4e8dd;--ink:#302b27}
+.photograph::after{inset:0;background:linear-gradient(180deg,rgba(22,19,18,.43),rgba(22,19,18,.13) 22%,transparent 43%);filter:none;mask-image:none;-webkit-mask-image:none}
+.editorial p{color:#61544b}
+.cover-journal-direct{position:absolute;z-index:6;top:max(18px,env(safe-area-inset-top));right:var(--edge);display:inline-flex;align-items:center;gap:12px;min-height:44px;padding:0 12px;font-size:13px;color:#fff7ed;background:rgba(29,25,23,.72);border:1px solid rgba(255,247,237,.45);border-radius:2px}
+.cover-journal-direct:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.opening{min-height:44px;padding:0 0 0 12px;bottom:max(12px,env(safe-area-inset-bottom));color:#302b27}
+.opening span:first-child{display:inline;font-size:12px;letter-spacing:0}
+@media(min-width:760px) and (min-aspect-ratio:1/1){
+ .cover-journal-direct{color:#302b27;background:transparent;border-color:#ad9988;right:4.5%}
+ .editorial h2{font-size:clamp(44px,5vw,76px)}
+}
+@media(max-width:759px){
+ .cover-journal-direct{right:18px;top:max(12px,env(safe-area-inset-top))}
+ .opening{right:20px}
+}
+@media(max-height:680px) and (max-width:759px){.opening span:first-child{display:none}}
+@media(prefers-reduced-motion:reduce){.cover-journal-direct{position:absolute}}
+
+@media(max-width:759px){.cover-open .cover-journal-direct{color:#302b27;background:transparent;border-color:#ad9988}}
+@media(max-width:759px) and (max-height:679px){.editorial h2{font-size:clamp(29px,9vw,36px)}.editorial p{margin-top:12px;line-height:1.7}}

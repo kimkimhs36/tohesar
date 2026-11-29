@@ -64,3 +64,14 @@
   .home-feature[data-reading-feature] .home-reading-status{margin-top:18px;font-size:12px}
   .home-feature[data-reading-feature] .home-reading-meter{width:100%;max-width:340px}
 }
+
+/* Warm paper continues the cinematic cover; preserve all original artwork.
+   Explicit scope takes precedence over the later discovery025 stylesheet. */
+.journal-flow .home-editorial{--home-ink:#302b27;--home-muted:#61544b;--home-rule:#cbbeb0;background:#f6f0e7;color:var(--home-ink)}
+.journal-flow .home-editorial .home-intro{padding-top:clamp(42px,6vw,88px);padding-bottom:clamp(42px,6vw,88px)}
+.journal-flow .home-editorial .home-pair{background:#f4ece3}
+.journal-flow .home-editorial .home-close{background:#eee0d2}
+.journal-flow .home-editorial .home-pair article>p:not(.home-kicker){color:var(--home-muted)}
+.home-intro::before,.home-intro::after,.home-close::before,.home-close::after{opacity:.16}
+.home-intro>a,.home-link{min-height:44px;display:inline-flex;align-items:center}
+.home-editorial a:focus-visible{outline-color:#715a46}

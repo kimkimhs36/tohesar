@@ -10,16 +10,17 @@
   function measure(){
     root.classList.toggle('motion',!reduced.matches);
     if(reduced.matches){
+      stage.classList.remove('cover-open');
       [photo,word,editorial,meta,copy,signature,cue,nav,stage].forEach(el=>el.removeAttribute('style'));
       return;
     }
     const w=stage.clientWidth,h=stage.clientHeight,wide=w>=760&&w>h;
     const edge=parseFloat(getComputedStyle(root).getPropertyValue('--edge'));
     // Height is capped by image width: the complete car stays inside even on tall phones.
-    const startH=wide?h:Math.min(h*.735,w*1.60);
+    const startH=wide?h:Math.min(h*(h<680?.67:.735),w*1.60);
     const endW=wide?w*.56:w-edge*2;
-    const endH=wide?Math.min(h*.84,endW*1.28):Math.min(h*.465,endW*1.16);
-    g={w,h,wide,edge,startH,endW,endH,endY:wide?h*.08:86,distance:sequence.offsetHeight-h};paint();
+    const endH=wide?Math.min(h*.84,endW*1.28):Math.min(h*(h<680?.39:.465),endW*1.16);
+    g={w,h,wide,edge,startH,endW,endH,endY:wide?h*.08:h<680?72:86,distance:sequence.offsetHeight-h};paint();
   }
   function paint(){
     queued=false;if(!g||reduced.matches)return;
@@ -29,6 +30,7 @@
     const y=mix(0,g.endY,frame),height=mix(g.startH,g.endH,frame);
     Object.assign(photo.style,{left:`${mix(0,g.wide?g.w*.05:g.edge,frame)}px`,top:`${y}px`,width:`${mix(g.wide?g.w*.60:g.w,g.endW,frame)}px`,height:`${height}px`});
     stage.style.setProperty('--cover-blur-opacity', 1-release);
+    stage.classList.toggle('cover-open',frame>.55);
     word.style.opacity=1-release;word.style.transform=`translateY(${-26*release}px)`;
     word.style.visibility=p>=.29?'hidden':'visible';
     editorial.style.top=g.wide?`${mix(g.h*.45,g.h*.34,frame)}px`:`${y+height+mix(24,27,frame)}px`;
@@ -38,7 +40,7 @@
     signature.style.opacity=phase(p,.62,.83);signature.style.visibility=p>.62?'visible':'hidden';
     cue.style.opacity=1-phase(p,0,.15);cue.style.visibility=p>.15?'hidden':'visible';
     const navT=g.wide?1:phase(p,.12,.49);nav.style.color=`rgb(${mix(241,51,navT)} ${mix(228,46,navT)} ${mix(223,59,navT)})`;
-    stage.style.background=`rgb(${mix(214,232,frame)} ${mix(202,223,frame)} ${mix(210,225,frame)})`;
+    stage.style.background=`rgb(${mix(244,246,frame)} ${mix(232,240,frame)} ${mix(221,231,frame)})`;
   }
   function schedule(){if(!queued){queued=true;requestAnimationFrame(paint)}}
   document.querySelectorAll('a[href="#journal"]').forEach(a=>a.addEventListener('click',e=>{if(reduced.matches)return;e.preventDefault();scrollTo({top:sequence.offsetTop+g.distance,behavior:'smooth'})}));
