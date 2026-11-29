@@ -250,3 +250,60 @@ body:has(.city-nav .journal-index[open])::before{background:rgba(36,32,44,.13)}
 @media(max-width:370px){
   body .city-nav:has(.journal-index)>a:first-child{width:103px!important}
 }
+
+/* P72 R8 — shared navigation, isolated from article art direction. */
+:root{--thz-shell-paper:#f6efe7;--thz-shell-ink:#392f2b;--thz-shell-rule:#d8c9bc}
+body .journal-index.thz-menu-ready[open]>nav{
+  background:#f8f1e9!important;
+  padding-block:min(24px,calc(var(--thz-menu-height,300px)*.065)) min(26px,calc(var(--thz-menu-height,300px)*.065))!important;
+  padding-bottom:min(calc(26px + env(safe-area-inset-bottom,0px)),calc(var(--thz-menu-height,300px)*.12))!important;
+  box-shadow:0 12px 32px rgba(61,43,33,.10)!important;
+}
+body .journal-index.thz-menu-ready[open]>nav>a{
+  gap:12px;min-height:62px;padding-block:8px;
+  border-bottom-color:#d8c9bc;
+}
+body .journal-index.thz-menu-ready[open]>nav>a>strong{
+  font-size:clamp(19px,2vw,23px);font-weight:400;
+  white-space:normal;word-break:keep-all;overflow-wrap:anywhere;min-width:0;
+}
+body .journal-index.thz-menu-ready[open]>nav>a>strong::before{
+  color:#796b61;font-size:11px;width:27px;
+}
+body .journal-index.thz-menu-ready[open]>nav small{
+  color:#62534b;font-size:12px;line-height:1.55;
+  max-width:43%;flex:0 1 43%;overflow-wrap:anywhere;
+}
+body .journal-index.thz-menu-ready[open]>nav>a[aria-current]{color:#765343}
+body .journal-index.thz-menu-ready[open]>nav>a[aria-current] strong::after{
+  color:#765343;font-size:11px;white-space:nowrap;
+}
+body .journal-index.thz-menu-ready[open]>nav>a:focus-visible{
+  outline:2px solid #765343;outline-offset:-2px;
+}
+body .journal-index.thz-menu-ready[open]>nav>.index-cover{
+  font-size:13px;min-height:44px;border:0;margin-top:4px;
+}
+body :is(.site-header,.owner-header,.article-bar,.es-header,.city-nav):has(.journal-index) .site-shortcuts a{
+  display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;
+  font-size:13px;color:var(--thz-shell-ink);
+}
+@media(max-width:700px){
+  body .journal-index.thz-menu-ready[open]>nav{box-shadow:none!important}
+  body :is(.site-header,.owner-header,.article-bar,.es-header,.city-nav):has(.journal-index) .site-shortcuts a{font-size:11px}
+}
+@media(max-width:360px){
+  body .journal-index.thz-menu-ready[open]>nav>a{gap:8px}
+  body .journal-index.thz-menu-ready[open]>nav>a>strong{font-size:18px}
+  body .journal-index.thz-menu-ready[open]>nav>a>strong::before{width:24px}
+  body .journal-index.thz-menu-ready[open]>nav small{font-size:11px}
+}
+@media(max-height:500px){
+  body .journal-index.thz-menu-ready[open]>nav>a{min-height:48px;padding-block:5px}
+  body .journal-index.thz-menu-ready[open]>nav>.index-cover{min-height:44px}
+}
+/* Keep sticky header in the viewport when the document is locked. A body
+   overflow:hidden creates a scroll container that can displace sticky chrome. */
+@supports (overflow:clip){
+  body.thz-menu-open{overflow:clip!important}
+}
