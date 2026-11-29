@@ -147,12 +147,31 @@
       try{history.replaceState(history.state,'',location.pathname+location.search)}catch(_){}
     }
     if(resume&&resume.path===path&&Number.isFinite(resume.at)&&now()-resume.at<60000&&resume.at<=now()+60000&&Number.isFinite(resume.progress)&&resume.progress>=.03&&resume.progress<.94&&(!location.hash||fallbackRequested)){
-      const restore=()=>{
-        window.setTimeout(()=>{
-          const target=Math.round(resume.progress*Math.max(0,document.documentElement.scrollHeight-window.innerHeight));
-          window.scrollTo({top:target,behavior:'auto'});
-        },120);
+      // A delayed restore must never override intentional reader input.
+      let cancelled=false, timer=0;
+      const scrollKeys=new Set(['ArrowUp','ArrowDown','PageUp','PageDown','Home','End',' ','Spacebar']);
+      const events=['wheel','touchstart','pointerdown','keydown','pagehide'];
+      const cleanup=()=>{
+        for(const type of events)window.removeEventListener(type,cancelRestore,true);
+        window.removeEventListener('load',restore);
       };
+      function cancelRestore(event){
+        if(event.type==='keydown'&&!scrollKeys.has(event.key))return;
+        cancelled=true;
+        window.clearTimeout(timer);
+        cleanup();
+      }
+      function restore(){
+        if(cancelled)return;
+        timer=window.setTimeout(()=>{
+          if(cancelled)return;
+          cleanup();
+          const target=Math.round(resume.progress*Math.max(0,document.documentElement.scrollHeight-window.innerHeight));
+          // Explicit instant positioning avoids inheriting CSS smooth scrolling.
+          window.scrollTo({top:target,behavior:'instant'});
+        },120);
+      }
+      for(const type of events)window.addEventListener(type,cancelRestore,{capture:true,passive:true});
       if(document.readyState==='complete')restore();
       else window.addEventListener('load',restore,{once:true});
     }
