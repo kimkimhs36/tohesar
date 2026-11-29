@@ -32,6 +32,13 @@
     // WebKit can hand overscroll at either edge of a short menu back to
     // the document. Cancel only at the edge, preserving inner panel scrolling.
     if(panel.contains(event.target)){
+      if(event.type==='wheel'){
+        const atStart=panel.scrollTop<=1;
+        const atEnd=panel.scrollTop+panel.clientHeight>=panel.scrollHeight-1;
+        if((event.deltaY<0&&atStart)||(event.deltaY>0&&atEnd)){
+          if(event.cancelable)event.preventDefault();
+        }
+      }
       if(event.type==='touchmove'&&event.touches.length){
         const dy=event.touches[0].clientY-touchStartY;
         const atStart=panel.scrollTop<=1;
@@ -78,8 +85,8 @@
     const offsetTop=viewport?.offsetTop||0;
     const height=viewport?.height||window.innerHeight;
     const rect=header.getBoundingClientRect();
-    const screenBottom=Math.max(0,Math.min(height,rect.bottom-offsetTop));
-    const usable=Math.max(150,height-screenBottom);
+    const screenBottom=Math.max(offsetTop,Math.min(offsetTop+height,rect.bottom));
+    const usable=Math.max(0,offsetTop+height-screenBottom);
     // A fixed panel in the visible viewport is immune to the journal's very
     // long cinematic cover and its sticky-section scroll transitions.
     menu.style.setProperty('--thz-menu-top',screenBottom+'px');
@@ -104,7 +111,7 @@
   }
   function close({focus=false,immediate=false}={}){
     if(!menu.open)return;
-    if(focus)summary.focus();
+    if(focus)summary.focus({preventScroll:true});
     if(closing&&!immediate)return;
     if(immediate||reduced.matches){finish();return;}
     closing=true;
@@ -136,7 +143,10 @@
   window.visualViewport?.addEventListener('resize',schedulePosition);
   window.visualViewport?.addEventListener('scroll',schedulePosition);
   document.addEventListener('keydown',event=>{
-    if(event.key==='Escape'&&menu.open){event.preventDefault();close({focus:true});}
+    if(event.key==='Escape'&&menu.open){event.preventDefault();close({focus:true});return;}
+    if(menu.open&&!closing&&event.key==='ArrowDown'&&document.activeElement===summary){
+      event.preventDefault();panel.querySelector('a[href]')?.focus();return;
+    }
     if(!menu.open)return;
     if(['PageDown','PageUp','ArrowDown','ArrowUp','Home','End',' '].includes(event.key)&&
       !panel.contains(document.activeElement)&&document.activeElement!==summary){
