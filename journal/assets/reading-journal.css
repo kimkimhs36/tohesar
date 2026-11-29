@@ -15,3 +15,39 @@ html.reading-pending .journal-resume[hidden]{display:flex!important;visibility:h
 .journal-resume__actions :is(a,button):focus-visible{outline:2px solid #79578a;outline-offset:4px}
 .journal-resume__status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:700px){html.reading-pending .journal-resume[hidden]{display:block!important;min-height:173.7px}.journal-resume{display:block;margin:10px 22px 30px;padding:20px 0 18px;gap:0}.journal-resume h2{font-size:23px}.journal-resume__actions{margin-top:8px}.journal-resume__actions a,.journal-resume__actions button{font-size:11px}}
+
+/* P72 R8 — reading continuity: legible, quiet, and independent of artwork. */
+.journal-resume {
+  --resume-ink:#392f2b;
+  --resume-muted:#67554b;
+  --resume-rule:#c6b3a2;
+  background:#f5eee6;
+  color:var(--resume-ink);
+  border-color:var(--resume-rule);
+  align-items:center;
+  gap:16px 32px;
+  padding-block:22px;
+}
+.journal-resume__eyebrow,.journal-resume__note {
+  color:var(--resume-muted);
+  font-size:13px;
+  line-height:1.6;
+}
+.journal-resume__eyebrow span {color:#79503f;white-space:nowrap}
+.journal-resume h2 {font-size:clamp(24px,2.7vw,36px);line-height:1.25}
+.journal-resume__actions {flex:0 0 auto;gap:4px 22px;max-width:100%}
+.journal-resume__actions a,.journal-resume__actions button {font-size:13px;min-height:44px;max-width:100%}
+.journal-resume__actions a {font-weight:600;gap:20px}
+.journal-resume__actions button {color:var(--resume-muted)}
+.journal-resume__actions :is(a,button):focus-visible {outline-color:#79503f}
+html.reading-pending .journal-resume[hidden] {min-height:calc(101px + clamp(30px,3.375vw,45px))}
+@media(max-width:820px) {
+  .journal-resume,.recovery015-journal .journal-resume {display:block;margin:10px 0 30px;padding:20px var(--edge,22px) 18px}
+  .journal-resume h2 {font-size:clamp(24px,5.8vw,30px)}
+  .journal-resume__actions {margin-top:10px;gap:4px 22px}
+  html.reading-pending .journal-resume[hidden] {display:block!important;min-height:181px}
+}
+@media(max-width:360px) {
+  .journal-resume__actions {gap:0 16px}
+  .journal-resume__actions a,.journal-resume__actions button {font-size:12px}
+}
