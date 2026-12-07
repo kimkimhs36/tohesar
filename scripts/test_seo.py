@@ -57,7 +57,7 @@ class SeoTests(unittest.TestCase):
     def test_publish_list_is_explicit_and_published_only(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
-            for route in list(seo.SECTIONS) + ["/journal/f40/"]:
+            for route in list(seo.SECTIONS) + ["/journal/f40/", "/journal/news/test-story/"]:
                 target = seo.destination(root, route)
                 target.parent.mkdir(parents=True, exist_ok=True)
                 target.write_text(HTML)
@@ -69,8 +69,14 @@ class SeoTests(unittest.TestCase):
                 {"id": "visual-culture", "status": "published", "url": "/journal/visual/", "kind": "visual-fiction", "title": "Thin page", "summary": "Hold"},
             ]}, ensure_ascii=False))
             (data / "issues.json").write_text('{"issues":[]}')
+            (data / "news.json").write_text(json.dumps({"items": [
+                {"id":"test-story","article_page":True,"status":"published","fact_check_status":"verified","summary":"News"},
+                {"id":"held-story","article_page":True,"status":"draft","fact_check_status":"pending","summary":"Held"},
+            ]}))
             pages = seo.published_pages(root)
             self.assertIn("/journal/f40/", pages)
+            self.assertIn("/journal/news/test-story/", pages)
+            self.assertNotIn("/journal/news/held-story/", pages)
             self.assertNotIn("/journal/secret/", pages)
             self.assertNotIn("/journal/visual/", pages)
             self.assertEqual(pages["/journal/f40/"]["kind"], "article")

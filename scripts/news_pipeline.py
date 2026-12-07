@@ -137,23 +137,32 @@ def validate(root: Path) -> list[dict]:
             for field in ("image_source", "image_licence"):
                 require(isinstance(item.get(field), str) and bool(item[field].strip()),
                         f"{ident}: image rights missing {field}")
+        if item.get("article_page"):
+            require((root / "journal/news" / ident / "index.html").is_file(),
+                    f"{ident}: missing Journal article page")
         published.append(item)
     return sorted(published, key=lambda item: item["published_at"], reverse=True)
 
 
 def render(item: dict) -> str:
     q = lambda k: escape(item[k], quote=True)
+    if item.get("article_page"):
+        target = f'/journal/news/{q("id")}/'
+        main_link = f'<a href="{target}">{q("title")}</a>'
+        arrow = f'<a class="news-arrow" href="{target}" aria-label="{q("title")} 기사 읽기">↗</a>'
+    else:
+        main_link = f'<a href="{q("url")}" target="_blank" rel="noopener noreferrer">{q("title")}</a>'
+        arrow = (f'<a class="news-arrow" href="{q("url")}" target="_blank" '
+                 f'rel="noopener noreferrer" aria-label="{q("title")} 원문 새 탭에서 읽기">↗</a>')
     return (
         f'<article class="news-item" id="{q("id")}" data-topic="{q("topic")}">'
         f'<div class="news-date"><time datetime="{q("published_at")}">'
         f'{q("published_at").replace("-", ".")}</time>'
         f'<span>{q("manufacturer")} / {TOPICS[item["topic"]]}</span></div>'
-        f'<h3><a href="{q("url")}" target="_blank" rel="noopener noreferrer">'
-        f'{q("title")}</a></h3><div><p>{q("summary")}</p>'
+        f'<h3>{main_link}</h3><div><p>{q("summary")}</p>'
         f'<a class="news-source" href="{q("url")}" target="_blank" '
         f'rel="noopener noreferrer">{q("source")} · 원문 읽기 ↗</a></div>'
-        f'<a class="news-arrow" href="{q("url")}" target="_blank" '
-        f'rel="noopener noreferrer" aria-label="{q("title")} 원문 새 탭에서 읽기">↗</a>'
+        f'{arrow}'
         '</article>'
     )
 
@@ -224,13 +233,16 @@ def render_pages(root: Path, items: list[dict], *, check: bool) -> int:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=("audit", "check", "build"))
+    parser.add_argument("command", choices=("audit", "check", "build", "release-check"))
     parser.add_argument("--root", type=Path, default=ROOT)
     options = parser.parse_args()
     root = options.root.resolve()
     try:
         published = validate(root)
-        changes = 0 if options.command == "audit" else render_pages(root, published, check=options.command == "check")
+        if options.command == "release-check":
+            require(len(json.loads((root / DATA).read_text(encoding="utf-8"))["items"]) == len(published),
+                    "The public news data contains draft or review records")
+        changes = 0 if options.command == "audit" else render_pages(root, published, check=options.command in ("check", "release-check"))
         print(f"NEWS {options.command.upper()} PASS: {len(published)} verified articles, {changes} HTML files updated")
     except (PublicationError, KeyError, TypeError) as exc:
         parser.exit(1, f"NEWS BLOCKED: {exc}\n")

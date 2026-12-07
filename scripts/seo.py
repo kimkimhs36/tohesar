@@ -104,6 +104,13 @@ def published_pages(root: Path) -> dict:
         for url, (description, image) in SECTIONS.items()
     }
 
+    for item in read_json(root, "journal/data/news.json")["items"]:
+        if (item.get("article_page") is True and item.get("status") == "published"
+                and item.get("fact_check_status") == "verified"
+                and re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", item["id"])):
+            route = "/journal/news/" + item["id"] + "/"
+            pages[route] = {"description": item["summary"], "image": item.get("image"), "kind": "article"}
+
     content = read_json(root, "journal/data/content-index.json")["items"]
     for item in content:
         if item.get("status") != "published" or item["id"] in HELD_CONTENT_IDS:
