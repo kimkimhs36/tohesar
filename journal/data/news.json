@@ -78,7 +78,22 @@
       "article_page": true,
       "announcement_date": "2026-12-05",
       "image_source": "https://commons.wikimedia.org/wiki/File:S_do_Senna,_Interlagos.jpg",
-      "image_licence": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "image_licence": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "story_cover": {
+        "caption": "인터라고스 세나 S · 2024년 실제 서킷",
+        "alt": "연녹색 런오프를 따라 굽어지는 실제 인터라고스 세나 S",
+        "credit": "Audi do Brasil / Wikimedia Commons",
+        "licence_label": "CC BY-SA 4.0",
+        "width": 1536,
+        "height": 864,
+        "links": [
+          {
+            "url": "https://global.honda/en/topics/2026/c_2026-12-05eng/image_download.html?from=topicslink_media",
+            "label": "HRC 프렐류드 Gr.3 공식 이미지 ↗"
+          }
+        ],
+        "changes": "크기 조정 및 WebP 변환"
+      }
     },
     {
       "id": "maserati-tridente-hidden-screen",
@@ -138,7 +153,17 @@
         }
       },
       "article_page": true,
-      "announcement_date": "2026-12-10"
+      "announcement_date": "2026-12-10",
+      "story_cover": {
+        "caption": "마세라티 데이 2026 · 공식 공개 영상",
+        "youtube": "wJQ4xQVCXLc",
+        "links": [
+          {
+            "url": "https://www.media.stellantis.com/us-en/maserati/tridente-concept-car",
+            "label": "트리덴테 공식 사진 ↗"
+          }
+        ]
+      }
     },
     {
       "id": "corvette-gt3r-evo-wing-adjuster",
@@ -199,7 +224,22 @@
       "article_page": true,
       "announcement_date": "2026-12-08",
       "image_source": "https://commons.wikimedia.org/wiki/File:PrattMiller_Corvette_4_WGI26_07.jpg",
-      "image_licence": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "image_licence": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "story_cover": {
+        "caption": "왓킨스 글렌 2026 · 개량 전 Z06 GT3.R",
+        "alt": "2026년 왓킨스 글렌을 주행 중인 개량 전 콜벳 Z06 GT3.R 4번 차",
+        "credit": "SmackJam / Wikimedia Commons",
+        "licence_label": "CC BY-SA 4.0",
+        "width": 1536,
+        "height": 1021,
+        "links": [
+          {
+            "url": "https://news.chevrolet.com/newsroom.detail.html/Pages/news/us/en/2026/dec/1208-gt3r-evo.html",
+            "label": "신형 EVO 공식 사진 ↗"
+          }
+        ],
+        "changes": "크기 조정 및 WebP 변환"
+      }
     },
     {
       "id": "porsche-963-two-seats",
@@ -221,7 +261,61 @@
       "verified_at": "2026-12-08",
       "status": "published",
       "fact_check_status": "verified",
-      "verification": "포르쉐 12월 5일 발표와 Sportscar365·DailySportsCar를 대조함. 2027년 시즌 배정과 데이토나 합류를 구분. 사진은 2024년 르망 기록으로 명시."
+      "verification": "포르쉐 12월 5일 발표와 Sportscar365·DailySportsCar를 대조함. 2027년 시즌 배정과 데이토나 합류를 구분. 사진은 2024년 르망 기록으로 명시.",
+      "story_cover": {
+        "caption": "르망 2024 · 포르쉐 펜스케 963 6번 차",
+        "alt": "2024년 르망에서 주행하는 포르쉐 펜스케 963 6번 차",
+        "credit": "Kevin Decherf / Wikimedia Commons",
+        "licence_label": "CC BY-SA 2.0",
+        "width": 1440,
+        "height": 960,
+        "changes": "크기 조정 및 WebP 변환"
+      },
+      "announcement_date": "2026-12-05",
+      "references": {
+        "source1": {
+          "url": "https://newsroom.porsche.com/en/ppdb/2026/12/porsche-motorsport-2027-factory-entries-and-customer-racing-worldwide.html",
+          "label": "Porsche Newsroom 공식 발표"
+        },
+        "source2": {
+          "url": "https://www.dailysportscar.com/2026/12/05/2027-porsche-factory-drivers-confirmed.html",
+          "label": "DailySportsCar"
+        },
+        "source3": {
+          "url": "https://sportscar365.com/imsa/iwsc/porsche-penske-driver-pairings-set-for-2027/",
+          "label": "Sportscar365"
+        }
+      },
+      "body_sections": [
+        {
+          "heading": "데이토나에서 합류할 세 번째 운전자",
+          "text": "데일리스포츠카에 따르면 하인리히는 2026년 두 대의 팩토리 차량과 고객팀의 963을 오가며 출전했다. 새 시즌은 1월 30~31일 데이토나에서 시작한다. 이 개막전에는 라우렌스 반토르가 6번 차의 세 번째 드라이버로 합류한다.",
+          "kind": "reporting",
+          "sources": [
+            "source1",
+            "source2",
+            "source3"
+          ]
+        },
+        {
+          "heading": "7번 차의 두 사람",
+          "text": "7번 차는 펠리페 나스르와 줄리앙 안들라우어가 새 시즌에도 맡는다. 포르쉐는 이 조합을 확정했으며, 주요 내구 레이스 때 두 사람과 함께 탈 세 번째 드라이버는 이번 발표에서 공개하지 않았다.",
+          "kind": "reporting",
+          "sources": [
+            "source1",
+            "source3"
+          ]
+        },
+        {
+          "heading": "차에 남는 번호",
+          "text": "차체의 6번에는 풀시즌을 맡은 두 사람과 데이토나에서 합류할 한 사람의 시간이 겹친다. 지난해 여러 963을 탔던 하인리히에게 그 번호는 이제 한 시즌을 함께할 차를 가리킨다.",
+          "kind": "analysis",
+          "sources": [
+            "source1",
+            "source2"
+          ]
+        }
+      ]
     },
     {
       "id": "nissan-skyline-fuji-first-lap",
@@ -241,7 +335,66 @@
       "verified_at": "2026-12-08",
       "status": "published",
       "fact_check_status": "verified",
-      "verification": "Car Watch 현장 취재, Motor1·MotorTrend의 후지 보도와 닛산 공식 예고 영상을 대조함. 주행 행사와 선행 공개 일정을 구분하고 미공개 제원 제외."
+      "verification": "Car Watch 현장 취재, Motor1·MotorTrend의 후지 보도와 닛산 공식 예고 영상을 대조함. 주행 행사와 선행 공개 일정을 구분하고 미공개 제원 제외.",
+      "story_cover": {
+        "caption": "닛산 공식 신형 스카이라인 예고 영상",
+        "youtube": "MID3Vy8aL54",
+        "links": [
+          {
+            "url": "https://car.watch.impress.co.jp/docs/news/2162306.html",
+            "label": "후지 현장 사진 ↗"
+          }
+        ]
+      },
+      "announcement_date": "2026-12-06",
+      "references": {
+        "source1": {
+          "url": "https://car.watch.impress.co.jp/docs/news/2162306.html",
+          "label": "Car Watch 현장 취재"
+        },
+        "source2": {
+          "url": "https://www.motor1.com/news/817916/2027-nissan-skyline-camouflaged-prototype/",
+          "label": "Motor1"
+        },
+        "source3": {
+          "url": "https://www.youtube.com/watch?v=MID3Vy8aL54",
+          "label": "닛산 공식 영상"
+        },
+        "source4": {
+          "url": "https://www.motortrend.com/news/nissan-skyline-prototype-at-nismo-fest-infiniti-q50",
+          "label": "MotorTrend"
+        }
+      },
+      "body_sections": [
+        {
+          "heading": "운전자가 내린 뒤",
+          "text": "운전석에서 내린 사람은 닛산 최고경영자 이반 에스피노사였다. 현장을 취재한 카워치에 따르면 그는 행사가 끝난 뒤 취재진에게 자신이 직접 몰았던 차가 신형 스카이라인이라고 확인했다.",
+          "kind": "reporting",
+          "sources": [
+            "source1",
+            "source2"
+          ]
+        },
+        {
+          "heading": "12월 14일, 다음 장면",
+          "text": "닛산은 12월 14일 오후 5시(한국·일본 시간) 신형 스카이라인의 선행 공개를 생중계할 예정이다. 후지에서 달린 것은 위장막을 두른 시험차였다. 세부 제원과 양산 사양은 이날 현장에서 공개되지 않았다.",
+          "kind": "reporting",
+          "sources": [
+            "source3",
+            "source1",
+            "source4"
+          ]
+        },
+        {
+          "heading": "등 뒤에 남은 이름",
+          "text": "멀리서 차를 알아볼 때는 작은 도형의 배열이 이름만큼 선명하다. 후지에서 보인 네 개의 원은 새 스카이라인의 차체가 아직 가려져 있을 때부터 이전 세대의 뒷모습을 떠올리게 했다.",
+          "kind": "analysis",
+          "sources": [
+            "source1",
+            "source2"
+          ]
+        }
+      ]
     },
     {
       "id": "porsche-pcm-new-generation-20261103",

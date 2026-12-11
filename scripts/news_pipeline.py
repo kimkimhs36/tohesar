@@ -27,6 +27,8 @@ import tempfile
 from urllib.parse import unquote, urlsplit
 from zoneinfo import ZoneInfo
 
+from journal_story import cover_picture, render_story, validate_story
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA = Path("journal/data/news.json")
 PAGES = (Path("journal/index.html"), Path("journal/news/index.html"))
@@ -138,13 +140,12 @@ def validate(root: Path) -> list[dict]:
                 require(isinstance(item.get(field), str) and bool(item[field].strip()),
                         f"{ident}: image rights missing {field}")
         if item.get("article_page"):
-            require((root / "journal/news" / ident / "index.html").is_file(),
-                    f"{ident}: missing Journal article page")
+            validate_story(item, root, require, canonical_source, checked_date)
         published.append(item)
     return sorted(published, key=lambda item: item["published_at"], reverse=True)
 
 
-def render(item: dict) -> str:
+def render(item: dict, *, illustrated=False) -> str:
     q = lambda k: escape(item[k], quote=True)
     if item.get("article_page"):
         target = f'/journal/news/{q("id")}/'
@@ -154,12 +155,21 @@ def render(item: dict) -> str:
         main_link = f'<a href="{q("url")}" target="_blank" rel="noopener noreferrer">{q("title")}</a>'
         arrow = (f'<a class="news-arrow" href="{q("url")}" target="_blank" '
                  f'rel="noopener noreferrer" aria-label="{q("title")} 원문 새 탭에서 읽기">↗</a>')
+    media = ""
+    style = "news-item"
+    if illustrated and item.get("story_cover"):
+        style += " news-item--illustrated"
+        media = (
+            f'<figure class="news-item__plate">{cover_picture(item)}'
+            f'<figcaption>{escape(item["story_cover"]["caption"])}</figcaption></figure>'
+        )
     return (
-        f'<article class="news-item" id="{q("id")}" data-topic="{q("topic")}">'
+        f'<article class="{style}" id="{q("id")}" data-topic="{q("topic")}">'
+        f'{media}'
         f'<div class="news-date"><time datetime="{q("published_at")}">'
         f'{q("published_at").replace("-", ".")}</time>'
         f'<span>{q("manufacturer")} / {TOPICS[item["topic"]]}</span></div>'
-        f'<h3>{main_link}</h3><div><p>{q("summary")}</p>'
+        f'<h3>{main_link}</h3><div class="news-item__copy"><p>{q("summary")}</p>'
         f'<a class="news-source" href="{q("url")}" target="_blank" '
         f'rel="noopener noreferrer">{q("source")} · 원문 읽기 ↗</a></div>'
         f'{arrow}'
@@ -191,7 +201,8 @@ def expected_html(source: str, page: Path, items: list[dict]) -> str:
         limit = re.search(r'data-limit="(\d+)"', left)
         require(limit is not None, "Homepage missing news limit")
         selected = select_front(items, int(limit.group(1)))
-    html = left + START + "".join(map(render, selected)) + END + right
+    cards = (render(item, illustrated=position == 0) for position, item in enumerate(selected))
+    html = left + START + "".join(cards) + END + right
     if items:
         last_verified = max(item["verified_at"] for item in items).replace("-", ".")
         html = re.sub(r"원문 확인 \d{4}\.\d{2}\.\d{2}",
@@ -214,12 +225,20 @@ def render_pages(root: Path, items: list[dict], *, check: bool) -> int:
         updated = expected_html(existing, relative, items)
         if existing != updated:
             changes.append((path, updated))
+    for item in items:
+        if item.get("article_page"):
+            path = root / "journal/news" / item["id"] / "index.html"
+            existing = path.read_text(encoding="utf-8") if path.is_file() else ""
+            updated = render_story(item, existing)
+            if existing != updated:
+                changes.append((path, updated))
     if check and changes:
         raise PublicationError("News HTML out of sync: " + ", ".join(str(p.relative_to(root)) for p, _ in changes))
     if not check:
         for path, updated in changes:
             # This operation is repeated only on a branch/checkout. Git push
             # remains the transaction boundary across multiple HTML files.
+            path.parent.mkdir(parents=True, exist_ok=True)
             fd, temporary = tempfile.mkstemp(prefix=".news-", suffix=".tmp", dir=path.parent)
             try:
                 with os.fdopen(fd, "w", encoding="utf-8") as stream:

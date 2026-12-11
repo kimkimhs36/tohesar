@@ -160,6 +160,40 @@ class PipelineTests(unittest.TestCase):
         with self.assertRaises(PublicationError):
             validate(self.root)
 
+    def test_verified_stories_are_generated_and_manual_changes_are_detected(self):
+        item = fixture_item(
+            article_page=True, announcement_date=editorial_today().isoformat(),
+            story_cover={"youtube": "MID3Vy8aL54", "caption": "제조사 공식 영상"},
+            references={"official": {"label": "공식 발표", "url": "https://example.org/news/article"}},
+            body_sections=[
+                {"heading": "현장 발표", "text": "확인한 소식입니다.", "kind": "reporting", "sources": ["official"]},
+                {"heading": "형태를 읽다", "text": "저널의 관찰입니다.", "kind": "analysis", "sources": ["official"]},
+            ],
+        )
+        self.save([item])
+        entries = validate(self.root)
+        self.assertEqual(render_pages(self.root, entries, check=False), 3)
+        article = self.root / "journal/news/new-porsche/index.html"
+        original = article.read_text(encoding="utf-8")
+        self.assertIn('/journal/news/story.css', original)
+        self.assertLess(original.index('class="story-visual"'), original.index('class="story-lead"'))
+        self.assertEqual(render_pages(self.root, entries, check=True), 0)
+        article.write_text(original.replace("확인한 소식입니다.", "다른 내용입니다."), encoding="utf-8")
+        with self.assertRaisesRegex(PublicationError, "new-porsche"):
+            render_pages(self.root, entries, check=True)
+
+    def test_article_without_an_attributed_cover_is_rejected(self):
+        self.save([fixture_item(
+            article_page=True, announcement_date=editorial_today().isoformat(),
+            references={"official": {"label": "공식 발표", "url": "https://example.org/news/article"}},
+            body_sections=[
+                {"heading": "현장", "text": "확인한 소식입니다.", "kind": "reporting", "sources": ["official"]},
+                {"heading": "형태", "text": "저널의 관찰입니다.", "kind": "analysis", "sources": ["official"]},
+            ],
+        )])
+        with self.assertRaisesRegex(PublicationError, "attributed cover"):
+            validate(self.root)
+
 
 if __name__ == "__main__":
     unittest.main()

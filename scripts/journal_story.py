@@ -1,0 +1,128 @@
+"""Render the shared layout for verified, full-length JOURNAL articles."""
+
+from html import escape
+from pathlib import Path
+import re
+from string import Template
+
+
+TEMPLATE = Path(__file__).with_name("journal_story.html.tmpl")
+SEO_BLOCK = re.compile(r"<!-- TOHESAR SEO:BEGIN -->.*?<!-- TOHESAR SEO:END -->\n?", re.S)
+VIDEO_ID = re.compile(r"[A-Za-z0-9_-]{11}\Z")
+
+
+def link(url, label):
+    return f'<a href="{escape(url, quote=True)}" rel="noopener noreferrer">{escape(label)}</a>'
+
+
+def story_date(label, value):
+    return f'{label} <time datetime="{value}">{value.replace("-", ".")}</time>'
+
+
+def validate_story(row, root, require, canonical_source, checked_date):
+    slug = row["id"]
+    announced = checked_date(row.get("announcement_date"), f"{slug}.announcement_date")
+    require(announced <= checked_date(row["published_at"], f"{slug}.published_at"),
+            f"{slug}: announcement follows publication")
+    references = row.get("references")
+    require(isinstance(references, dict) and references, f"{slug}: article needs references")
+    for ref in references.values():
+        require(isinstance(ref, dict) and isinstance(ref.get("label"), str) and ref["label"].strip(),
+                f"{slug}: missing source label")
+        canonical_source(ref.get("url"))
+
+    sections = row.get("body_sections")
+    require(isinstance(sections, list) and len(sections) >= 2, f"{slug}: incomplete article body")
+    has_reporting = False
+    has_analysis = False
+    for section in sections:
+        require(isinstance(section, dict) and section.get("kind") in {"reporting", "analysis"}
+                and isinstance(section.get("heading"), str) and section["heading"].strip()
+                and isinstance(section.get("text"), str) and section["text"].strip(),
+                f"{slug}: incomplete article section")
+        ids = section.get("sources")
+        require(isinstance(ids, list) and ids and all(isinstance(ref, str) and ref in references for ref in ids),
+                f"{slug}: article section needs valid references")
+        has_reporting |= section["kind"] == "reporting"
+        has_analysis |= section["kind"] == "analysis"
+    require(has_reporting and has_analysis, f"{slug}: include reporting and an editorial observation")
+
+    cover = row.get("story_cover")
+    require(isinstance(cover, dict) and isinstance(cover.get("caption"), str) and cover["caption"].strip(),
+            f"{slug}: article needs an attributed cover")
+    links = cover.get("links", [])
+    require(isinstance(links, list), f"{slug}: cover links must be a list")
+    for detail in links:
+        require(isinstance(detail, dict) and isinstance(detail.get("label"), str) and detail["label"].strip(),
+                f"{slug}: missing cover link label")
+        canonical_source(detail.get("url"))
+
+    if row.get("image"):
+        image = row["image"]
+        prefix = f"/journal/news/{slug}/"
+        require(isinstance(image, str) and image.startswith(prefix)
+                and re.fullmatch(r"[a-zA-Z0-9_-]+\.(?:webp|avif|jpe?g|png)", image[len(prefix):])
+                and (root / image.lstrip("/")).is_file(), f"{slug}: cover image does not exist in the article")
+        require(isinstance(cover.get("alt"), str) and cover["alt"].strip()
+                and isinstance(cover.get("credit"), str) and cover["credit"].strip()
+                and isinstance(cover.get("licence_label"), str) and cover["licence_label"].strip()
+                and isinstance(cover.get("changes", ""), str)
+                and all(type(cover.get(key)) is int and cover[key] > 0 for key in ("width", "height")),
+                f"{slug}: cover image needs dimensions, alt text and credit")
+        canonical_source(row["image_source"])
+        canonical_source(row["image_licence"])
+    else:
+        require(isinstance(cover.get("youtube"), str) and VIDEO_ID.fullmatch(cover["youtube"]),
+                f"{slug}: supply a verified local cover or official YouTube video")
+
+
+def cover_picture(row):
+    """Return markup shared by the article and the Journal's illustrated leads."""
+    cover = row["story_cover"]
+    if row.get("image"):
+        return (f'<img src="{escape(row["image"], quote=True)}" width="{cover["width"]}" '
+                f'height="{cover["height"]}" alt="{escape(cover["alt"], quote=True)}" '
+                'fetchpriority="high" decoding="sync">')
+    video = cover["youtube"]
+    return (f'<img src="https://i.ytimg.com/vi/{video}/hqdefault.jpg" width="480" height="360" '
+            'alt="" fetchpriority="high" decoding="sync">')
+
+
+def render_cover(row):
+    cover = row["story_cover"]
+    picture = cover_picture(row)
+    caption = [escape(cover["caption"])]
+    if row.get("image"):
+        caption.extend((link(row["image_source"], cover["credit"]), link(row["image_licence"], cover["licence_label"])))
+        if cover.get("changes"):
+            caption.append(escape(cover["changes"]))
+    else:
+        video = cover["youtube"]
+        picture = (f'<a class="story-video-link" href="https://www.youtube.com/watch?v={video}" '
+                   f'rel="noopener noreferrer">{picture}<span>공식 영상 보기 ↗</span></a>')
+    caption.extend(link(item["url"], item["label"]) for item in cover.get("links", []))
+    return f'<figure class="story-visual">{picture}<figcaption>{" · ".join(caption)}</figcaption></figure>'
+
+
+def render_story(row, current=""):
+    sections = []
+    for section in row["body_sections"]:
+        supporting = [row["references"][ref] for ref in section["sources"]]
+        citations = [link(ref["url"], ref["label"]) for ref in supporting]
+        if section["kind"] == "analysis":
+            citations.insert(0, '<span class="story-perspective">저널의 시선</span>')
+        paragraphs = "".join(f"<p>{escape(part)}</p>" for part in section["text"].split("\n\n"))
+        sections.append(
+            f'<section data-kind="{section["kind"]}"><h2>{escape(section["heading"])}</h2>'
+            f'{paragraphs}<p class="story-sources">{" · ".join(citations)}</p></section>'
+        )
+    existing_seo = SEO_BLOCK.search(current)
+    return Template(TEMPLATE.read_text(encoding="utf-8")).substitute(
+        title=escape(row["title"]),
+        brand=escape(row["manufacturer"].upper()),
+        summary=escape(row["summary"]),
+        dates=f'{story_date("발표", row["announcement_date"])} · {story_date("게시", row["published_at"])}',
+        cover=render_cover(row),
+        sections="\n".join(sections),
+        seo=existing_seo[0] if existing_seo else "",
+    )
