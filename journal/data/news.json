@@ -1,8 +1,129 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-08",
+  "verified_at": "2026-12-11",
   "mode": "curated-snapshot",
   "items": [
+    {
+      "id": "maserati-tridente-hidden-screen",
+      "title": "마세라티 트리덴테, 화면이 사라진 자리",
+      "summary": "긴 보닛 끝에 금속 삼지창이 놓이고 푸른 도장은 빛을 따라 결이 달라진다. 마세라티가 12월 10일 모데나에서 공개한 4인승 트리덴테는 대시보드의 화면을 필요할 때만 드러낸다.",
+      "manufacturer": "Maserati",
+      "topic": "design",
+      "image": null,
+      "image_usage": "Official Maserati Day YouTube thumbnail and player link. Original press gallery linked.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-11",
+      "verified_at": "2026-12-11",
+      "verification": "마세라티 12월 10일 모데나 공식 발표와 Motor1 현장 보도 대조. 콘셉트카의 조형과 실내 작동을 확인하고 양산 계획과 제원 추정은 제외. 공식 YouTube 영상 및 썸네일 확인.",
+      "registered_at": "2026-12-11",
+      "source": "Motor1",
+      "source_title": "Maserati Is Bringing Back The V8, And This Concept Previews What's Next",
+      "url": "https://www.motor1.com/news/818223/maserati-tridente-engine-interiors-design/",
+      "source_published_at": "2026-12-10T13:55:55+00:00",
+      "body_sections": [
+        {
+          "heading": "푸른 차체에 남긴 삼지창",
+          "kind": "reporting",
+          "sources": [
+            "maserati",
+            "primary"
+          ],
+          "text": "트리덴테의 보닛은 길고 실내는 뒷바퀴 쪽으로 물려 있다. 그릴이 있던 자리는 차체 표면으로 이어지고, 가운데에는 금속을 깎아 만든 삼지창이 놓인다. 마세라티는 블루 네투노라고 이름 붙인 푸른 도장을 손으로 세 겹 입혔다.\n\n위로 열리는 두 개의 걸윙 도어 안쪽에는 좌석 네 개가 있고 뒤쪽 짐칸에는 별도의 문 두 개가 달린다. 차에서 내리지 않은 사람과 짐을 꺼내는 사람이 각기 다른 문을 쓰는 구성이다."
+        },
+        {
+          "heading": "기계식 키를 돌린 뒤",
+          "kind": "reporting",
+          "sources": [
+            "maserati",
+            "primary"
+          ],
+          "text": "적갈색 가죽과 알칸타라, 금속으로 마감한 실내에는 기계식 키가 남아 있다. 시동을 걸면 조작부가 모습을 드러낸다. 대시보드의 큰 화면은 필요할 때 꺼내 쓸 수 있다.\n\nMotor1이 현장에서 살핀 스티어링 휠은 1971년 마세라티 부메랑 콘셉트를 참조했다. 운전자가 휠을 돌릴 때 바깥 테두리만 움직이고, 계기와 버튼이 놓인 중앙부는 제자리에 머문다."
+        },
+        {
+          "heading": "표면이 먼저 보이는 차",
+          "kind": "analysis",
+          "sources": [
+            "maserati",
+            "primary"
+          ],
+          "text": "정면에서는 그릴의 격자 대신 푸른 표면의 높낮이와 가운데 박힌 금속의 질감부터 읽힌다. 실내에서도 화면을 넣으면 적갈색 소재와 금속이 만나는 선이 먼저 보인다. 화면이 열리고 닫히는 짧은 동작으로 같은 공간을 두 가지 모습으로 읽게 하는 설계다."
+        }
+      ],
+      "references": {
+        "primary": {
+          "label": "Motor1",
+          "url": "https://www.motor1.com/news/818223/maserati-tridente-engine-interiors-design/"
+        },
+        "maserati": {
+          "label": "마세라티 공식 발표",
+          "url": "https://www.maserati.com/global/en/brand/stories-of-audacity/maserati-tridente-concept-car"
+        }
+      },
+      "article_page": true,
+      "announcement_date": "2026-12-10"
+    },
+    {
+      "id": "corvette-gt3r-evo-wing-adjuster",
+      "title": "리어 윙에 손이 닿는 길, 콜벳 GT3.R EVO",
+      "summary": "피트에서 콜벳의 리어 윙 각도를 바꾸려면 정비사의 손이 조절 장치까지 닿아야 한다. 쉐보레가 12월 8일 공개한 Z06 GT3.R EVO에는 그 손이 들어갈 통로가 생겼다. 첫 경기는 2027년 데이토나 24시간 레이스로 예정돼 있다.",
+      "manufacturer": "Chevrolet",
+      "topic": "design",
+      "image": "/journal/news/corvette-gt3r-evo-wing-adjuster/corvette-z06-gt3r-watkins-glen.webp",
+      "image_usage": "Predecessor Z06 GT3.R at Watkins Glen in 2026. Photo SmackJam / CC BY-SA 4.0; resized and converted to WebP under the same license.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-11",
+      "verified_at": "2026-12-11",
+      "verification": "쉐보레 12월 8일 기술 발표와 Motor1 12월 9일 보도 대조. 정비 개선과 2027년 경기 데뷔 예정 구분. 사진은 개량 전 사양임을 표시.",
+      "registered_at": "2026-12-11",
+      "source": "Motor1",
+      "source_title": "Chevy's Corvette Race Car Gets A Major Upgrade Ahead Of Daytona Debut",
+      "url": "https://www.motor1.com/news/818179/chevrolet-corvette-z06-gt3r-evo/",
+      "source_published_at": "2026-12-08T15:00:00+00:00",
+      "body_sections": [
+        {
+          "heading": "덮개를 닫아 둔 채로",
+          "kind": "reporting",
+          "sources": [
+            "chevrolet",
+            "primary"
+          ],
+          "text": "이전 콜벳 GT3.R에서 리어 윙 각도를 바꾸려면 차 뒤쪽 덮개를 들어내야 했다. EVO에서는 뒷부분 차체에 낸 통로를 통해 윙 조절 장치에 바로 접근한다. 쉐보레는 고객 레이싱 팀이 세 시즌 동안 쌓은 경험을 듣고, 팀이 보유한 부품을 계속 쓸 수 있도록 개량 범위를 일부 계통으로 좁혔다고 설명했다."
+        },
+        {
+          "heading": "노즈의 핀과 흡입구의 망",
+          "kind": "reporting",
+          "sources": [
+            "chevrolet",
+            "primary"
+          ],
+          "text": "노즈 양끝에는 작은 탄소섬유 핀이 하나씩 달린다. 다이브 플레인이라 부르는 이 날개는 공기역학적 균형을 뒤쪽으로 옮기도록 설계됐다. 라디에이터와 측면 흡입구에는 이물질이 덕트 안으로 들어오는 것을 줄이고 청소를 쉽게 할 망을 보탰다.\n\n5.5리터 자연흡기 플랫플레인 V8은 유지했다. 진동에 따른 마모를 줄이기 위해 배선과 커넥터를 바꾸고 라디에이터 구조도 손봤다. 쉐보레는 이 차의 첫 경기를 2027년 데이토나 24시간으로 예고했다."
+        },
+        {
+          "heading": "정비사의 시선으로 보는 차체",
+          "kind": "analysis",
+          "sources": [
+            "chevrolet"
+          ],
+          "text": "관중석에서 가장 먼저 보이는 것은 윙의 너비와 높이다. 피트에서 같은 차를 마주한 사람은 그 아래에서 공구와 손이 들어갈 길을 찾는다. 외형이 거의 그대로인 콜벳의 뒤쪽에서 이번 개량을 가장 잘 설명하는 부분은 정비사가 접근할 수 있게 비워 둔 자리다."
+        }
+      ],
+      "references": {
+        "primary": {
+          "label": "Motor1",
+          "url": "https://www.motor1.com/news/818179/chevrolet-corvette-z06-gt3r-evo/"
+        },
+        "chevrolet": {
+          "label": "쉐보레 공식 발표",
+          "url": "https://news.chevrolet.com/newsroom.detail.html/Pages/news/us/en/2026/dec/1208-gt3r-evo.html"
+        }
+      },
+      "article_page": true,
+      "announcement_date": "2026-12-08",
+      "image_source": "https://commons.wikimedia.org/wiki/File:PrattMiller_Corvette_4_WGI26_07.jpg",
+      "image_licence": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
     {
       "id": "porsche-963-two-seats",
       "title": "포르쉐 963 6번, 한 시즌을 함께할 두 사람",
