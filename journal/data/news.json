@@ -1,8 +1,117 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-11",
+  "verified_at": "2026-12-12",
   "mode": "curated-snapshot",
   "items": [
+    {
+      "id": "tamiya-clic-loc-volkswagen-type-2",
+      "title": "두 색을 잇는 선, 타미야의 타입 2",
+      "summary": "파란 버스 오른쪽에 흰 지붕이 하나 더 있다. 창틀을 지나 폭스바겐 엠블럼 아래의 꼭짓점까지 한 조각이다. 타미야의 1:24 타입 2에서는 흰색을 통째로 손에 들 수 있다.",
+      "manufacturer": "Tamiya",
+      "topic": "design",
+      "image": "/journal/news/tamiya-clic-loc-volkswagen-type-2/type-2-parts.jpg",
+      "image_usage": "타미야 제공 사진 두 장을 PR TIMES 보도 규약 제3조에 따라 해당 제품 보도에 사용. 원본 유지.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-12",
+      "verified_at": "2026-12-12",
+      "verification": "타미야 12월 2일 발표 및 제품 설명과 Car Watch, HOBBY Watch의 일본 출시 보도를 대조했다.",
+      "registered_at": "2026-12-12",
+      "source": "Car Watch",
+      "source_title": "タミヤ、接着剤・塗装不要のカーモデル発売 第1弾は「フォルクスワーゲン タイプ2（T1）」、第2弾は「ポルシェ 911 カレラ RS 2.7」 価格3960円",
+      "url": "https://car.watch.impress.co.jp/docs/news/2162803.html",
+      "source_published_at": "2026-12-07T15:00:00+00:00",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "두 색이 만나는 자리",
+          "text": "실차에서 페인트 색이 바뀌는 곳이 모형에서는 부품의 이음새가 됐다. 흰색 부품을 파란색이나 빨간색 차체에 끼우면 옆창 아래로 길게 뻗은 선이 앞에서 V자로 꺾인다. 그 선을 따라가는 가느다란 몰딩과 앞면의 엠블럼은 도금 부품이다.",
+          "sources": [
+            "product",
+            "release"
+          ],
+          "plate": {
+            "image": "/journal/news/tamiya-clic-loc-volkswagen-type-2/tamiya-type-2-samba.jpg",
+            "image_source": "https://prcdn.freetls.fastly.net/release_image/16584/26/16584-26-6abe8fdfe8ad844eb1c44e43e13f6ddb-1378x919.jpg",
+            "image_licence": "https://prtimes.jp/main/html/kiyaku",
+            "story_cover": {
+              "caption": "폭스바겐 타입 2 (T1) 삼바, 1:24",
+              "alt": "흰 바탕 위에 놓인 파랑·흰색 폭스바겐 타입 2 삼바 미니어처. 둥근 앞면과 지붕 가장자리의 작은 창이 보인다.",
+              "credit": "사진 타미야",
+              "licence_label": "이용 조건",
+              "changes": "원본",
+              "width": 1378,
+              "height": 919,
+              "links": [
+                {
+                  "url": "https://www.youtube.com/watch?v=IVgfjeaNR04",
+                  "label": "조립 영상 ↗"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "kind": "reporting",
+          "heading": "178mm 안에 스물세 개의 창",
+          "text": "타미야가 고른 모델은 지붕 가장자리까지 창을 낸 폭스바겐 타입 2의 ‘23 윈도’ 삼바다. 완성하면 길이 178mm, 너비 77mm, 높이 80mm다. 앞바퀴는 좌우로 돌아간다.",
+          "sources": [
+            "product",
+            "primary"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "접착제도 도색도 없이",
+          "text": "타미야는 12월 2일 클릭 록(Clic Loc) 자동차 시리즈의 첫 모델로 타입 2를 발표했다. 부품에 이미 색이 들어가 있어 별도로 칠할 필요가 없고, 접착제 없이 조립할 수 있다. 타미야가 예고한 일본 출시 시기는 12월 12일 전후다. 일본 매체 HOBBY Watch는 12일 두 색상의 출시 소식을 전했다. 가격은 각각 3,960엔이다.",
+          "sources": [
+            "release",
+            "hobby",
+            "primary"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "손끝으로 그리는 선",
+          "text": "완성된 버스를 옆에서 보면 두 색의 경계가 자를 댄 듯 곧다. 정면에서는 그 선 하나가 차의 표정을 만든다. 사진 오른쪽의 흰 부품으로 돌아가 보자. 바퀴도 헤드램프도 달기 전인데, 벌써 어느 차인지 알아볼 수 있다.",
+          "sources": [
+            "release",
+            "product"
+          ]
+        }
+      ],
+      "references": {
+        "primary": {
+          "label": "Car Watch 보도",
+          "url": "https://car.watch.impress.co.jp/docs/news/2162803.html"
+        },
+        "product": {
+          "label": "타미야 · 구조와 조립 방식",
+          "url": "https://www.tamiya.com/japan/products/28101/index.html"
+        },
+        "release": {
+          "label": "타미야 12월 2일 발표",
+          "url": "https://prtimes.jp/main/html/rd/p/000000026.000016584.html"
+        },
+        "hobby": {
+          "label": "HOBBY Watch 출시 보도",
+          "url": "https://hobby.watch.impress.co.jp/docs/news/2163862.html"
+        }
+      },
+      "article_page": true,
+      "announcement_date": "2026-12-02",
+      "image_source": "https://prcdn.freetls.fastly.net/release_image/16584/26/16584-26-1f4889adbb7b788d274a4db06371a762-1378x1033.jpg",
+      "image_licence": "https://prtimes.jp/main/html/kiyaku",
+      "story_cover": {
+        "width": 1378,
+        "height": 1033,
+        "caption": "타미야 타입 2 두 대와 조립 전 부품들",
+        "alt": "붉은 바탕에 놓인 파랑과 빨강의 폭스바겐 삼바 모형. 파란 차 오른쪽에는 창문이 뚫린 흰색 차체 윗부분이 놓여 있다.",
+        "credit": "사진 타미야",
+        "licence_label": "보도 이용 조건",
+        "changes": "원본"
+      }
+    },
     {
       "id": "honda-prelude-interlagos-time-trial",
       "title": "인터라고스의 한 바퀴, 혼다 프렐류드 Gr.3",
