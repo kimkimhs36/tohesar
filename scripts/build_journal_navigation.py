@@ -46,7 +46,10 @@ for page in files:
     if page in shortcut_pages:
         # The short links remain ordinary anchors, including when JavaScript is off.
         s = re.sub(r'<nav class="site-shortcuts"[^>]*>.*?</nav>', '', s, flags=re.S)
-        s = s.replace('<details class="journal-index">', shortcuts + '<details class="journal-index">', 1)
+        links = shortcuts
+        if 'journal-edition' in s:
+            links = links.replace('<a href="/owner-stories/">차주 이야기</a>', '<a href="/journal/miniatures/">미니카</a>')
+        s = s.replace('<details class="journal-index">', links + '<details class="journal-index">', 1)
     s = re.sub(r'<a\b[^>]*class="(?:header-journal|nav-journal|article-return)"[^>]*>.*?</a>', '', s, flags=re.S)
     if '/journal/assets/navigation.css' not in s:
         s = s.replace('</head>', '<link rel="stylesheet" href="/journal/assets/navigation.css"></head>')

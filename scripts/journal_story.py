@@ -47,6 +47,15 @@ def validate_story(row, root, require, canonical_source, checked_date):
         has_analysis |= section["kind"] == "analysis"
     require(has_reporting and has_analysis, f"{slug}: include reporting and an editorial observation")
 
+    validate_visual(row, slug, root, require, canonical_source)
+    for section in sections:
+        if "plate" in section:
+            plate = section["plate"]
+            require(isinstance(plate, dict) and plate.get("image"), f"{slug}: invalid section photo")
+            validate_visual(plate, slug, root, require, canonical_source)
+
+
+def validate_visual(row, slug, root, require, canonical_source):
     cover = row.get("story_cover")
     require(isinstance(cover, dict) and isinstance(cover.get("caption"), str) and cover["caption"].strip(),
             f"{slug}: article needs an attributed cover")
@@ -69,39 +78,43 @@ def validate_story(row, root, require, canonical_source, checked_date):
                 and isinstance(cover.get("changes", ""), str)
                 and all(type(cover.get(key)) is int and cover[key] > 0 for key in ("width", "height")),
                 f"{slug}: cover image needs dimensions, alt text and credit")
-        canonical_source(row["image_source"])
-        canonical_source(row["image_licence"])
+        canonical_source(row.get("image_source"))
+        canonical_source(row.get("image_licence"))
     else:
         require(isinstance(cover.get("youtube"), str) and VIDEO_ID.fullmatch(cover["youtube"]),
                 f"{slug}: supply a verified local cover or official YouTube video")
 
 
-def cover_picture(row):
-    """Return markup shared by the article and the Journal's illustrated leads."""
+def cover_picture(row, *, lazy=False):
+    """Share image dimensions and loading priorities across the archive and reader."""
     cover = row["story_cover"]
+    loading = 'loading="lazy" decoding="async"' if lazy else 'fetchpriority="high"'
     if row.get("image"):
         return (f'<img src="{escape(row["image"], quote=True)}" width="{cover["width"]}" '
-                f'height="{cover["height"]}" alt="{escape(cover["alt"], quote=True)}" '
-                'fetchpriority="high" decoding="sync">')
+                f'height="{cover["height"]}" alt="{escape(cover["alt"], quote=True)}" {loading}>')
     video = cover["youtube"]
     return (f'<img src="https://i.ytimg.com/vi/{video}/hqdefault.jpg" width="480" height="360" '
-            'alt="" fetchpriority="high" decoding="sync">')
+            f'alt="{escape(cover["caption"], quote=True)}" {loading}>')
 
 
-def render_cover(row):
+def render_cover(row, *, inset=False):
     cover = row["story_cover"]
-    picture = cover_picture(row)
-    caption = [escape(cover["caption"])]
+    picture = cover_picture(row, lazy=inset)
     if row.get("image"):
-        caption.extend((link(row["image_source"], cover["credit"]), link(row["image_licence"], cover["licence_label"])))
+        picture = f'<a class="story-print" href="{escape(row["image"], quote=True)}">{picture}</a>'
+        credits = [link(row["image_source"], cover["credit"]), link(row["image_licence"], cover["licence_label"])]
         if cover.get("changes"):
-            caption.append(escape(cover["changes"]))
+            credits.append(escape(cover["changes"]))
+        note = f'<span class="story-credit">{" · ".join(credits)}</span>'
     else:
         video = cover["youtube"]
         picture = (f'<a class="story-video-link" href="https://www.youtube.com/watch?v={video}" '
                    f'rel="noopener noreferrer">{picture}<span>공식 영상 보기 ↗</span></a>')
-    caption.extend(link(item["url"], item["label"]) for item in cover.get("links", []))
-    return f'<figure class="story-visual">{picture}<figcaption>{" · ".join(caption)}</figcaption></figure>'
+        note = ""
+    links = "".join(link(item["url"], item["label"]) for item in cover.get("links", []))
+    style = "story-visual story-inset" if inset else "story-visual"
+    return (f'<figure class="{style}">{picture}<figcaption><div>{escape(cover["caption"])}'
+            f'{note}</div>{links}</figcaption></figure>')
 
 
 def render_story(row, current=""):
@@ -109,17 +122,20 @@ def render_story(row, current=""):
     for section in row["body_sections"]:
         supporting = [row["references"][ref] for ref in section["sources"]]
         citations = [link(ref["url"], ref["label"]) for ref in supporting]
-        if section["kind"] == "analysis":
-            citations.insert(0, '<span class="story-perspective">저널의 시선</span>')
+        label = '<span class="story-perspective">저널의 시선</span>' if section["kind"] == "analysis" else ""
         paragraphs = "".join(f"<p>{escape(part)}</p>" for part in section["text"].split("\n\n"))
         sections.append(
-            f'<section data-kind="{section["kind"]}"><h2>{escape(section["heading"])}</h2>'
-            f'{paragraphs}<p class="story-sources">{" · ".join(citations)}</p></section>'
+            f'<section data-kind="{section["kind"]}">{label}<h2>{escape(section["heading"])}</h2>'
+            f'{paragraphs}<details class="story-sources"><summary>출처 {len(citations)}</summary>'
+            f'<ul>{"".join(f"<li>{cite}</li>" for cite in citations)}</ul></details></section>'
         )
+        if "plate" in section:
+            sections.append(render_cover(section["plate"], inset=True))
     existing_seo = SEO_BLOCK.search(current)
     return Template(TEMPLATE.read_text(encoding="utf-8")).substitute(
+        navigation=(TEMPLATE.parents[1] / "journal/partials/navigation.html").read_text(encoding="utf-8").strip(),
         title=escape(row["title"]),
-        brand=escape(row["manufacturer"].upper()),
+        brand=escape(row["manufacturer"]),
         summary=escape(row["summary"]),
         dates=f'{story_date("발표", row["announcement_date"])} · {story_date("게시", row["published_at"])}',
         cover=render_cover(row),

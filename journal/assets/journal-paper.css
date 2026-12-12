@@ -1,0 +1,65 @@
+/* Gowun Batang, @fontsource/gowun-batang 5.3.1. SIL OFL in gowun/OFL.txt. */
+@font-face {
+  font-family: "Gowun Batang";
+  src: url("gowun/korean.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gowun Batang";
+  src: url("gowun/latin.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+2000-206F;
+}
+.journal-edition {
+  --display: "Gowun Batang", "AppleMyungjo", serif;
+  --thz-shell-ink: #352e36;
+  --thz-shell-paper: #faf6f0;
+  --thz-shell-rule: #47394321;
+}
+.journal-edition > .site-header::before, .journal-edition > .site-header::after { display:none; }
+body.journal-edition .journal-index:not([open]) > summary {
+  border-color: transparent !important;
+  background: transparent !important;
+  min-width: 56px;
+  padding-inline: 6px !important;
+}
+body.journal-edition .journal-index[open] > summary { min-width: 56px; padding-inline: 6px !important; }
+body.journal-edition:has(.journal-index[open])::before {
+  background: rgba(249,241,236,.69);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+body.journal-edition .journal-index.thz-menu-ready[open] > nav {
+  height: auto !important;
+  border: none !important;
+  box-shadow: none !important;
+  background: radial-gradient(ellipse at 46% 38%,#fff9f3 18%,#f9eee8ed 55%,#eee5f0cb 78%,transparent 100%) !important;
+  border-radius: 0 !important;
+  mask-image: linear-gradient(black 0%,black calc(100% - 38px),transparent);
+  -webkit-mask-image: linear-gradient(black 0%,black calc(100% - 38px),transparent);
+  padding-bottom: max(38px,env(safe-area-inset-bottom)) !important;
+}
+.journal-edition .journal-index.thz-menu-ready[open] > nav > a > strong {
+  font-family: var(--display);
+  letter-spacing: -.045em;
+}
+/* Keep Safari's long, sticky Journal cover out of the offscreen filter. */
+body.journal-edition:has(.journal-index[open]) > main > * {
+  filter: blur(10px) !important;
+}
+body.journal-edition .journal-index.thz-menu-ready[open] > nav > a {
+  min-height: clamp(50px,7.6svh,69px);
+}
+body.journal-edition .journal-index.thz-menu-ready[open] > nav > a.index-cover { min-height: 44px; }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  body.journal-edition .journal-index.thz-menu-ready[open] > nav { background: #faf4f1 !important; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .journal-edition > main > * { transition: filter .28s ease; }
+  ::view-transition-old(root) { animation-duration: .23s; }
+  ::view-transition-new(root) { animation-duration: .38s; }
+}
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}

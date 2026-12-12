@@ -12,6 +12,7 @@
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   const path=location.pathname;
   const section=path.startsWith('/owner-stories/') ? '/owner-stories/' :
+    path.startsWith('/journal/news/') && menu.querySelector('a[href="/journal/news/"]') ? '/journal/news/' :
     path.startsWith('/edition/')||path.startsWith('/journal/news/') ? '/edition/' :
     /^\/journal\/(explore|design|visual|miniatures|yokohama)\//.test(path) ? '/journal/explore/' :
     path.startsWith('/journal/') ? '/journal/' : path.startsWith('/sitemap/') ? '/sitemap/' : '/';

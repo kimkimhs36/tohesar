@@ -178,9 +178,22 @@ class PipelineTests(unittest.TestCase):
         self.assertIn('/journal/news/story.css', original)
         self.assertLess(original.index('class="story-visual"'), original.index('class="story-lead"'))
         self.assertEqual(render_pages(self.root, entries, check=True), 0)
+        self.assertIn('class="journal-index"', original)
+        self.assertIn('href="/journal/news/new-porsche/"', render(item))
+        self.assertIn('loading="lazy"', render(item))
+        self.assertIn('fetchpriority="high"', render(item, illustrated=True))
+        item["body_sections"][0]["plate"] = {"image": "/journal/news/new-porsche/missing.jpg"}
+        self.save([item])
+        with self.assertRaisesRegex(PublicationError, "attributed cover"):
+            validate(self.root)
         article.write_text(original.replace("확인한 소식입니다.", "다른 내용입니다."), encoding="utf-8")
         with self.assertRaisesRegex(PublicationError, "new-porsche"):
             render_pages(self.root, entries, check=True)
+
+    def test_article_data_cannot_silently_publish_as_an_external_link(self):
+        self.save([fixture_item(body_sections=[])])
+        with self.assertRaisesRegex(PublicationError, "own page"):
+            validate(self.root)
 
     def test_article_without_an_attributed_cover_is_rejected(self):
         self.save([fixture_item(

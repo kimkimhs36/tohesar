@@ -7,17 +7,18 @@
 <title>${title} — TOHEŞAR JOURNAL</title>
 <link rel="icon" href="/assets/cedilla-favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/creative/cover-art-max-004/fonts.css">
-<link rel="stylesheet" href="/journal/news/story.css">
+<link rel="preload" as="font" type="font/woff2" href="/journal/assets/gowun/korean.woff2" crossorigin>
+<link rel="stylesheet" href="/journal/assets/navigation.css?v=20261108">
+<script defer src="/journal/assets/navigation.js?v=20261212"></script>
+<link rel="stylesheet" href="/journal/assets/journal-paper.css">
+<link rel="stylesheet" href="/journal/news/story.css?v=2">
 ${seo}</head>
-<body class="news-story">
-<header class="story-top">
-  <a href="/journal/" aria-label="TOHEŞAR 저널"><img src="/assets/wordmark.svg" alt="TOHEŞAR" width="1109" height="255"></a>
-  <nav aria-label="저널 탐색"><a href="/journal/miniatures/">미니카</a><a href="/journal/news/">뉴스 ↗</a></nav>
-</header>
+<body class="news-story journal-edition">
+<header class="site-header"><a href="/journal/" aria-label="TOHEŞAR 저널"><img class="brand" src="/assets/wordmark.svg" alt="TOHEŞAR" width="1109" height="255"></a><nav class="site-shortcuts" aria-label="주요 메뉴"><a href="/journal/news/">뉴스</a><a href="/journal/miniatures/">미니카</a></nav>${navigation}</header>
 <main>
   <article>
     <header class="story-head">
-      <p class="story-kicker">TOHEŞAR JOURNAL / ${brand}</p>
+      <p class="story-kicker"><a href="/journal/news/">Journal</a> <i></i> ${brand}</p>
       <h1>${title}</h1>
       <p class="story-date">${dates}</p>
     </header>
@@ -27,7 +28,13 @@ ${seo}</head>
       ${sections}
     </div>
   </article>
-  <footer class="story-end"><a href="/journal/news/">뉴스 전체 보기 ↗</a><a href="/journal/">저널 ↗</a></footer>
+  <footer class="story-end">
+    <a class="story-atelier" href="/journal/miniatures/">
+      <img src="/journal/assets/miniatures/coupe.webp" alt="" width="1200" height="588" loading="lazy">
+      <span>Miniature Atelier</span><small>미니카 아틀리에로 ↗</small>
+    </a>
+    <nav aria-label="계속 읽기"><a href="/journal/">저널</a><a href="/journal/news/">뉴스 전체 보기 ↗</a></nav>
+  </footer>
 </main>
 </body>
 </html>

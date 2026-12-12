@@ -139,6 +139,8 @@ def validate(root: Path) -> list[dict]:
             for field in ("image_source", "image_licence"):
                 require(isinstance(item.get(field), str) and bool(item[field].strip()),
                         f"{ident}: image rights missing {field}")
+        if any(key in item for key in ("story_cover", "body_sections", "references")):
+            require(item.get("article_page") is True, f"{ident}: an article must link to its own page")
         if item.get("article_page"):
             validate_story(item, root, require, canonical_source, checked_date)
         published.append(item)
@@ -157,10 +159,11 @@ def render(item: dict, *, illustrated=False) -> str:
                  f'rel="noopener noreferrer" aria-label="{q("title")} 원문 새 탭에서 읽기">↗</a>')
     media = ""
     style = "news-item"
-    if illustrated and item.get("story_cover"):
-        style += " news-item--illustrated"
+    if item.get("article_page"):
+        style += " news-item--illustrated" if illustrated else " news-item--photograph"
         media = (
-            f'<figure class="news-item__plate">{cover_picture(item)}'
+            f'<figure class="news-item__plate"><a href="{target}" tabindex="-1" aria-hidden="true">'
+            f'{cover_picture(item, lazy=not illustrated)}</a>'
             f'<figcaption>{escape(item["story_cover"]["caption"])}</figcaption></figure>'
         )
     return (
