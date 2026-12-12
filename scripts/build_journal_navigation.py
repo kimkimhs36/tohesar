@@ -49,6 +49,8 @@ for page in files:
         links = shortcuts
         if 'journal-edition' in s:
             links = links.replace('<a href="/owner-stories/">차주 이야기</a>', '<a href="/journal/miniatures/">미니카</a>')
+        if page == 'journal/index.html' and 'journal-edition' in s:
+            links = links.replace('<a href="/journal/">저널</a>', '<a href="/journal/news/">뉴스</a>')
         s = s.replace('<details class="journal-index">', links + '<details class="journal-index">', 1)
     s = re.sub(r'<a\b[^>]*class="(?:header-journal|nav-journal|article-return)"[^>]*>.*?</a>', '', s, flags=re.S)
     if '/journal/assets/navigation.css' not in s:

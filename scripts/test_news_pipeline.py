@@ -182,6 +182,13 @@ class PipelineTests(unittest.TestCase):
         self.assertIn('href="/journal/news/new-porsche/"', render(item))
         self.assertIn('loading="lazy"', render(item))
         self.assertIn('fetchpriority="high"', render(item, illustrated=True))
+        newer = dict(item, id="newer", title="다음 기사", url="https://example.org/news/newer")
+        self.save([newer, item])
+        self.assertEqual(render_pages(self.root, validate(self.root), check=False), 3)
+        newer_page = (self.root / "journal/news/newer/index.html").read_text(encoding="utf-8")
+        self.assertIn('class="story-next" href="/journal/news/new-porsche/"', newer_page)
+        self.assertIn('/journal/assets/journal-motion.js', newer_page)
+        self.assertEqual(original, article.read_text(encoding="utf-8"))
         item["body_sections"][0]["plate"] = {"image": "/journal/news/new-porsche/missing.jpg"}
         self.save([item])
         with self.assertRaisesRegex(PublicationError, "attributed cover"):

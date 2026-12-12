@@ -228,13 +228,15 @@ def render_pages(root: Path, items: list[dict], *, check: bool) -> int:
         updated = expected_html(existing, relative, items)
         if existing != updated:
             changes.append((path, updated))
-    for item in items:
-        if item.get("article_page"):
-            path = root / "journal/news" / item["id"] / "index.html"
-            existing = path.read_text(encoding="utf-8") if path.is_file() else ""
-            updated = render_story(item, existing)
-            if existing != updated:
-                changes.append((path, updated))
+    # Newest first. Each addition links back to an older piece without rewriting the archive.
+    stories = [item for item in items if item.get("article_page")]
+    for index, item in enumerate(stories):
+        path = root / "journal/news" / item["id"] / "index.html"
+        existing = path.read_text(encoding="utf-8") if path.is_file() else ""
+        following = stories[index + 1] if index + 1 < len(stories) else None
+        updated = render_story(item, existing, following=following)
+        if existing != updated:
+            changes.append((path, updated))
     if check and changes:
         raise PublicationError("News HTML out of sync: " + ", ".join(str(p.relative_to(root)) for p, _ in changes))
     if not check:

@@ -136,3 +136,103 @@ body.journal-edition { --edition-paper:#faf6f0; --edition-ink:#332d30; }
   .mini-display__catalogue img { transition: none; }
   .mini-display__catalogue a:hover img, .mini-display__catalogue a:focus-visible img { transform: none; }
 }
+
+/* The printed masthead and its miniature share a baseline. */
+.journal-home.journal-edition main {
+  background: radial-gradient(ellipse 76% 48rem at 100% 0,#e6dfea,transparent),
+              radial-gradient(ellipse 95% 46rem at 0 0,#f5decd,transparent),var(--edition-paper);
+  color: var(--edition-ink);
+}
+.journal-home.journal-edition .journal-mast {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  max-width: 1500px;
+  margin: auto;
+  padding: clamp(26px,3vw,48px) var(--edge) clamp(30px,3.2vw,52px);
+  gap: 16px;
+}
+.mast-signature { display:flex; align-items: flex-end; gap: clamp(24px,4vw,60px); }
+.mast-signature span {
+  font: italic 400 clamp(88px,11.5vw,176px)/.95 var(--signature);
+  letter-spacing: -.055em;
+}
+.mast-signature a { display:grid; min-height:44px; align-items:end; }
+.mast-signature img { display:block; width:clamp(105px,13vw,198px); height:auto; }
+.journal-home.journal-edition .journal-mast h1 {
+  margin:0;
+  font: 400 clamp(21px,2.15vw,34px)/1.45 var(--display);
+  letter-spacing: -.055em;
+}
+.journal-home.journal-edition .mast-intro p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #695d60;
+  letter-spacing: -.025em;
+}
+.journal-home.journal-edition .featured {
+  display: grid;
+  grid-template-columns: minmax(0,1.34fr) minmax(0,1fr);
+  align-items: center;
+  margin: 0 auto;
+  max-width: 1500px;
+  padding: 0 var(--edge) clamp(48px,6vw,94px);
+  gap: clamp(24px,6vw,110px);
+}
+.journal-home.journal-edition .feature-image {
+  display:block;
+  margin:0;
+  aspect-ratio: 1.12;
+  overflow:hidden;
+}
+.journal-home.journal-edition .feature-image img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:50% 68%;
+}
+.journal-home.journal-edition .feature-copy {
+  padding:0;
+  margin:0;
+  background:transparent;
+  transform:none;
+}
+.journal-home.journal-edition .feature-copy .eyebrow {
+  font: 11px Arial,sans-serif;
+  letter-spacing:.18em;
+  margin-bottom: 16px;
+}
+.journal-home.journal-edition .feature-copy h2 {
+  font: 400 clamp(32px,4.05vw,64px)/1.28 var(--display);
+  letter-spacing:-.05em;
+}
+.journal-home.journal-edition .feature-copy > p {
+  font-size:clamp(15px,1.3vw,18px);
+  line-height:1.8;
+  letter-spacing:-.02em;
+  max-width: 26em;
+  word-break:keep-all;
+}
+.journal-home.journal-edition .feature-copy small { font-size:11px; line-height:1.7; }
+.journal-home.journal-edition .latest { border-top:1px solid #4d383429; }
+.journal-home.journal-edition .latest .section-heading { display:flex; align-items:end; justify-content:space-between; }
+.journal-home.journal-edition .latest .section-heading > a { margin:0; }
+.journal-home.journal-edition .latest #latest-title { font-size:clamp(31px,4.5vw,66px); }
+.issue-news .archive-signature { font: italic 400 32px/1 var(--signature); color:#775348; }
+.journal-edition .news-item__plate a, .journal-edition .feature-image { isolation:isolate; }
+@media (max-width: 800px) {
+  .journal-home.journal-edition .journal-mast { display:grid; grid-template-columns:minmax(0,1fr); padding-block: 32px 31px; }
+  .mast-signature { justify-content:space-between; gap:8px; padding-left:2vw; }
+  .mast-signature span { font-size:min(20.8vw,146px); }
+  .mast-signature img { width:min(28vw,185px); }
+  .journal-home.journal-edition .mast-intro p { display:none; }
+  .journal-home.journal-edition .journal-mast h1 { font-size:clamp(20px,5.3vw,31px); }
+  .journal-home.journal-edition .featured { grid-template-columns:100%; padding-inline:0; gap: 31px; }
+  .journal-home.journal-edition .feature-image { aspect-ratio:4/5; max-height:80svh; }
+  .journal-home.journal-edition .feature-copy { padding-inline:var(--edge); }
+  .journal-home.journal-edition .feature-copy .eyebrow { margin-bottom:12px; }
+  .journal-home.journal-edition .feature-copy h2 br { display:none; }
+  .journal-home.journal-edition .feature-copy h2 { font-size:clamp(23px,6.85vw,39px); text-wrap:balance; }
+  .journal-home.journal-edition .feature-copy h2 a { word-break:keep-all; }
+  .journal-home.journal-edition .feature-copy small { font-size:10px; }
+}

@@ -101,7 +101,7 @@ def render_cover(row, *, inset=False):
     cover = row["story_cover"]
     picture = cover_picture(row, lazy=inset)
     if row.get("image"):
-        picture = f'<a class="story-print" href="{escape(row["image"], quote=True)}">{picture}</a>'
+        picture = f'<a class="story-print" aria-label="{escape(cover["alt"], quote=True)} · 사진 크게 보기" href="{escape(row["image"], quote=True)}">{picture}</a>'
         credits = [link(row["image_source"], cover["credit"]), link(row["image_licence"], cover["licence_label"])]
         if cover.get("changes"):
             credits.append(escape(cover["changes"]))
@@ -117,7 +117,18 @@ def render_cover(row, *, inset=False):
             f'{note}</div>{links}</figcaption></figure>')
 
 
-def render_story(row, current=""):
+def next_story(row):
+    if not row:
+        return ""
+    return (
+        f'<a class="story-next" href="/journal/news/{escape(row["id"])}/">'
+        f'<span class="next-print">{cover_picture(row, lazy=True)}</span>'
+        f'<span class="next-copy"><small>이어서 읽기 <span aria-hidden="true">↗</span></small>'
+        f'<strong>{escape(row["title"])}</strong></span></a>'
+    )
+
+
+def render_story(row, current="", *, following=None):
     sections = []
     for section in row["body_sections"]:
         supporting = [row["references"][ref] for ref in section["sources"]]
@@ -134,6 +145,9 @@ def render_story(row, current=""):
     existing_seo = SEO_BLOCK.search(current)
     return Template(TEMPLATE.read_text(encoding="utf-8")).substitute(
         navigation=(TEMPLATE.parents[1] / "journal/partials/navigation.html").read_text(encoding="utf-8").strip(),
+        slug=escape(row["id"]),
+        tone=escape(row.get("topic", "design")),
+        following=next_story(following),
         title=escape(row["title"]),
         brand=escape(row["manufacturer"]),
         summary=escape(row["summary"]),

@@ -55,11 +55,68 @@ body.journal-edition .journal-index.thz-menu-ready[open] > nav > a.index-cover {
   body.journal-edition .journal-index.thz-menu-ready[open] > nav { background: #faf4f1 !important; }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .journal-edition > main > * { transition: filter .28s ease; }
-  ::view-transition-old(root) { animation-duration: .23s; }
-  ::view-transition-new(root) { animation-duration: .38s; }
+  .journal-edition:has(.journal-index[open]) > main > * { transition: filter .28s ease; }
 }
 @media (prefers-reduced-motion: reduce) {
   @view-transition { navigation: none; }
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}
+
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/next-generation/fonts/instrument-serif-italic-400.woff2") format("woff2");
+}
+.journal-edition { --signature: "Instrument Serif", Georgia, serif; --ease: cubic-bezier(.22,.72,.22,1); }
+/* The root already locks scrolling. A second scroll container would hide the sticky close control. */
+body.journal-edition.thz-menu-open { overflow: visible !important; }
+body.journal-edition > .site-header:has(.journal-index) {
+  background: var(--thz-shell-paper) !important;
+  border-color: transparent !important;
+}
+/* Avoid creating a containing block for the fixed menu while it is open. */
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) {
+  body.journal-edition > .site-header:has(.journal-index:not([open])) {
+    background: rgba(250,246,240,.96) !important;
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+  }
+}
+.journal-edition .reading-line {
+  position:absolute;
+  bottom:-1px;
+  left:0;
+  width:100%;
+  height:2px;
+  background:linear-gradient(90deg,#ab7461,#c18c80 45%,#8c758c);
+  transform-origin:left;
+  transform:scaleX(0);
+  pointer-events:none;
+}
+@media (prefers-reduced-motion:no-preference) {
+  body.journal-edition .journal-index.thz-menu-ready[open]:not(.is-closing) > nav {
+    animation: cloud-in .52s var(--ease) both;
+  }
+  body.journal-edition .journal-index.thz-menu-ready[open]:not(.is-closing) > nav > a {
+    animation: ink-in .46s var(--ease) both;
+  }
+  .journal-edition .journal-index nav a:nth-child(n+3) { animation-delay: .04s !important; }
+  .journal-edition .journal-index nav a:nth-child(n+5) { animation-delay: .08s !important; }
+  .journal-edition .journal-index nav a:nth-child(n+7) { animation-delay: .12s !important; }
+  @keyframes cloud-in { from {opacity:.4; transform: translateY(-9px); } }
+  @keyframes ink-in { from { opacity:0; transform:translateY(9px); filter:blur(4px); } }
+  @keyframes paper-out { to { opacity:0; filter:blur(3px); } }
+  @keyframes paper-in { from { opacity:0; filter:blur(3px); } }
+  ::view-transition-old(root) { animation: paper-out .21s ease both; }
+  ::view-transition-new(root) { animation: paper-in .42s ease both; }
+  ::view-transition-group(cover-print) { animation-duration:.58s; animation-timing-function: cubic-bezier(.22,.75,.2,1); }
+  ::view-transition-old(cover-print), ::view-transition-new(cover-print) { height:100%; object-fit:cover; }
+  .journal-edition .feature-image img { scale: var(--magnification,1); }
+  .journal-edition .mast-signature img { translate:var(--drift,0px) 0; }
+}
+@media (prefers-reduced-transparency:reduce) {
+  body.journal-edition > .site-header:has(.journal-index:not([open])),
+  body.journal-edition .journal-index.thz-menu-ready[open] > nav { background: var(--thz-shell-paper) !important; }
 }

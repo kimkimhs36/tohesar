@@ -10,13 +10,14 @@
 <link rel="preload" as="font" type="font/woff2" href="/journal/assets/gowun/korean.woff2" crossorigin>
 <link rel="stylesheet" href="/journal/assets/navigation.css?v=20261108">
 <script defer src="/journal/assets/navigation.js?v=20261212"></script>
-<link rel="stylesheet" href="/journal/assets/journal-paper.css">
-<link rel="stylesheet" href="/journal/news/story.css?v=2">
+<link rel="stylesheet" href="/journal/assets/journal-paper.css?v=3">
+<script defer src="/journal/assets/journal-motion.js"></script>
+<link rel="stylesheet" href="/journal/news/story.css?v=3">
 ${seo}</head>
 <body class="news-story journal-edition">
 <header class="site-header"><a href="/journal/" aria-label="TOHEŞAR 저널"><img class="brand" src="/assets/wordmark.svg" alt="TOHEŞAR" width="1109" height="255"></a><nav class="site-shortcuts" aria-label="주요 메뉴"><a href="/journal/news/">뉴스</a><a href="/journal/miniatures/">미니카</a></nav>${navigation}</header>
 <main>
-  <article>
+  <article data-story="${slug}" data-tone="${tone}">
     <header class="story-head">
       <p class="story-kicker"><a href="/journal/news/">Journal</a> <i></i> ${brand}</p>
       <h1>${title}</h1>
@@ -28,6 +29,7 @@ ${seo}</head>
       ${sections}
     </div>
   </article>
+${following}
   <footer class="story-end">
     <a class="story-atelier" href="/journal/miniatures/">
       <img src="/journal/assets/miniatures/coupe.webp" alt="" width="1200" height="588" loading="lazy">
@@ -36,5 +38,11 @@ ${seo}</head>
     <nav aria-label="계속 읽기"><a href="/journal/">저널</a><a href="/journal/news/">뉴스 전체 보기 ↗</a></nav>
   </footer>
 </main>
+<dialog class="photo-room" aria-label="사진 크게 보기">
+  <form method="dialog"><button type="button" class="photo-zoom" aria-pressed="false">확대 ＋</button><button type="submit" autofocus>닫기 <span aria-hidden="true">×</span></button></form>
+  <figure><div class="photo-stage"><img alt=""></div><figcaption></figcaption></figure>
+  <nav aria-label="사진 이동"><button type="button" aria-label="이전 사진">←</button>
+    <span aria-live="polite"></span><button type="button" aria-label="다음 사진">→</button></nav>
+</dialog>
 </body>
 </html>
