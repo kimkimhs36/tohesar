@@ -173,7 +173,7 @@ def render_story(row, current="", *, following=None):
             sections.append(render_cover(section["plate"], inset=True))
     existing_seo = SEO_BLOCK.search(current)
     return Template(TEMPLATE.read_text(encoding="utf-8")).substitute(
-        navigation=(TEMPLATE.parents[1] / "journal/partials/navigation.html").read_text(encoding="utf-8").strip(),
+        navigation=(TEMPLATE.parents[1] / "journal/partials/reading-navigation.html").read_text(encoding="utf-8").strip(),
         slug=escape(row["id"]),
         tone=escape(row.get("topic", "design")),
         following=next_story(following),

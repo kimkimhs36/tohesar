@@ -2,7 +2,8 @@
 from pathlib import Path
 import re
 ROOT = Path(__file__).resolve().parents[1]
-nav = (ROOT / 'journal/partials/navigation.html').read_text().strip()
+global_nav = (ROOT / 'journal/partials/navigation.html').read_text().strip()
+reading_nav = (ROOT / 'journal/partials/reading-navigation.html').read_text(encoding='utf-8').strip()
 footer = (ROOT / 'journal/partials/footer-navigation.html').read_text().strip()
 shortcuts = '<nav class="site-shortcuts" aria-label="주요 메뉴"><a href="/journal/">저널</a><a href="/owner-stories/">차주 이야기</a></nav>'
 transition = '<style data-navigation-transition>@view-transition{navigation:auto}</style>'
@@ -22,6 +23,8 @@ files += [str(p.relative_to(ROOT)) for p in (ROOT / 'journal/issues').glob('*/in
 files += [str(p.relative_to(ROOT)) for p in (ROOT / 'journal/stories').glob('*/index.html')]
 files += [str(p.relative_to(ROOT)) for p in (ROOT / 'edition/story').glob('*/index.html')]
 for page in files:
+    reading = page == "index.html" or page.startswith("journal/")
+    nav = reading_nav if reading else global_nav
     p = ROOT / page
     if not p.exists(): continue
     s = p.read_text()
@@ -47,10 +50,12 @@ for page in files:
         # The short links remain ordinary anchors, including when JavaScript is off.
         s = re.sub(r'<nav class="site-shortcuts"[^>]*>.*?</nav>', '', s, flags=re.S)
         links = shortcuts
-        if 'journal-edition' in s:
-            links = links.replace('<a href="/owner-stories/">차주 이야기</a>', '<a href="/journal/miniatures/">미니카</a>')
-        if page == 'journal/index.html' and 'journal-edition' in s:
-            links = links.replace('<a href="/journal/">저널</a>', '<a href="/journal/news/">뉴스</a>')
+        if reading:
+            primary = ('/journal/news/', '뉴스') if page == 'journal/index.html' else ('/journal/', '저널')
+            secondary = ('/journal/miniatures/', '미니카') if 'journal-edition' in s else ('/journal/news/', '뉴스')
+            links = '<nav class="site-shortcuts" aria-label="주요 메뉴">' + ''.join(
+                f'<a href="{url}">{label}</a>' for url, label in (primary, secondary)
+            ) + '</nav>'
         s = s.replace('<details class="journal-index">', links + '<details class="journal-index">', 1)
     s = re.sub(r'<a\b[^>]*class="(?:header-journal|nav-journal|article-return)"[^>]*>.*?</a>', '', s, flags=re.S)
     if '/journal/assets/navigation.css' not in s:
@@ -61,7 +66,7 @@ for page in files:
     s = re.sub(r'/journal/assets/travel\.css(?:\?v=[A-Za-z0-9._-]+)?', '/journal/assets/travel.css?v=20261105b', s)
     if '/journal/assets/navigation.js' not in s:
         s = s.replace('</head>', '<script src="/journal/assets/navigation.js?v=20261108" defer></script></head>')
-    s = re.sub(r'/journal/assets/navigation\.js(?:\?v=[A-Za-z0-9._-]+)?', '/journal/assets/navigation.js?v=20261108', s)
+    s = re.sub(r'/journal/assets/navigation\.js(?:\?v=[A-Za-z0-9._-]+)?', '/journal/assets/navigation.js?v=20261213' if reading else '/journal/assets/navigation.js?v=20261108', s)
     # Article generators reconstruct heads; retain the local reading layer.
     reading_pages = {'index.html', 'journal/index.html', 'journal/911/index.html', 'journal/f40/index.html', 'journal/design/giulia/index.html', 'journal/design/type-01/index.html', 'journal/issues/001/index.html'}
     if page == 'journal/index.html':
@@ -100,6 +105,7 @@ for page in ('owner-stories/index.html', 'owner-stories/story-card/index.html', 
         continue
     s = p.read_text()
     owner = page.startswith('owner-stories/')
+    nav = global_nav if owner else reading_nav
     replacement = nav.replace('class="journal-index"', 'class="owner-index journal-index"', 1) if owner else nav
     pattern = r'<details class="owner-index journal-index">.*?</details>' if owner else r'<details class="journal-index">.*?</details>'
     s, count = re.subn(pattern, lambda _: replacement, s, count=1, flags=re.S)

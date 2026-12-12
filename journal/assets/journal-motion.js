@@ -52,7 +52,10 @@
       mast.style.setProperty('--drift', -Math.min(26, innerWidth * .045) * departure + 'px');
     }
     for (const [node,rect] of positions) {
-      if (node.matches('.story-detail')) {
+      if (node.matches('.design-print')) {
+        const distance = clamp((height - rect.top) / (height + rect.height));
+        node.style.setProperty('--magnification', (1 + .075 * (1 - distance) ** 2).toFixed(4));
+      } else if (node.matches('.story-detail')) {
         const progress = clamp((height - rect.top) / (height * .62));
         const eased = progress * progress * (3 - 2 * progress);
         node.style.setProperty('--approach', eased.toFixed(4));
@@ -81,7 +84,7 @@
       }
       schedule();
     });
-    document.querySelectorAll('.feature-image,.next-print,.story-visual,.story-detail').forEach(node => photos.observe(node));
+    document.querySelectorAll('.feature-image,.next-print,.story-visual,.story-detail,.design-print').forEach(node => photos.observe(node));
 
     // Nothing starts hidden. Fast swipes, restored scroll positions and keyboard jumps
     // go straight to fully readable text instead of waiting for a reveal.
@@ -90,7 +93,7 @@
         if (!isIntersecting) continue;
         reveal.unobserve(target);
         if (boundingClientRect.top < innerHeight * .66 || reduced.matches) continue;
-        if (target.matches('.news-item__plate,.design-duet .image-link')) {
+        if (target.matches('.news-item__plate,.design-print')) {
           animate(target, [
             {clipPath:'inset(0 5% 0 5%)',transform:'translateY(18px)',opacity:.62},
             {clipPath:'inset(0)',transform:'none',opacity:1}
@@ -103,7 +106,7 @@
         }
       }
     },{rootMargin:'0px 0px -18px'});
-    document.querySelectorAll('.feature-copy h2,.story-body h2,.next-copy,.news-item__plate,.mini-display__catalogue a,.design-duet .image-link,.story-atelier img')
+    document.querySelectorAll('.feature-copy h2,.story-body h2,.next-copy,.news-item__plate,.mini-display__catalogue a,.design-print')
       .forEach(node => reveal.observe(node));
   }
   addEventListener('scroll',schedule,{passive:true});

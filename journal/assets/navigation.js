@@ -16,7 +16,10 @@
     path.startsWith('/edition/')||path.startsWith('/journal/news/') ? '/edition/' :
     /^\/journal\/(explore|design|visual|miniatures|yokohama)\//.test(path) ? '/journal/explore/' :
     path.startsWith('/journal/') ? '/journal/' : path.startsWith('/sitemap/') ? '/sitemap/' : '/';
-  const active=menu.querySelector(`a[href="${section}"]`);
+  // Prefer the most specific section available in this edition's menu.
+  const active=[...panel.querySelectorAll('a[href^="/journal/"]')]
+    .filter(a=>path.startsWith(a.pathname)).sort((a,b)=>b.pathname.length-a.pathname.length)[0]
+    || [...panel.querySelectorAll('a')].find(a=>a.pathname===section);
   if(active)active.setAttribute('aria-current',active.pathname===path?'page':'location');
 
   let closing=false, timer=0, positionFrame=0, locked=false, lockedY=0, touchStartY=0;
