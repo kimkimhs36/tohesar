@@ -44,12 +44,19 @@
     frame = 0;
     if (reduced.matches) return;
     const height = innerHeight;
-    const end = article?.getBoundingClientRect().bottom + scrollY;
+    const end = article ? article.getBoundingClientRect().bottom + scrollY : 0;
     const positions = [...tracked].map(node => [node,node.getBoundingClientRect()]);
-    if (line) line.style.transform = 'scaleX(' + Math.min(1, Math.max(0, scrollY / Math.max(1,end-height))) + ')';
-    if (mast) mast.style.setProperty('--drift', -Math.min(22, innerWidth * .035, Math.max(0,scrollY) * .095) + 'px');
+    if (line) line.style.transform = 'scaleX(' + clamp(scrollY / Math.max(1,end-height)) + ')';
+    if (mast) {
+      const departure = clamp(scrollY / 165);
+      mast.style.setProperty('--drift', -Math.min(26, innerWidth * .045) * departure + 'px');
+    }
     for (const [node,rect] of positions) {
-      if (node.matches('.story-inset,.next-print')) {
+      if (node.matches('.story-detail')) {
+        const progress = clamp((height - rect.top) / (height * .62));
+        const eased = progress * progress * (3 - 2 * progress);
+        node.style.setProperty('--approach', eased.toFixed(4));
+      } else if (node.matches('.story-inset,.next-print')) {
         // Unfold the edges over the first third of the viewport, then hold still.
         const remaining = clamp((rect.top / height - .56) / .44);
         node.style.setProperty('--edge-inset', (remaining ** 2 * 12).toFixed(2) + '%');
@@ -57,8 +64,9 @@
         const passed = clamp((68 - rect.top) / rect.height);
         node.style.setProperty('--exit-light', (passed ** 2 * .8).toFixed(3));
       } else {
-        const distance = clamp((height * .42 - rect.top) / height);
-        node.style.setProperty('--magnification', (1 + distance * .05).toFixed(4));
+        const departure = clamp((68 - rect.top) / rect.height);
+        node.style.setProperty('--magnification', (1 + departure * .09).toFixed(4));
+        node.style.setProperty('--veil', (departure ** 2 * .78).toFixed(3));
       }
     }
   }
@@ -73,7 +81,7 @@
       }
       schedule();
     });
-    document.querySelectorAll('.feature-image,.next-print,.story-visual').forEach(node => photos.observe(node));
+    document.querySelectorAll('.feature-image,.next-print,.story-visual,.story-detail').forEach(node => photos.observe(node));
 
     // Nothing starts hidden. Fast swipes, restored scroll positions and keyboard jumps
     // go straight to fully readable text instead of waiting for a reveal.

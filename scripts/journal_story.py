@@ -49,6 +49,14 @@ def validate_story(row, root, require, canonical_source, checked_date):
 
     validate_visual(row, slug, root, require, canonical_source)
     for section in sections:
+        if "cover_detail" in section:
+            detail = section["cover_detail"]
+            require(section["kind"] == "analysis" and row.get("image")
+                    and isinstance(detail, dict) and "plate" not in section
+                    and isinstance(detail.get("caption"), str) and detail["caption"].strip()
+                    and all(type(detail.get(key)) is int and 0 <= detail[key] <= 100 for key in ("x", "y"))
+                    and type(detail.get("zoom")) in (int, float) and 1 < detail["zoom"] <= 3,
+                    f"{slug}: invalid editorial detail or missing local photograph")
         if "plate" in section:
             plate = section["plate"]
             require(isinstance(plate, dict) and plate.get("image"), f"{slug}: invalid section photo")
@@ -85,13 +93,13 @@ def validate_visual(row, slug, root, require, canonical_source):
                 f"{slug}: supply a verified local cover or official YouTube video")
 
 
-def cover_picture(row, *, lazy=False):
+def cover_picture(row, *, lazy=False, detail_alt=None):
     """Share image dimensions and loading priorities across the archive and reader."""
     cover = row["story_cover"]
     loading = 'loading="lazy" decoding="async"' if lazy else 'fetchpriority="high"'
     if row.get("image"):
         return (f'<img src="{escape(row["image"], quote=True)}" width="{cover["width"]}" '
-                f'height="{cover["height"]}" alt="{escape(cover["alt"], quote=True)}" {loading}>')
+                f'height="{cover["height"]}" alt="{escape(detail_alt or cover["alt"], quote=True)}" {loading}>')
     video = cover["youtube"]
     return (f'<img src="https://i.ytimg.com/vi/{video}/hqdefault.jpg" width="480" height="360" '
             f'alt="{escape(cover["caption"], quote=True)}" {loading}>')
@@ -117,6 +125,26 @@ def render_cover(row, *, inset=False):
             f'{note}</div>{links}</figcaption></figure>')
 
 
+def render_detail(row, detail):
+    """Centre a chosen point of the original within the frame, without exposing an edge."""
+    zoom = detail["zoom"]
+
+    def origin(percent):
+        coordinate = (percent * zoom - 50) / (zoom - 1)
+        return max(0, min(100, coordinate))
+
+    x, y = origin(detail["x"]), origin(detail["y"])
+    cover = row["story_cover"]
+    credit = link(row["image_source"], cover["credit"])
+    licence = link(row["image_licence"], cover["licence_label"])
+    return (
+        f'<figure class="story-detail" style="--focus:{x:.2f}% {y:.2f}%;--zoom:{zoom}">'
+        f'<div>{cover_picture(row, lazy=True, detail_alt=detail["caption"])}</div>'
+        f'<figcaption>{escape(detail["caption"])}'
+        f'<span>대표 사진 부분 확대 · {credit} · {licence}</span></figcaption></figure>'
+    )
+
+
 def next_story(row):
     if not row:
         return ""
@@ -134,10 +162,11 @@ def render_story(row, current="", *, following=None):
         supporting = [row["references"][ref] for ref in section["sources"]]
         citations = [link(ref["url"], ref["label"]) for ref in supporting]
         label = '<span class="story-perspective">저널의 시선</span>' if section["kind"] == "analysis" else ""
+        detail = render_detail(row, section["cover_detail"]) if "cover_detail" in section else ""
         paragraphs = "".join(f"<p>{escape(part)}</p>" for part in section["text"].split("\n\n"))
         sections.append(
             f'<section data-kind="{section["kind"]}">{label}<h2>{escape(section["heading"])}</h2>'
-            f'{paragraphs}<details class="story-sources"><summary>출처 {len(citations)}</summary>'
+            f'{detail}{paragraphs}<details class="story-sources"><summary>출처 {len(citations)}</summary>'
             f'<ul>{"".join(f"<li>{cite}</li>" for cite in citations)}</ul></details></section>'
         )
         if "plate" in section:

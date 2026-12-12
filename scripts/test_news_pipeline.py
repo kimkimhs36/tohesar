@@ -189,6 +189,12 @@ class PipelineTests(unittest.TestCase):
         self.assertIn('class="story-next" href="/journal/news/new-porsche/"', newer_page)
         self.assertIn('/journal/assets/journal-motion.js', newer_page)
         self.assertEqual(original, article.read_text(encoding="utf-8"))
+        observation = item["body_sections"][-1]
+        observation["cover_detail"] = {"caption": "바퀴", "x": 25, "y": 40, "zoom": 2}
+        self.save([item])
+        with self.assertRaisesRegex(PublicationError, "missing local photograph"):
+            validate(self.root)
+        del observation["cover_detail"]
         item["body_sections"][0]["plate"] = {"image": "/journal/news/new-porsche/missing.jpg"}
         self.save([item])
         with self.assertRaisesRegex(PublicationError, "attributed cover"):

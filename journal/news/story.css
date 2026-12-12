@@ -226,3 +226,69 @@ html:has(.photo-room[open]) { overflow:hidden; }
   .story-head h1 { animation-delay:.045s; }
   .story-head .story-date { animation-delay:.09s; }
 }
+
+/* The closing observation reuses a detail of the credited image. */
+.story-body section[data-kind="analysis"] {
+  margin-block: clamp(54px,7vw,105px);
+  padding-top: 0;
+  border: 0;
+}
+.story-body .story-perspective {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: clamp(22px,3vw,38px);
+}
+.story-perspective::before, .story-perspective::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--rule);
+}
+.story-body section[data-kind="analysis"] h2 {
+  font-size: clamp(29px,3.3vw,49px);
+  text-align: center;
+}
+.story-body section[data-kind="analysis"] p {
+  font: 400 clamp(19px,1.8vw,24px)/1.8 var(--display);
+  letter-spacing: -.035em;
+}
+.story-detail { margin: 1.8rem calc(-1 * var(--gutter)) 2rem; }
+.story-detail > div { overflow: hidden; }
+.story-detail img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transform-origin: var(--focus);
+  transform: scale(var(--zoom));
+}
+.story-detail figcaption {
+  padding: 12px var(--gutter) 0;
+  color: var(--faded);
+  line-height: 1.65;
+  font-size: .745rem;
+  word-break: keep-all;
+}
+.story-detail figcaption span { display: block; }
+.story-detail figcaption a { text-decoration-color: #aa9891; }
+@media (min-width: 800px) {
+  .story-detail { margin-inline: 0; }
+  .story-detail figcaption { padding-inline: 0; }
+}
+@media (min-width: 1024px) {
+  .story-body section:has(.story-detail) {
+    display: grid;
+    grid-template-columns: minmax(0,1.2fr) minmax(0,1fr);
+    grid-template-rows: auto 1fr auto auto;
+    column-gap: clamp(38px,5vw,84px);
+    max-width: 1140px;
+  }
+  .story-detail { grid-row: 2 / span 3; grid-column: 1; margin: 0; align-self: center; }
+  .story-body section:has(.story-detail) > .story-perspective { grid-column: 1 / -1; }
+  .story-body section:has(.story-detail) h2 { text-align: left; align-self: end; margin: 0; }
+  .story-body section:has(.story-detail) p { margin-bottom: 0; }
+  .story-body section:has(.story-detail) details { margin-bottom: 1rem; }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .story-detail img { transform: scale(calc(1 + (var(--zoom) - 1) * var(--approach,1))); }
+}
