@@ -11,7 +11,10 @@
   // Give a single photograph a shared identity only when both ends use that story.
   function pairPhoto(event, other) {
     const transition = event.viewTransition;
-    if (!transition || !other || reduced.matches) return;
+    if (!transition) return;
+    // A navigation may opt out while this document is being restored.
+    transition.ready.catch(() => {});
+    if (!other || reduced.matches) return;
     const path = new URL(other).pathname;
     let image = [...document.querySelectorAll('.news-item__plate a,.story-next')]
       .find(link => link.pathname === path)?.querySelector('img');

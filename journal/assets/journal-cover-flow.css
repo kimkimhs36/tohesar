@@ -1,0 +1,11 @@
+html.cover-seen .journal-with-cover :is(.sequence,.cover-passage) { display: none; }
+.journal-with-cover .cover-passage {
+  height: clamp(38px,7svh,72px);
+  background: linear-gradient(#e8dfe1,#faf6f0);
+}
+.journal-with-cover .site-header { position: sticky; top: 0; }
+.journal-with-cover #content { scroll-margin-top: 68px; }
+.journal-with-cover .opening { z-index: 6; }
+@media (prefers-reduced-motion: reduce) {
+  .journal-with-cover .cover-passage { height: 24px; }
+}

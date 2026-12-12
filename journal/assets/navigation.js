@@ -18,8 +18,8 @@
     path.startsWith('/journal/') ? '/journal/' : path.startsWith('/sitemap/') ? '/sitemap/' : '/';
   // Prefer the most specific section available in this edition's menu.
   const active=[...panel.querySelectorAll('a[href^="/journal/"]')]
-    .filter(a=>path.startsWith(a.pathname)).sort((a,b)=>b.pathname.length-a.pathname.length)[0]
-    || [...panel.querySelectorAll('a')].find(a=>a.pathname===section);
+    .filter(a=>!a.hash && path.startsWith(a.pathname)).sort((a,b)=>b.pathname.length-a.pathname.length)[0]
+    || [...panel.querySelectorAll('a')].find(a=>!a.hash && a.pathname===section);
   if(active)active.setAttribute('aria-current',active.pathname===path?'page':'location');
 
   let closing=false, timer=0, positionFrame=0, locked=false, lockedY=0, touchStartY=0;
@@ -29,6 +29,14 @@
   function setSummaryName(){
     summary.setAttribute('aria-label',menu.open?'전체 메뉴 닫기':'전체 메뉴 열기');
   }
+  panel.addEventListener('click', event => {
+    const link = event.target.closest('a');
+    if (!link || !link.hash || link.pathname !== path || link.origin !== location.origin) return;
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    // Release the scroll lock before the browser follows the fragment.
+    menu.open = false;
+    unlockDocument();
+  });
   panel.addEventListener('touchstart',event=>{
     if(event.touches.length)touchStartY=event.touches[0].clientY;
   },{passive:true});

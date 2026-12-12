@@ -9,6 +9,7 @@
   let g,queued=false;
   function measure(){
     root.classList.toggle('motion',!reduced.matches);
+    if(root.classList.contains('cover-seen')) return;
     if(reduced.matches){
       [photo,word,editorial,meta,copy,signature,cue,nav,stage].forEach(el=>el.removeAttribute('style'));
       return;

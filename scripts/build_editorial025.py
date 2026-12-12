@@ -13,31 +13,23 @@ STYLE = '<link rel="stylesheet" href="/journal/assets/discovery025.css">'
 def build():
     home = ROOT / 'index.html'
     text = home.read_text()
-    partial = (ROOT / 'journal/partials/home-editorial025.html').read_text().strip()
-    text, count = re.subn(r'<div class="home-editorial" id="content">.*?\n</div>', lambda _: partial, text, count=1, flags=re.S)
-    assert count == 1, 'Home editorial boundary missing; refusing to replace another section'
-    bridge = '<div class="cover-passage" aria-hidden="true"></div>'
-    if bridge not in text:
-        text = text.replace('<section class="journal-flow"', bridge + '\n<section class="journal-flow"', 1)
-    for asset in ('<link rel="stylesheet" href="/journal/assets/transition026.css">', '<script src="/journal/assets/transition026.js" defer></script>'):
-        if asset not in text:
-            text = text.replace('</head>', asset + '</head>', 1)
-    home.write_text(text)
+    if "<!-- COVER:JOURNAL:START -->" not in text:
+        partial = (ROOT / 'journal/partials/home-editorial025.html').read_text().strip()
+        text, count = re.subn(r'<div class="home-editorial" id="content">.*?\n</div>', lambda _: partial, text, count=1, flags=re.S)
+        assert count == 1, 'Home editorial boundary missing; refusing to replace another section'
+        bridge = '<div class="cover-passage" aria-hidden="true"></div>'
+        if bridge not in text:
+            text = text.replace('<section class="journal-flow"', bridge + '\n<section class="journal-flow"', 1)
+        for asset in ('<link rel="stylesheet" href="/journal/assets/transition026.css">', '<script src="/journal/assets/transition026.js" defer></script>'):
+            if asset not in text:
+                text = text.replace('</head>', asset + '</head>', 1)
+        home.write_text(text)
     journal = ROOT / 'journal/index.html'
     text = journal.read_text()
-    presence = (ROOT / 'journal/partials/journal-resume-presence.html').read_text(encoding='utf-8').strip()
-    text = re.sub(r'<script data-reading-presence>.*?</script>', '', text, flags=re.S)
-    text, count = re.subn(r'(<head(?:\s[^>]*)?>)', lambda m: m[1] + presence, text, count=1)
-    assert count == 1, 'Missing journal head'
     text = re.sub(r'<nav\b[^>]*class="section-nav"[^>]*>.*?</nav>', '', text, flags=re.S)
     text = re.sub(r'<link\b[^>]*href="/assets/yokohama-bluehour\.webp"[^>]*/?>', '', text)
     feature = (ROOT / 'journal/partials/journal-feature026.html').read_text().strip()
     text = re.sub(r'<section\b(?=[^>]*class="featured")(?=[^>]*id="featured")[^>]*>.*?</section>', lambda _: feature, text, count=1, flags=re.S)
-    # Keep the reading continuation in the generated journal as well as its source.
-    resume = (ROOT / 'journal/partials/journal-resume.html').read_text(encoding='utf-8').strip()
-    text = re.sub(r'<!-- JOURNAL:RESUME:START -->.*?<!-- JOURNAL:RESUME:END -->\s*', '', text, flags=re.S)
-    text, count = re.subn(r'(<section\b(?=[^>]*class="featured")(?=[^>]*id="featured")[^>]*>)', lambda m: resume + '\n' + m[1], text, count=1)
-    assert count == 1, 'Missing journal featured section'
     # Keep the discovery photographs and their credits together across rebuilds.
     for name in ('f40', 'giulia'):
         cls = 'design-large' if name == 'f40' else 'design-small'
@@ -54,7 +46,7 @@ def build():
         marker = '<link rel="stylesheet" href="/journal/assets/journal-paper.css'
         anchor = marker if marker in text else '</head>'
         text = text.replace(anchor, STYLE + anchor, 1)
-        if name == 'index.html':
+        if name == 'index.html' and '<!-- COVER:JOURNAL:START -->' not in text:
             transition = '<link rel="stylesheet" href="/journal/assets/transition026.css">'
             text = text.replace(transition, '').replace('</head>', transition + '</head>')
         path.write_text(text)

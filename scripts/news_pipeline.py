@@ -216,6 +216,23 @@ def expected_html(source: str, page: Path, items: list[dict]) -> str:
     return html
 
 
+def compose_cover(source: str, journal: str) -> str:
+    start, end = "<!-- COVER:JOURNAL:START -->", "<!-- COVER:JOURNAL:END -->"
+    require(source.count(start) == source.count(end) == 1, "Cover needs one Journal region")
+    layout = re.search(r'(<header class="site-header">.*?)</body>', journal, flags=re.S)
+    require(layout is not None and '<main id="content">' in layout[1],
+            "Journal is missing the reading layout")
+    shared = layout[1].strip()
+    shared = shared.replace('href="/journal/#', 'href="#')
+    shared = shared.replace('aria-label="TOHEŞAR 커버" data-travel="" href="/"',
+                            'aria-label="저널 처음으로" href="#content"')
+    shared = shared.replace('<h1>', '<h2>').replace('</h1>', '</h2>')
+    shared = shared.replace('href="#" aria-label="처음으로"', 'href="#content" aria-label="저널 처음으로"')
+    before, remainder = source.split(start, 1)
+    _, after = remainder.split(end, 1)
+    return before + start + "\n" + shared + "\n" + end + after
+
+
 def render_pages(root: Path, items: list[dict], *, check: bool) -> int:
     """Prepare all outputs before writing anything (fail closed)."""
     changes = []
@@ -228,6 +245,14 @@ def render_pages(root: Path, items: list[dict], *, check: bool) -> int:
         updated = expected_html(existing, relative, items)
         if existing != updated:
             changes.append((path, updated))
+        if relative == PAGES[0]:
+            cover_path = root / "index.html"
+            if cover_path.is_file():
+                cover = cover_path.read_text(encoding="utf-8")
+                if "<!-- COVER:JOURNAL:START -->" in cover:
+                    composed = compose_cover(cover, updated)
+                    if cover != composed:
+                        changes.append((cover_path, composed))
     # Newest first. Each addition links back to an older piece without rewriting the archive.
     stories = [item for item in items if item.get("article_page")]
     for index, item in enumerate(stories):

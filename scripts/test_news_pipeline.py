@@ -145,6 +145,25 @@ class PipelineTests(unittest.TestCase):
             render_pages(self.root, validate(self.root), check=True)
         self.assertEqual(original, (self.root / "journal/index.html").read_bytes())
 
+    def test_cover_rebuilds_the_journal_in_place(self):
+        front = self.root / "journal/index.html"
+        front.write_text(
+            '<body><header class="site-header"><a href="/journal/#design">Design</a></header>'
+            '<main id="content">' + FRONT + '</main></body>', encoding="utf-8")
+        cover = self.root / "index.html"
+        cover.write_text(
+            '<section id="cover">Opening</section><!-- COVER:JOURNAL:START -->'
+            'old article<!-- COVER:JOURNAL:END -->', encoding="utf-8")
+        self.save([fixture_item()])
+        items = validate(self.root)
+        render_pages(self.root, items, check=False)
+        html = cover.read_text(encoding="utf-8")
+        self.assertIn('Opening</section>', html)
+        self.assertIn('href="#design"', html)
+        self.assertIn(items[0]["title"], html)
+        self.assertNotIn("old article", html)
+        self.assertEqual(render_pages(self.root, items, check=True), 0)
+
     def test_home_uses_distinct_manufacturers(self):
         items = [fixture_item("a"), fixture_item("b"),
                  fixture_item("c", manufacturer="Ferrari")]

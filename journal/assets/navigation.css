@@ -250,3 +250,5 @@ body:has(.city-nav .journal-index[open])::before{background:rgba(36,32,44,.13)}
 @media(max-width:370px){
   body .city-nav:has(.journal-index)>a:first-child{width:103px!important}
 }
+
+.journal-index nav[aria-label="기사 탐색"] > a > strong::before { content: none; }

@@ -9,19 +9,21 @@
 <link rel="preload" as="image" href="/assets/cover-911-valentin-kremer.jpg" fetchpriority="high">
 <link rel="stylesheet" href="/creative/cover-art-max-004/fonts.css">
 <link rel="stylesheet" href="/creative/cover-art-max-004/cover.css">
-<link rel="stylesheet" href="/journal/assets/navigation.css?v=20261108">
+<link rel="stylesheet" href="/journal/assets/navigation.css?v=20261213">
 <link rel="stylesheet" href="/journal/assets/recovery015.css">
-<link rel="stylesheet" href="/journal/assets/continuum018.css">
 <link rel="stylesheet" href="/journal/assets/unified018.css">
-<link rel="stylesheet" href="/journal/assets/home-navigation019.css">
-<link rel="stylesheet" href="/journal/assets/home-editorial.css">
-<link rel="stylesheet" href="/journal/assets/field-notes-entry.css">
-<script src="/creative/cover-art-max-004/cover.js" defer></script>
-<script src="/journal/assets/navigation.js?v=20261213" defer></script>
+<script src="/creative/cover-art-max-004/cover.js?v=2" defer></script>
+<script src="/journal/assets/navigation.js?v=20261213c" defer></script>
 <script src="/journal/assets/reading-continuity.js" defer></script>
 <link rel="stylesheet" href="/journal/assets/travel.css?v=20261105b">
 <script src="/journal/assets/travel.js?v=030b" defer></script>
-<script src="/journal/assets/transition026.js" defer></script><link rel="stylesheet" href="/journal/assets/discovery025.css"><link rel="stylesheet" href="/journal/assets/transition026.css"><link rel="stylesheet" href="/journal/assets/cinematic028.css"><script src="/journal/assets/cinematic028.js" blocking="render"></script>
+<link rel="stylesheet" href="/journal/assets/discovery025.css"><link rel="stylesheet" href="/journal/assets/cinematic028.css"><script src="/journal/assets/cinematic028.js" blocking="render"></script>
+<link rel="stylesheet" href="/journal/assets/reading-journal.css">
+<link rel="stylesheet" href="/journal/assets/journal-paper.css?v=4">
+<link rel="stylesheet" href="/journal/assets/journal-editorial.css?v=5">
+<link rel="stylesheet" href="/journal/assets/journal-cover-flow.css">
+<script src="/journal/assets/journal-cover-session.js"></script>
+<script defer src="/journal/assets/journal-motion.js?v=5"></script>
 <!-- TOHESAR SEO:BEGIN -->
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://tohesar.com/">
@@ -40,8 +42,8 @@
 <script type="application/ld+json" data-tohesar-seo="034">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tohesar.com/#website","url":"https://tohesar.com/","name":"TOHEŞAR","alternateName":["토헤샤","tohesar.com"],"inLanguage":"ko-KR","publisher":{"@id":"https://tohesar.com/#organization"}},{"@type":"Organization","@id":"https://tohesar.com/#organization","name":"TOHEŞAR","url":"https://tohesar.com/","logo":"https://tohesar.com/assets/wordmark.svg"}]}</script>
 <!-- TOHESAR SEO:END -->
 </head>
-<body>
-<main>
+<body class="journal-home recovery015-journal journal-edition journal-with-cover">
+<a class="skip" href="#content">본문으로 건너뛰기</a>
 <section class="sequence" id="cover" aria-label="TOHEŞAR 자동차 저널">
 <div class="stage">
 <header class="navigation"><a class="signature" href="#cover" aria-label="TOHEŞAR 커버"><span></span></a></header>
@@ -53,45 +55,42 @@
 <div class="article-foot"><span>형태에 관한 기록</span><span aria-hidden="true">↓</span></div>
 </article>
 <figure class="photograph"><img src="/assets/cover-911-valentin-kremer.jpg" width="1200" height="1989" fetchpriority="high" alt="벽돌 건물 앞에 주차된 검은 포르쉐 911의 옆모습"><figcaption>포르쉐 911의 옆모습 · 사진 Valentin Kremer / Unsplash</figcaption></figure>
-<a class="opening" href="#journal"><span>첫 장을 펼치다</span><span aria-hidden="true">↓</span></a>
+<a class="opening" href="#content"><span>스크롤해서 읽기</span><span aria-hidden="true">↓</span></a>
 </div>
 </section>
 <div class="cover-passage" aria-hidden="true"></div>
-<section class="journal-flow" id="journal-index" aria-label="TOHEŞAR 자동차 저널">
-<header class="site-header"><a aria-label="오프닝으로 돌아가기" data-travel="" href="#cover"><img alt="TOHEŞAR" class="brand" height="255" src="/assets/wordmark.svg" width="1109"/></a><nav class="site-shortcuts" aria-label="주요 메뉴"><a href="/journal/">저널</a><a href="/journal/news/">뉴스</a></nav><details class="journal-index"><summary aria-label="전체 메뉴 열기"><span class="thz-menu-icon" aria-hidden="true"><span></span><span></span></span><span class="thz-label-menu">메뉴</span><span class="thz-label-close">닫기</span></summary>
-<nav aria-label="저널 탐색">
-<a href="/journal/"><strong>저널</strong><small>표지</small></a>
-<a href="/journal/news/"><strong>최신 기사</strong><small>자동차 소식</small></a>
-<a href="/journal/design/"><strong>디자인</strong><small>자동차의 형태와 비례</small></a>
-<a href="/journal/field-notes/001/"><strong>시각 에세이</strong><small>어떤 차는 선으로 남는다</small></a>
-<a href="/journal/issues/"><strong>특집호</strong><small>한 권씩 읽기</small></a>
-<a href="/journal/miniatures/"><strong>미니카</strong><small>Miniature Atelier</small></a>
+<!-- COVER:JOURNAL:START -->
+<header class="site-header"><a aria-label="저널 처음으로" href="#content"><img alt="TOHEŞAR" class="brand" height="255" src="/assets/wordmark.svg" width="1109"/></a><nav class="site-shortcuts" aria-label="주요 메뉴"><a href="/journal/news/">뉴스</a></nav><details class="journal-index"><summary aria-label="전체 메뉴 열기"><span class="thz-menu-icon" aria-hidden="true"><span></span><span></span></span><span class="thz-label-menu">메뉴</span><span class="thz-label-close">닫기</span></summary>
+<nav aria-label="기사 탐색">
+<a href="#latest"><strong>최신 기사</strong></a>
+<a href="#design"><strong>디자인 기사</strong></a>
+<a href="/journal/news/"><strong>전체 기사</strong></a>
 </nav></details></header>
-<div class="home-editorial" id="content">
-<header class="home-intro"><div><span class="home-edition-label">TOHEŞAR / 메인에서 고른 이야기</span><h1>자동차를 바라보는<br>또 하나의 시선.</h1></div><div class="home-intro-note"><p>자동차의 형태와 시간,<br> 그 주변의 이야기를 기록합니다.</p><nav class="home-guide" aria-label="이야기 둘러보기"><a href="/journal/">저널 전체 보기 <span aria-hidden="true">↗</span></a></nav></div></header>
-<section class="home-feature" data-reading-feature aria-labelledby="home-feature-title">
-<a class="home-feature-image" href="/journal/f40/" data-travel data-reading-link><img data-reading-image src="/journal/assets/editorial-fresh/f40-home-luca-800.webp" srcset="/journal/assets/editorial-fresh/f40-home-luca-800.webp 800w, /journal/assets/editorial-fresh/f40-home-luca-1200.webp 1200w" sizes="(max-width:700px) 100vw,70vw" width="1200" height="800" loading="lazy" alt="빛이 드는 실내에 놓인 빨간 Ferrari F40의 앞모습"></a>
-<div class="home-feature-copy">
-<p class="home-kicker" data-reading-kicker>에디터가 고른 이야기 / FERRARI F40</p>
-<h2 id="home-feature-title"><a href="/journal/f40/" data-travel data-reading-link data-reading-title>바람이 지나갈<br>자리를 남기다.</a></h2>
-<p data-reading-description>구멍과 면, 그리고 거대한 윙. 기능을 감추지 않는 차체의 아름다움.</p>
-<p class="home-reading-status" data-reading-status aria-live="polite" hidden></p>
-<div class="home-reading-meter" data-reading-meter role="progressbar" aria-label="이 기기에 저장된 읽던 위치" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden></div>
-<a class="home-link" href="/journal/f40/" data-travel data-reading-link data-reading-action>에디토리얼 읽기</a>
-<small data-reading-credit>사진: <a href="https://unsplash.com/photos/a-red-sports-car-parked-in-front-of-a-building-z3USd87EN6U">Luca Hooijer</a> / <a href="https://unsplash.com/license">Unsplash License</a> · 크기 조절 및 WebP 변환</small>
-</div></section>
-<section class="home-pair" aria-label="더 읽을 이야기"><article><a href="/journal/design/giulia/" data-travel><img src="/journal/assets/editorial-fresh/giulia-home-niescioruk-1200.webp" srcset="/journal/assets/editorial-fresh/giulia-home-niescioruk-800.webp 800w, /journal/assets/editorial-fresh/giulia-home-niescioruk-1200.webp 1200w" sizes="(max-width:700px) calc(100vw - 48px), 44vw" width="1200" height="800" loading="lazy" alt="다리 아래 주차된 빨간 Alfa Romeo Giulia의 옆모습"></a><p class="home-kicker">Alfa Romeo Giulia</p><h2><a href="/journal/design/giulia/" data-travel>비례가 말하는 것.</a></h2><p>하나의 얼굴을 만드는 선과 면의 관계.</p><small>사진: Łukasz Nieścioruk / <a href="https://unsplash.com/photos/red-ferrari-458-italia-parked-near-building-wvIM0l6NP0o">원본</a> · <a href="https://unsplash.com/license">Unsplash License</a> · 크기 조절 및 WebP 변환</small></article><article><a href="/journal/design/type-01/" data-travel><img src="/journal/assets/editorial-fresh/type01-home-jlr-1024.webp" srcset="/journal/assets/editorial-fresh/type01-home-jlr-800.webp 800w, /journal/assets/editorial-fresh/type01-home-jlr-1024.webp 1024w" sizes="(max-width:700px) calc(100vw - 48px), 44vw" width="1024" height="683" loading="lazy" alt="도로를 달리는 은색 Jaguar Type 01 공식 이미지"></a><p class="home-kicker">Jaguar Type 01</p><h2><a href="/journal/design/type-01/" data-travel>새로운 시대의 비례.</a></h2><p>낮은 지붕과 긴 앞부분이 그리는 새로운 형태.</p><small>이미지 © Jaguar Land Rover Limited · 크기 조절 및 WebP 변환 · <a href="https://media.jlr.com/jaguar/en-gb/news/2026/10/jaguar-type-01-new-era-begins">출처</a> / <a href="https://media.jlr.com/jaguar/en-gb/user-licence">이용 조건</a></small></article></section>
-<section class="field-entry field-entry--home" aria-labelledby="fieldnote-home-title">
-  <p class="field-entry__eyebrow">TOHEŞAR / FIELD NOTES 001 · VISUAL ESSAY</p>
-  <div class="field-entry__grid">
-    <div class="field-entry__copy"><h2 id="fieldnote-home-title">어떤 차는<br><em>선으로</em> 남는다.</h2><p>911은 이어 온 선으로, F40은 드러낸 기능으로, Giulia는 비례의 균형으로 기억된다. 세 자동차로 읽는 서로 다른 아름다움의 원리.</p><a class="field-entry__cta" href="/journal/field-notes/001/">새로운 시각 에세이 읽기 <span aria-hidden="true">↗</span></a></div>
-    <div class="field-entry__media"><div class="field-entry__visual" aria-label="Porsche 911, Ferrari F40, Alfa Romeo Giulia 사진"><img src="/journal/assets/editorial-fresh/911-journal-abhinand-1200.webp" width="1200" height="1500" loading="lazy" alt="건물 앞에 있는 두 대의 Porsche 911"><img src="/journal/assets/editorial-fresh/f40-home-luca-800.webp" srcset="/journal/assets/editorial-fresh/f40-home-luca-800.webp 800w, /journal/assets/editorial-fresh/f40-home-luca-1200.webp 1200w" sizes="(max-width:860px) 33vw, 18vw" width="1200" height="800" loading="lazy" decoding="async" alt="붉은 Ferrari F40의 공기 흡입구"><img src="/journal/assets/editorial-fresh/giulia-home-niescioruk-800.webp" srcset="/journal/assets/editorial-fresh/giulia-home-niescioruk-800.webp 800w, /journal/assets/editorial-fresh/giulia-home-niescioruk-1200.webp 1200w" sizes="(max-width:860px) 33vw, 18vw" width="1200" height="800" loading="lazy" decoding="async" alt="붉은 Alfa Romeo Giulia의 차체 비례"></div><small class="field-entry__label">Abhinand Venugopal · Luca Hooijer · Łukasz Nieścioruk / Unsplash. 사진 출처와 이용 조건은 기사에 표기.</small></div>
-  </div>
-</section>
+<main id="content"><div class="journal-mast"><div class="mast-signature"><span lang="en">Journal</span>
 </div>
-<footer class="site-footer"><a aria-label="TOHEŞAR Journal" data-travel="" href="/journal/"><img alt="TOHEŞAR" height="255" src="/assets/wordmark.svg" width="1109"/></a><p>자동차를 바라보는 또 하나의 시선.<br/>Design, places &amp; the things that stay.</p>
-<nav aria-label="하단 메뉴"><a href="/journal/">저널</a><a href="/journal/explore/">둘러보기</a><a href="/edition/">뉴스룸</a><a href="https://www.instagram.com/tohesar/" target="_blank" rel="noopener noreferrer" aria-label="TOHEŞAR Instagram (새 창)">Instagram</a><a href="/contact/">연락·협업</a><a href="/sitemap/">전체 구조</a></nav><small>© TOHEŞAR 2026 · INDEPENDENT AUTOMOTIVE CULTURE</small><img alt="" class="footer-symbol" height="50" src="/assets/cedilla-icon.svg" width="50"/></footer>
-</section>
+<div class="mast-intro"><h2>자동차와 그 주변의 이야기.</h2></div></div>
+<section aria-labelledby="featured-title" class="featured" id="featured"><a aria-label="Porsche 911 이야기 읽기" class="feature-image image-link" data-travel href="/journal/911/"><img src="/journal/assets/editorial-fresh/911-journal-abhinand-1200.webp" srcset="/journal/assets/editorial-fresh/911-journal-abhinand-800.webp 800w, /journal/assets/editorial-fresh/911-journal-abhinand-1200.webp 1200w" sizes="(max-width:700px) 100vw, 60vw" width="1200" height="1500" alt="건물 앞에 놓인 두 대의 Porsche 911" fetchpriority="high"></a><div class="feature-copy"><span class="eyebrow">PORSCHE 911</span><h2 id="featured-title"><a data-travel href="/journal/911/">형태가 시간을 <br>통과하는 방식<span class="title-period">.</span></a></h2><p>낮은 보닛, 둥글게 떨어지는 지붕, 넓은 뒤쪽 어깨. 변하면서도 같은 차로 남는 911의 선을 따라가다.</p><a class="text-link" data-travel href="/journal/911/">이야기 읽기</a><small>사진 <a href="https://unsplash.com/photos/a-silver-car-parked-in-front-of-a-garage-RhczKSVd860">Abhinand Venugopal</a> / <a href="https://unsplash.com/license">Unsplash License</a> · 크기 조절 및 WebP 변환</small></div></section>
+
+
+<section aria-labelledby="latest-title" class="latest section-pad" id="latest"><div class="section-heading"><div><h2 id="latest-title"><a data-travel="" href="/journal/news/">자동차의 오늘.</a></h2></div><a class="text-link" data-travel="" href="/journal/news/">기사 전체 보기</a></div><div class="news-list" data-limit="3" data-news-list="">
+<!-- NEWS:START --><article class="news-item news-item--illustrated" id="tamiya-clic-loc-volkswagen-type-2" data-topic="design"><figure class="news-item__plate"><a href="/journal/news/tamiya-clic-loc-volkswagen-type-2/" tabindex="-1" aria-hidden="true"><img src="/journal/news/tamiya-clic-loc-volkswagen-type-2/type-2-parts.jpg" width="1378" height="1033" alt="붉은 바탕에 놓인 파랑과 빨강의 폭스바겐 삼바 모형. 파란 차 오른쪽에는 창문이 뚫린 흰색 차체 윗부분이 놓여 있다." fetchpriority="high"></a><figcaption>타미야 타입 2 두 대와 조립 전 부품들</figcaption></figure><div class="news-date"><time datetime="2026-12-12">2026.12.12</time><span>Tamiya / DESIGN</span></div><h3><a href="/journal/news/tamiya-clic-loc-volkswagen-type-2/">두 색을 잇는 선, 타미야의 타입 2</a></h3><div class="news-item__copy"><p>파란 버스 오른쪽에 흰 지붕이 하나 더 있다. 창틀을 지나 폭스바겐 엠블럼 아래의 꼭짓점까지 한 조각이다. 타미야의 1:24 타입 2에서는 흰색을 통째로 손에 들 수 있다.</p><a class="news-source" href="https://car.watch.impress.co.jp/docs/news/2162803.html" target="_blank" rel="noopener noreferrer">Car Watch · 원문 읽기 ↗</a></div><a class="news-arrow" href="/journal/news/tamiya-clic-loc-volkswagen-type-2/" aria-label="두 색을 잇는 선, 타미야의 타입 2 기사 읽기">↗</a></article><article class="news-item news-item--photograph" id="honda-prelude-interlagos-time-trial" data-topic="culture"><figure class="news-item__plate"><a href="/journal/news/honda-prelude-interlagos-time-trial/" tabindex="-1" aria-hidden="true"><img src="/journal/news/honda-prelude-interlagos-time-trial/interlagos-senna-s-2024.webp" width="1536" height="864" alt="연녹색 런오프를 따라 굽어지는 실제 인터라고스 세나 S" loading="lazy" decoding="async"></a><figcaption>인터라고스 세나 S · 2024년 실제 서킷</figcaption></figure><div class="news-date"><time datetime="2026-12-11">2026.12.11</time><span>Honda / CULTURE</span></div><h3><a href="/journal/news/honda-prelude-interlagos-time-trial/">인터라고스의 한 바퀴, 혼다 프렐류드 Gr.3</a></h3><div class="news-item__copy"><p>상파울루 인터라고스의 첫 구간인 세나 S를 혼다 프렐류드로 통과한다. 12월 11일 시작된 혼다 레이싱의 온라인 타임 트라이얼은 실제 서킷을 재현한 ‘그란 투리스모 7’에서 한 바퀴의 기록을 겨룬다.</p><a class="news-source" href="https://global.honda/en/topics/2026/c_2026-12-05eng.html" target="_blank" rel="noopener noreferrer">Honda Global Newsroom · 원문 읽기 ↗</a></div><a class="news-arrow" href="/journal/news/honda-prelude-interlagos-time-trial/" aria-label="인터라고스의 한 바퀴, 혼다 프렐류드 Gr.3 기사 읽기">↗</a></article><article class="news-item news-item--photograph" id="maserati-tridente-hidden-screen" data-topic="design"><figure class="news-item__plate"><a href="/journal/news/maserati-tridente-hidden-screen/" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/wJQ4xQVCXLc/hqdefault.jpg" width="480" height="360" alt="마세라티 데이 2026 · 공식 공개 영상" loading="lazy" decoding="async"></a><figcaption>마세라티 데이 2026 · 공식 공개 영상</figcaption></figure><div class="news-date"><time datetime="2026-12-11">2026.12.11</time><span>Maserati / DESIGN</span></div><h3><a href="/journal/news/maserati-tridente-hidden-screen/">마세라티 트리덴테, 화면이 사라진 자리</a></h3><div class="news-item__copy"><p>긴 보닛 끝에 금속 삼지창이 놓이고 푸른 도장은 빛을 따라 결이 달라진다. 마세라티가 12월 10일 모데나에서 공개한 4인승 트리덴테는 대시보드의 화면을 필요할 때만 드러낸다.</p><a class="news-source" href="https://www.motor1.com/news/818223/maserati-tridente-engine-interiors-design/" target="_blank" rel="noopener noreferrer">Motor1 · 원문 읽기 ↗</a></div><a class="news-arrow" href="/journal/news/maserati-tridente-hidden-screen/" aria-label="마세라티 트리덴테, 화면이 사라진 자리 기사 읽기">↗</a></article><!-- NEWS:END --></div></section>
+<section class="design" id="design" aria-label="디자인 에세이"><div class="design-duet">
+<article class="design-large">
+<a href="/journal/f40/" class="design-print" data-travel>
+<img src="/journal/assets/editorial-fresh/f40-journal-federico-1200.webp" srcset="/journal/assets/editorial-fresh/f40-journal-federico-800.webp 800w, /journal/assets/editorial-fresh/f40-journal-federico-1200.webp 1200w" sizes="(max-width:760px) 100vw, 50vw" width="1200" height="1800" loading="lazy" alt="어두운 전시 공간에서 비치는 빨간 Ferrari F40의 앞부분">
+<div class="design-title"><span lang="en">Ferrari F40</span><h3>바람이 지나갈 자리를 남기다</h3></div>
+</a>
+<small>사진 <a href="https://unsplash.com/photos/a-red-sports-car-parked-in-a-garage-qtnx7bopVmw">Federico Velazco</a> / <a href="https://unsplash.com/license">Unsplash License</a> · 크기 조절 및 WebP 변환</small>
+</article>
+<article class="design-small">
+<a href="/journal/design/giulia/" class="design-print" data-travel>
+<img src="/journal/assets/editorial-fresh/giulia-journal-panyukov-1200.webp" srcset="/journal/assets/editorial-fresh/giulia-journal-panyukov-800.webp 800w, /journal/assets/editorial-fresh/giulia-journal-panyukov-1200.webp 1200w" sizes="(max-width:760px) 100vw, 50vw" width="1200" height="1500" loading="lazy" alt="저녁 햇살 아래 Alfa Romeo Giulia의 앞모습">
+<div class="design-title"><span lang="en">Alfa Romeo Giulia</span><h3>비례가 말하는 것</h3></div>
+</a>
+<small>사진 <a href="https://unsplash.com/photos/black-porsche-911-on-brown-field-cMgfCpNAfzg">D Panyukov</a> / <a href="https://unsplash.com/license">Unsplash License</a> · 크기 조절 및 WebP 변환</small>
+</article></div></section>
 </main>
+<footer class="journal-colophon"><a href="#content" aria-label="저널 처음으로"><img alt="TOHEŞAR" src="/assets/wordmark.svg" width="1109" height="255"></a></footer>
+<!-- COVER:JOURNAL:END -->
 </body>
 </html>
