@@ -4,6 +4,80 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "daytona-penske-wet-test",
+      "title": "데이토나에 비가 더 내리자",
+      "summary": "7번 포르쉐의 검은 바퀴 두 개에 파란 원이 하나씩 그려져 있다. 데이토나에서 팀 펜스케가 반긴 건 그 바퀴 아래로 빗물이 더 세차게 떨어지는 순간이었다.",
+      "manufacturer": "Porsche",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "btLeppbzv5U",
+        "caption": "데이토나 12월 테스트의 7번 포르쉐 963 · IMSA Official"
+      },
+      "image_usage": "IMSA 공식 YouTube 미리보기에서 원본 영상으로 직접 연결. 별도 복제나 편집 없음.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-13",
+      "registered_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "verification": "IMSA의 공식 영상과 테스트 참가 명단, Sportscar365의 첫 세션 기록과 팀 펜스케 인터뷰를 대조했다.",
+      "source": "IMSA Official",
+      "source_title": "IMSA Sights & Sounds | 2026 December Test",
+      "url": "https://www.youtube.com/watch?v=btLeppbzv5U",
+      "source_published_at": "2026-12-12T08:36:24-08:00",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "비가 두 번 지나간 오전",
+          "text": "12월 12일 IMSA가 공개한 데이토나 테스트 영상의 표지에 포르쉐 963이 옆모습을 드러냈다. 이틀 전인 10일 오전, 두 차례 장대비가 쏟아진 첫 세션에서 가장 빠른 한 바퀴를 돈 차가 이 7번이다. 세 시간 반 동안 이어진 주행에서 마지막 한 시간은 노면이 말라 갔다. 줄리앙 안들라우어가 세운 기록은 1분 37초 361. 같은 팀 케빈 에스트레의 6번과는 0.099초 차이였다.",
+          "sources": [
+            "primary",
+            "entry",
+            "times",
+            "track"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "빗줄기가 굵어진 순간",
+          "text": "팀 펜스케의 조너선 듀기드 사장은 모터스포츠 전문지 스포트스카365에 주행을 시작하고 한 시간 반쯤 지나 빗줄기가 굵어져서 기뻤다고 말했다. 미쉐린이 올해 내놓은 빗길용 타이어를 팀이 처음으로 제대로 시험할 기회였다. 6번 차에 이름을 올린 라우린 하인리히는 이 타이어를 끼고 달리는 것 자체가 처음이었다.",
+          "sources": [
+            "track",
+            "entry"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "원이 닿는 자리",
+          "text": "사진에서 도로는 잿빛으로 길게 번지고, 파란 원은 또렷이 남았다. 시선을 원의 맨 아래로 옮기면 검은 고무와 아스팔트의 경계가 슬쩍 사라진다. 저 좁은 자리에 물이 고이면 운전대에 어떤 감촉이 올라올까. 이제 사진을 다시 보면 차가 지나갈 쪽보다 바퀴가 막 밟고 떠난 쪽이 궁금해진다.",
+          "sources": [
+            "primary",
+            "track"
+          ]
+        }
+      ],
+      "references": {
+        "primary": {
+          "label": "IMSA · 데이토나 12월 테스트 공식 영상",
+          "url": "https://www.youtube.com/watch?v=btLeppbzv5U"
+        },
+        "entry": {
+          "label": "IMSA · 프리시즌 테스트 참가 명단",
+          "url": "https://www.imsa.com/wp-content/uploads/sites/32/2026/12/09/2027_PreSeasonTest_OfficialEntryList.pdf"
+        },
+        "times": {
+          "label": "Sportscar365 · 존 데기스의 첫 세션 기록",
+          "url": "https://sportscar365.com/imsa/iwsc/andlauer-leads-penske-porsche-1-2-in-first-session-at-daytona/"
+        },
+        "track": {
+          "label": "Sportscar365 · 데이토나 현장 취재와 팀 펜스케 인터뷰",
+          "url": "https://sportscar365.com/imsa/iwsc/daytona-thursday-notebook-24/"
+        }
+      },
+      "announcement_date": "2026-12-12",
+      "article_page": true
+    },
+    {
       "id": "jay-leno-dodge-charger-super-bee",
       "title": "노란 차저와 레노의 오른발",
       "summary": "노란 글씨로 큼직하게 쓴 ‘SUPER BEE’ 아래, 같은 빛깔의 닷지 차저가 서 있다. 차 옆에 선 제이 레노에게는 600마력을 다루는 나름의 순서가 있다. 바퀴가 먼저 구르고, 오른발은 그다음이다.",
