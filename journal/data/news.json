@@ -1,8 +1,105 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-12",
+  "verified_at": "2026-12-13",
   "mode": "curated-snapshot",
   "items": [
+    {
+      "id": "honda-super-one-woven-violet",
+      "title": "혼다 슈퍼원, 실로 짠 보라",
+      "summary": "앞바퀴 위로 연분홍빛이 번지고, 그 아래로 짙은 보라가 고인다. 혼다 슈퍼원의 문을 열면 시트에서도 보라색을 만날 수 있다. 이번에는 파란 바탕에 분홍색 실을 섞어 만든 색이다.",
+      "manufacturer": "Honda",
+      "topic": "design",
+      "image": "/journal/news/honda-super-one-woven-violet/boost-violet.jpg",
+      "image_source": "https://prcdn.freetls.fastly.net/release_image/36780/33/36780-33-87c1bb9e22ac39a17c41fe0eb3518dfb-3900x2637.jpg",
+      "image_licence": "https://prtimes.jp/main/html/kiyaku",
+      "story_cover": {
+        "width": 3900,
+        "height": 2637,
+        "caption": "혼다 슈퍼원 · 부스트 바이올렛 펄과 블랙",
+        "alt": "푸른 하늘 아래 도로를 달리는 보라색 혼다 슈퍼원. 검은 지붕 아래로 앞바퀴와 뒷바퀴를 잇는 밝은 빛이 비친다.",
+        "credit": "자료 제공 일본유행색협회",
+        "licence_label": "보도 이용 조건",
+        "changes": "원본"
+      },
+      "image_usage": "일본유행색협회가 PR TIMES에 공개한 수상 차량 자료 이미지 두 장을 보도 규약 제3조에 따라 원본으로 사용.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "verification": "일본유행색협회의 12월 12일 심사 결과와 PR-CAST 보도, 혼다 디자인의 개발자 인터뷰를 대조했다.",
+      "registered_at": "2026-12-13",
+      "source": "JAFCA",
+      "source_title": "モビリティのカラーデザインコンテスト「オートカラーアウォード2026」グランプリは、株式会社本田技術研究所「Super-ONE」のブーストバイオレット・パール＆ブラックに決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000000033.000036780.html",
+      "source_published_at": "2026-12-12T18:04:00+09:00",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "보라와 검정, 그리고 짙은 회색",
+          "text": "혼다 슈퍼원이 12월 12일 도쿄에서 열린 오토 컬러 어워드 2026에서 그랑프리를 받았다. 일본유행색협회가 11개 후보 중에서 고른 건 부스트 바이올렛 펄과 검은색을 두른 차체에 짙은 회색 실내를 맞춘 조합이다. 심사단은 과감한 보라가 차의 기세를 살리면서 일본 대중문화의 한 면을 담아냈다고 평가했다.",
+          "sources": [
+            "primary",
+            "press"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "시제차 한 대에 두 가지 보라",
+          "text": "색과 소재를 맡은 디자이너 고쇼지(古小路実和)가 처음 떠올린 건 구름 위로 솟는 푸른 번개 ‘블루 제트’였다. 지난 4월 혼다 디자인과의 인터뷰에서 그가 들려준 이야기다. 보라색을 두고 개발팀 안에서 의견이 갈리자 시제차 한 대를 빌렸다. 절반은 강렬한 보라로, 나머지 절반은 차분한 보라로 칠했다. 일주일 가까이 회사에 세워 둔 그 차에 직원들이 모여들었다. 고쇼지는 실물을 보여준 일이 색을 채택하는 데 힘이 됐다고 말했다.",
+          "sources": [
+            "design"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "파란 그물에 분홍색 실",
+          "text": "앞좌석 안쪽의 파란 띠에는 분홍색 실이 숨어 있다. 두 색을 함께 짠 메시 원단은 보는 각도에 따라 파랑이 분홍이나 보라로 바뀐다. 고쇼지는 문을 열고 차에 오를 때 이 변화를 느끼도록 했다고 설명했다.",
+          "sources": [
+            "design",
+            "primary"
+          ],
+          "plate": {
+            "image": "/journal/news/honda-super-one-woven-violet/interior.jpg",
+            "image_source": "https://prcdn.freetls.fastly.net/release_image/36780/33/36780-33-8db1b1f2811ea3f37ad693e5056deebb-3900x2427.jpg",
+            "image_licence": "https://prtimes.jp/main/html/kiyaku",
+            "story_cover": {
+              "width": 3900,
+              "height": 2427,
+              "caption": "다크 그레이 실내와 앞좌석 안쪽의 메시 원단",
+              "alt": "혼다 슈퍼원 앞좌석을 뒤에서 본 모습. 운전석과 조수석의 안쪽 가장자리를 따라 파란색 원단이 마주 본다.",
+              "credit": "자료 제공 일본유행색협회",
+              "licence_label": "보도 이용 조건",
+              "changes": "원본"
+            }
+          }
+        },
+        {
+          "kind": "analysis",
+          "heading": "빈자리에서 완성되는 무늬",
+          "text": "실내 사진 아래쪽을 한 손으로 반쯤 가려 본다. 좌석 하나만 보면 파란 띠가 한쪽으로 쏠려 있다. 손을 떼면 반대편 좌석에서 또 하나의 파란 띠가 나타난다. 둘 사이에 컵 홀더를 두고 한 쌍의 괄호가 생긴다. 이 작은 차의 무늬가 가장 잘 보이는 순간은 두 자리가 다 비어 있을 때다.",
+          "sources": [
+            "primary",
+            "design"
+          ]
+        }
+      ],
+      "references": {
+        "primary": {
+          "url": "https://prtimes.jp/main/html/rd/p/000000033.000036780.html",
+          "label": "일본유행색협회 · 심사 결과와 사진"
+        },
+        "press": {
+          "url": "https://pr-cast.jp/releases/7709",
+          "label": "PR-CAST 편집부 · 수상 배색"
+        },
+        "design": {
+          "url": "https://global.honda/jp/design/interview/202604super-one_interior/",
+          "label": "혼다 디자인 · 실내와 색을 설계한 두 사람"
+        }
+      },
+      "article_page": true,
+      "announcement_date": "2026-12-12"
+    },
     {
       "id": "tamiya-clic-loc-volkswagen-type-2",
       "title": "두 색을 잇는 선, 타미야의 타입 2",
