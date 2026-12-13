@@ -4,6 +4,91 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "trd-super-street-concept",
+      "title": "지붕과 나란히, TRD의 날개",
+      "summary": "붉은 후미등 위로 가느다란 흰 선이 두 개 보인다. 하나는 뒷유리를 따라 내려오고, 다른 하나는 허공을 가로지른다. TRD가 50주년을 맞아 공개한 ‘슈퍼 스트리트 콘셉트’의 뒷모습이다.",
+      "manufacturer": "TRD",
+      "topic": "design",
+      "image": "/journal/news/trd-super-street-concept/super-street.png",
+      "image_source": "https://prcdn.freetls.fastly.net/release_image/156291/50/156291-50-aecb1832efafc9377335d13f5a647f98-3072x2048.png",
+      "image_licence": "https://prtimes.jp/main/html/kiyaku",
+      "story_cover": {
+        "width": 3072,
+        "height": 2048,
+        "caption": "TRD 슈퍼 스트리트 콘셉트 공개 이미지",
+        "alt": "어두운 배경에서 붉은 후미등이 켜진 차의 오른쪽 뒤를 본 모습. 리어 윙의 윗선과 둥글게 휘어지는 지붕이 빛을 받는다.",
+        "credit": "이미지 토요타 커스터마이징 앤드 디벨롭먼트",
+        "licence_label": "보도 이용 조건",
+        "changes": "원본 · 본문 부분 확대"
+      },
+      "image_usage": "토요타 커스터마이징 앤드 디벨롭먼트가 PR TIMES에 공개한 출품 예고 이미지를 보도 규약 제3조에 따라 사용. 원본 유지, 본문에서 일부 확대 표시.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-13",
+      "registered_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "verification": "TRD의 12월 9일 발표와 10일 Car Watch 보도를 대조하고 TRD 공식 연표 및 배포 이미지를 확인했다.",
+      "source": "Car Watch",
+      "source_title": "TRD、50周年を祝うコンセプトカー「TRD“Super Street Concept”」を東京オートサロン2027で公開",
+      "url": "https://car.watch.impress.co.jp/docs/news/2163636.html",
+      "source_published_at": "2026-12-10T15:43:00+09:00",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "1월, 마쿠하리 멧세에서",
+          "text": "토요타 커스터마이징 앤드 디벨롭먼트는 12월 9일 이 이미지 한 장과 함께 전시 계획을 발표했다. 슈퍼 스트리트 콘셉트(Super Street Concept)의 프로토타입은 2027년 1월 15일 도쿄 오토살롱에서 공개될 예정이다. 전시 장소는 일본 지바시 마쿠하리 멧세다. TRD는 17일까지 이곳에서 지난 50년을 돌아보는 영상과 연표, 제품도 함께 선보일 계획이다.",
+          "sources": [
+            "trd",
+            "primary",
+            "image"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "경주차의 외장을 입고",
+          "text": "TRD라는 이름은 1976년 모터스포츠 부품의 상표가 토스코(TOSCO)에서 TRD로 바뀌면서 등장했다. TRD의 제품 연표에는 경주차의 모습을 도로로 옮긴 두 대가 있다. 1994년 출시한 TRD 3000GT에는 전일본 GT 선수권을 달린 수프라의 외장을 입혔다. 4년 뒤 나온 TRD 2000GT는 같은 대회 GT300 클래스에 출전한 MR2의 외장을 가져왔다.",
+          "sources": [
+            "heritage"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "두 선 사이의 검은 틈",
+          "text": "이 차의 끝은 어디일까. 붉은 후미등을 따라 왼쪽으로 가면 트렁크 모서리에서 눈이 멎는다. 시선을 조금 올리면 리어 윙이 그보다 더 멀리 뻗어 있다. 두 지지대 사이로는 비스듬히 내려오는 뒷유리의 윤곽이 보인다. 차체가 끝난 뒤에도 허공에 한 줄이 더 남는다.",
+          "sources": [
+            "image",
+            "trd"
+          ],
+          "cover_detail": {
+            "x": 29,
+            "y": 27,
+            "zoom": 1.82,
+            "caption": "리어 윙 아래로 비스듬히 내려오는 뒷유리의 윤곽"
+          }
+        }
+      ],
+      "references": {
+        "primary": {
+          "label": "Car Watch · 도쿄 오토살롱 출품 보도",
+          "url": "https://car.watch.impress.co.jp/docs/news/2163636.html"
+        },
+        "trd": {
+          "label": "TRD · 12월 9일 출품 발표",
+          "url": "https://www.trdparts.jp/release/2026_tas.html"
+        },
+        "heritage": {
+          "label": "TRD · 1976년부터 이어진 제품 연표",
+          "url": "https://trd-motorsports.jp/heritage-2.html"
+        },
+        "image": {
+          "label": "토요타 커스터마이징 앤드 디벨롭먼트 · 공개 이미지",
+          "url": "https://prtimes.jp/main/html/rd/p/000000050.000156291.html"
+        }
+      },
+      "announcement_date": "2026-12-09",
+      "article_page": true
+    },
+    {
       "id": "honda-super-one-woven-violet",
       "title": "혼다 슈퍼원, 실로 짠 보라",
       "summary": "앞바퀴 위로 연분홍빛이 번지고, 그 아래로 짙은 보라가 고인다. 혼다 슈퍼원의 문을 열면 시트에서도 보라색을 만날 수 있다. 이번에는 파란 바탕에 분홍색 실을 섞어 만든 색이다.",
