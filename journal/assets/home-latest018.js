@@ -18,7 +18,7 @@ fetch('/journal/data/news.json',{cache:'no-cache'})
     time.dateTime=n.published_at;
     date.append(time,el('span',null,(n.manufacturer||'AUTOMOTIVE')+' / '+(topics[n.topic]||'NEWS')));
     const title=el('h3'),link=el('a',null,n.title);link.href=n.url;link.target='_blank';link.rel='noopener noreferrer external';title.append(link);
-    const right=el('div'),desc=el('p',null,n.summary),source=el('a','news-source',(n.source||'공식 발행처')+' · 원문 읽기 ↗');
+    const right=el('div'),desc=el('p',null,n.summary),source=el('a','news-source',(n.source||'공식 발행처')+' · 원문 읽기');
     source.href=n.url;source.target='_blank';source.rel='noopener noreferrer external';right.append(desc,source);
     entry.append(date,title,right);nodes.append(entry);
   });

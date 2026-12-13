@@ -152,11 +152,8 @@ def render(item: dict, *, illustrated=False) -> str:
     if item.get("article_page"):
         target = f'/journal/news/{q("id")}/'
         main_link = f'<a href="{target}">{q("title")}</a>'
-        arrow = f'<a class="news-arrow" href="{target}" aria-label="{q("title")} 기사 읽기">↗</a>'
     else:
         main_link = f'<a href="{q("url")}" target="_blank" rel="noopener noreferrer">{q("title")}</a>'
-        arrow = (f'<a class="news-arrow" href="{q("url")}" target="_blank" '
-                 f'rel="noopener noreferrer" aria-label="{q("title")} 원문 새 탭에서 읽기">↗</a>')
     media = ""
     style = "news-item"
     if item.get("article_page"):
@@ -174,8 +171,7 @@ def render(item: dict, *, illustrated=False) -> str:
         f'<span>{q("manufacturer")} / {TOPICS[item["topic"]]}</span></div>'
         f'<h3>{main_link}</h3><div class="news-item__copy"><p>{q("summary")}</p>'
         f'<a class="news-source" href="{q("url")}" target="_blank" '
-        f'rel="noopener noreferrer">{q("source")} · 원문 읽기 ↗</a></div>'
-        f'{arrow}'
+        f'rel="noopener noreferrer">{q("source")} · 원문 읽기</a></div>'
         '</article>'
     )
 

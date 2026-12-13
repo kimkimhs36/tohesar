@@ -117,7 +117,7 @@ def render_cover(row, *, inset=False):
     else:
         video = cover["youtube"]
         picture = (f'<a class="story-video-link" href="https://www.youtube.com/watch?v={video}" '
-                   f'rel="noopener noreferrer">{picture}<span>공식 영상 보기 ↗</span></a>')
+                   f'rel="noopener noreferrer">{picture}<span>공식 영상 보기</span></a>')
         note = ""
     links = "".join(link(item["url"], item["label"]) for item in cover.get("links", []))
     style = "story-visual story-inset" if inset else "story-visual"
@@ -151,7 +151,7 @@ def next_story(row):
     return (
         f'<a class="story-next" href="/journal/news/{escape(row["id"])}/">'
         f'<span class="next-print">{cover_picture(row, lazy=True)}</span>'
-        f'<span class="next-copy"><small>이어서 읽기 <span aria-hidden="true">↗</span></small>'
+        f'<span class="next-copy"><small>이어서 읽기</small>'
         f'<strong>{escape(row["title"])}</strong></span></a>'
     )
 

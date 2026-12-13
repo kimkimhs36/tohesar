@@ -71,3 +71,14 @@
   .next-reading__grid{margin-top:26px}
 }
 @media(prefers-reduced-motion:reduce){.next-reading__photo img{transition:none}}
+/* One return path after the next essay. */
+.next-reading { background:linear-gradient(155deg,#faf6f0,#f6e6dc 72%,#eee5ea); padding-block:clamp(44px,6vw,86px); }
+.next-reading .next-reading__deck { font-size:clamp(16px,1.28vw,18px); color:#504343; line-height:1.85; }
+.next-reading .next-reading__overline { font-size:12px; letter-spacing:.04em; }
+.next-reading .next-reading__overline span:first-child { color:#764638; }
+.next-reading .next-reading__foot { justify-content:flex-end; padding-top:14px; margin-top:26px; }
+.next-reading .next-reading__foot a { font-size:14px; display:inline-flex; min-height:44px; align-items:center; }
+main:has(.next-reading) .article-return026 { display:none; }
+main:has(.next-reading) ~ .site-footer { background:#faf6f0; padding:36px 0; display:grid; place-items:center; }
+main:has(.next-reading) ~ .site-footer > :is(p,nav,small,.footer-symbol) { display:none; }
+main:has(.next-reading) ~ .site-footer a img { width:110px; height:auto; }

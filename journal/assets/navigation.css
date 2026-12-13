@@ -42,7 +42,6 @@ body:has(.journal-index[open]) .journal-flow:has(.journal-index[open]){z-index:1
 .journal-index nav>a:hover{color:#805d78;transform:translateX(4px)}
 .journal-index nav>a[aria-current]{color:#8b667e}
 .journal-index nav>.index-cover{min-height:44px;margin-top:12px;justify-content:flex-start;border:0;font-size:11px;letter-spacing:-.015em}
-.journal-index nav>.index-cover::after{content:"↗";margin-left:8px}
 .journal-index summary:focus-visible,.journal-index nav>a:focus-visible{outline:2px solid #806776;outline-offset:3px}
 .visual-page .journal-index summary{color:inherit}
 .visual-page .journal-index nav{color:#343143}
@@ -252,3 +251,22 @@ body:has(.city-nav .journal-index[open])::before{background:rgba(36,32,44,.13)}
 }
 
 .journal-index nav[aria-label="기사 탐색"] > a > strong::before { content: none; }
+/* A shallow curve echoes the roofline beneath a reading link. */
+body.journal-edition :is(.featured,.latest) a.text-link,
+body .next-reading a.next-reading__cta {
+  position:relative; display:inline-flex; align-items:center;
+  min-height:46px; width:fit-content; padding:0 2px 4px; margin-right:0;
+  border:0; background:none; text-decoration:none;
+  font:500 14px/1.4 "Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  letter-spacing:-.018em; color:#663e36;
+}
+body.journal-edition :is(.featured,.latest) a.text-link::after,
+body .next-reading a.next-reading__cta::after {
+  content:""; position:absolute; inset:auto 0 3px; height:7px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 7' preserveAspectRatio='none'%3E%3Cpath d='M0 6 C32 6 41 1 62 1 S84 5 96 5' fill='none' stroke='%23935441' stroke-width='1.15'/%3E%3C/svg%3E") center/100% 100% no-repeat;
+  transform-origin:left;
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  body :is(.featured,.latest,.next-reading) a:is(.text-link,.next-reading__cta)::after { transition:transform .42s ease; }
+  body :is(.featured,.latest,.next-reading) a:is(.text-link,.next-reading__cta):hover::after { transform:scaleX(1.13); }
+}

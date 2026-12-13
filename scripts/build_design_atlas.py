@@ -76,7 +76,7 @@ for current in [i for i in items if i['kind']!='news']:
         body+=f'<p class="continuation-credit">{e(i["image_credit"])} · <a href="{e(i["image_source"])}">이미지 출처</a>'+ (f' / <a href="{e(i["image_licence"])}">이용 조건</a>' if i['image_licence'].startswith('https:') else '')+'</p>'
 
     s=p.read_text()
-    s=s.replace('<a href="/journal/issues/001/" data-travel>ISSUE 001에서 함께 읽기 ↗</a></aside>', '<nav class="continuation-return" aria-label="저널과 에디션으로 돌아가기"><a href="/journal/issues/001/" data-travel>ISSUE 001에서 함께 읽기</a><a href="/journal/" data-travel>Journal로 돌아가기</a></nav></aside>')
+    s=s.replace('<a href="/journal/issues/001/" data-travel>ISSUE 001에서 함께 읽기</a></aside>', '<nav class="continuation-return" aria-label="저널과 에디션으로 돌아가기"><a href="/journal/issues/001/" data-travel>ISSUE 001에서 함께 읽기</a><a href="/journal/" data-travel>Journal로 돌아가기</a></nav></aside>')
     if '<!-- RELATED:START -->' not in s:
         s=s.replace('<footer', '<aside class="metadata-related"><span class="eyebrow">RELATED / 함께 읽는 형태</span><div><!-- RELATED:START --><!-- RELATED:END --></div><nav class="continuation-return" aria-label="저널과 에디션으로 돌아가기"><a href="/journal/issues/001/" data-travel>ISSUE 001에서 함께 읽기</a><a href="/journal/" data-travel>Journal로 돌아가기</a></nav></aside><footer',1)
     s=re.sub('<!-- RELATED:START -->.*?<!-- RELATED:END -->',lambda _:'<!-- RELATED:START -->'+body+'<!-- RELATED:END -->',s,flags=re.S);p.write_text(s)

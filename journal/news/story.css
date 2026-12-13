@@ -80,8 +80,8 @@ a:focus-visible, summary:focus-visible { outline: 2px solid #885240; outline-off
   word-break: keep-all;
   text-wrap: balance;
 }
-.story-body section p { margin-block: .8em; font-size: clamp(16px,1.4vw,18px); }
-.story-sources { color: var(--faded); font-size: .8rem; }
+.story-body section p { margin-block: .8em; font-size: clamp(17px,1.4vw,18px); line-height:1.9; }
+.story-sources { color: var(--faded); font-size: .875rem; }
 .story-sources summary { display: flex; align-items: center; gap: 10px; min-height: 44px; width: fit-content; cursor: pointer; }
 .story-sources summary::-webkit-details-marker { display: none; }
 .story-sources summary::after { content: "+"; font: 16px Georgia,serif; }
@@ -93,7 +93,7 @@ a:focus-visible, summary:focus-visible { outline: 2px solid #885240; outline-off
 .story-body section[data-kind="analysis"] { border-top: 1px solid var(--rule); padding-top: 2.3rem; }
 .story-perspective { display: block; margin-bottom: 14px; font-size: .76rem; color: #835541; letter-spacing: .11em; }
 .story-end { padding: 0 var(--gutter) max(20px,env(safe-area-inset-bottom)); }
-.story-end nav { font-size: .8rem; }
+.story-end nav { font-size: .875rem; }
 .story-end nav { display: flex; justify-content: space-between; border-top: 1px solid var(--rule); }
 .story-end nav a { text-decoration: none; padding-block: 17px; }
 @media(min-width: 750px) {
@@ -148,7 +148,8 @@ a:focus-visible, summary:focus-visible { outline: 2px solid #885240; outline-off
 .next-print img[src*="ytimg.com"] { aspect-ratio:16/9; object-fit:cover; }
 .next-copy { display:grid; gap:12px; }
 .next-copy small { color:var(--faded); font-size:.78rem; letter-spacing:.05em; }
-.next-copy small span { margin-left:8px; }
+.next-copy small { display:flex; gap:14px; align-items:center; }
+.next-copy small::after { content:""; width:42px; height:1px; background:currentColor; opacity:.52; }
 .next-copy strong { font:400 clamp(26px,3vw,40px)/1.34 var(--display); letter-spacing:-.055em; word-break:keep-all; text-wrap:balance; }
 @media (max-width:700px) {
   .story-next { grid-template-columns:1fr; gap:22px; }
@@ -259,7 +260,7 @@ html:has(.photo-room[open]) { overflow:hidden; }
   padding: 12px var(--gutter) 0;
   color: var(--faded);
   line-height: 1.65;
-  font-size: .745rem;
+  font-size: .81rem;
   word-break: keep-all;
 }
 .story-detail figcaption span { display: block; }

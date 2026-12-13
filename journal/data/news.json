@@ -227,7 +227,7 @@
               "links": [
                 {
                   "url": "https://www.youtube.com/watch?v=IVgfjeaNR04",
-                  "label": "조립 영상 ↗"
+                  "label": "조립 영상"
                 }
               ]
             }
@@ -392,7 +392,7 @@
         "links": [
           {
             "url": "https://global.honda/en/topics/2026/c_2026-12-05eng/image_download.html?from=topicslink_media",
-            "label": "HRC 프렐류드 Gr.3 공식 이미지 ↗"
+            "label": "HRC 프렐류드 Gr.3 공식 이미지"
           }
         ],
         "changes": "크기 조정 및 WebP 변환"
@@ -463,7 +463,7 @@
         "links": [
           {
             "url": "https://www.media.stellantis.com/us-en/maserati/tridente-concept-car",
-            "label": "트리덴테 공식 사진 ↗"
+            "label": "트리덴테 공식 사진"
           }
         ]
       }
@@ -544,7 +544,7 @@
         "links": [
           {
             "url": "https://news.chevrolet.com/newsroom.detail.html/Pages/news/us/en/2026/dec/1208-gt3r-evo.html",
-            "label": "신형 EVO 공식 사진 ↗"
+            "label": "신형 EVO 공식 사진"
           }
         ],
         "changes": "크기 조정 및 WebP 변환"
@@ -657,7 +657,7 @@
         "links": [
           {
             "url": "https://car.watch.impress.co.jp/docs/news/2162306.html",
-            "label": "후지 현장 사진 ↗"
+            "label": "후지 현장 사진"
           }
         ]
       },
