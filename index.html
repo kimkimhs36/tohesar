@@ -3,16 +3,17 @@
 <head><style data-navigation-transition>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#403b3d">
+<meta name="theme-color" content="#f6e4d6">
 <title>TOHEŞAR — 독립 자동차 디자인 저널</title>
 <link rel="icon" href="/assets/cedilla-favicon.svg" type="image/svg+xml">
-<link rel="preload" as="image" href="/assets/cover-911-valentin-kremer.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="/creative/salt/portrait.jpg" media="(orientation:portrait)" fetchpriority="high">
+<link rel="preload" as="image" href="/creative/salt/scope.jpg" media="(orientation:landscape)" fetchpriority="high">
 <link rel="stylesheet" href="/creative/cover-art-max-004/fonts.css">
 <link rel="stylesheet" href="/creative/cover-art-max-004/cover.css">
 <link rel="stylesheet" href="/journal/assets/navigation.css?v=20261213">
 <link rel="stylesheet" href="/journal/assets/recovery015.css">
 <link rel="stylesheet" href="/journal/assets/unified018.css">
-<script src="/creative/cover-art-max-004/cover.js?v=2" defer></script>
+<script src="/creative/salt/film.js" defer></script>
 <script src="/journal/assets/navigation.js?v=20261213c" defer></script>
 <script src="/journal/assets/reading-continuity.js" defer></script>
 <link rel="stylesheet" href="/journal/assets/travel.css?v=20261105b">
@@ -22,6 +23,7 @@
 <link rel="stylesheet" href="/journal/assets/journal-paper.css?v=4">
 <link rel="stylesheet" href="/journal/assets/journal-editorial.css?v=5">
 <link rel="stylesheet" href="/journal/assets/journal-cover-flow.css">
+<link rel="stylesheet" href="/creative/salt/film.css">
 <script src="/journal/assets/journal-cover-session.js"></script>
 <script defer src="/journal/assets/journal-motion.js?v=5"></script>
 <!-- TOHESAR SEO:BEGIN -->
@@ -44,21 +46,33 @@
 </head>
 <body class="journal-home recovery015-journal journal-edition journal-with-cover">
 <a class="skip" href="#content">본문으로 건너뛰기</a>
-<section class="sequence" id="cover" aria-label="TOHEŞAR 자동차 저널">
-<div class="stage">
-<header class="navigation"><a class="signature" href="#cover" aria-label="TOHEŞAR 커버"><span></span></a></header>
-<h1 class="wordmark"><span>TOHEŞAR</span></h1>
-<article class="editorial" id="journal" aria-labelledby="story-title">
-<div class="article-meta"><span>자동차 디자인</span><span>포르쉐 911</span></div>
-<h2 id="story-title">오래<br><span>바라본 선</span></h2>
-<p>낮은 지붕에서 넓은 어깨까지.<br>911의 실루엣을 따라 시선이 흐른다.</p>
-<div class="article-foot"><span>형태에 관한 기록</span><span aria-hidden="true">↓</span></div>
-</article>
-<figure class="photograph"><img src="/assets/cover-911-valentin-kremer.jpg" width="1200" height="1989" fetchpriority="high" alt="벽돌 건물 앞에 주차된 검은 포르쉐 911의 옆모습"><figcaption>포르쉐 911의 옆모습 · 사진 Valentin Kremer / Unsplash</figcaption></figure>
-<a class="opening" href="#content"><span>스크롤해서 읽기</span><span aria-hidden="true">↓</span></a>
-</div>
+<section class="sequence salt" id="cover" aria-label="소금 평원을 달리는 자동차와 운전대를 쥔 손, 14초의 오프닝">
+  <div class="salt-screen">
+    <div class="salt-reel">
+      <picture>
+        <source media="(orientation:portrait)" srcset="/creative/salt/portrait.jpg">
+        <img src="/creative/salt/scope.jpg" alt="산 사이의 옅은 살구색 평원에 난 길을 따라 멀어지는 자동차" fetchpriority="high">
+      </picture>
+      <video muted playsinline preload="none" aria-hidden="true"></video>
+      <div class="salt-light"></div>
+      <h1 class="salt-title"><span>TOHEŞAR</span></h1>
+    </div>
+    <div class="salt-controls">
+      <button class="salt-audio" type="button" aria-pressed="false" aria-label="오프닝 음악" hidden>
+        <svg viewBox="0 0 26 24" aria-hidden="true"><path d="M3 10v4M8 7v10M13 3v18M18 8v8M23 10v4"/></svg>
+      </button>
+      <a class="salt-down" href="#content" aria-label="저널로 내려가기">
+        <svg viewBox="0 0 24 36" aria-hidden="true"><path d="M12 2v31m-6-6 6 6 6-6"/></svg>
+      </a>
+      <button class="salt-play" type="button" aria-label="재생" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path class="play" d="M7 4l12 8-12 8z"/><path class="pause" d="M8 5v14M16 5v14"/>
+          <path class="replay" d="M4 10A8 8 0 1 1 5 16M4 4v6h6"/>
+        </svg>
+      </button>
+    </div>
+  </div>
 </section>
-<div class="cover-passage" aria-hidden="true"></div>
 <!-- COVER:JOURNAL:START -->
 <header class="site-header"><a aria-label="저널 처음으로" href="#content"><img alt="TOHEŞAR" class="brand" height="255" src="/assets/wordmark.svg" width="1109"/></a><nav class="site-shortcuts" aria-label="주요 메뉴"><a href="/journal/news/">뉴스</a></nav><details class="journal-index"><summary aria-label="전체 메뉴 열기"><span class="thz-menu-icon" aria-hidden="true"><span></span><span></span></span><span class="thz-label-menu">메뉴</span><span class="thz-label-close">닫기</span></summary>
 <nav aria-label="기사 탐색">

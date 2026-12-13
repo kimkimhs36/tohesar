@@ -11,6 +11,8 @@
 
   if (type === 'reload') {
     try { sessionStorage.removeItem(key); } catch {}
+    // A reader who followed a section anchor should still see the film on reload.
+    if (location.hash) history.replaceState(history.state, '', location.pathname + location.search);
   } else if (hasSeenCover()) {
     setSeenClass();
   }
@@ -31,7 +33,7 @@
     if (event.persisted || type === 'back_forward') {
       setSeenClass();
       scrollTo({top: history.state?.journalOffset || 0, behavior: 'instant'});
-    } else if (type === 'reload' && !location.hash) {
+    } else if (type === 'reload') {
       scrollTo({top: 0, behavior: 'instant'});
     }
   });
