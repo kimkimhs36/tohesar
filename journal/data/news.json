@@ -4,6 +4,76 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "jay-leno-dodge-charger-super-bee",
+      "title": "노란 차저와 레노의 오른발",
+      "summary": "노란 글씨로 큼직하게 쓴 ‘SUPER BEE’ 아래, 같은 빛깔의 닷지 차저가 서 있다. 차 옆에 선 제이 레노에게는 600마력을 다루는 나름의 순서가 있다. 바퀴가 먼저 구르고, 오른발은 그다음이다.",
+      "manufacturer": "Dodge",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "Qm6oe7UnNOs",
+        "caption": "닷지 차저 슈퍼 비 론치 에디션 · Jay Leno’s Garage"
+      },
+      "image_usage": "Jay Leno’s Garage 공식 YouTube 영상의 미리보기를 원본 영상으로 직접 연결. 별도 복제나 편집 없음.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-13",
+      "registered_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "verification": "제이 레노의 공식 영상과 설명, Motor1 보도, 닷지의 8월 데뷔 기록을 대조했다.",
+      "source": "Motor1",
+      "source_title": "Jay Leno Drives Dodge's New 600-HP Charger Super Bee. Here's His Verdict",
+      "url": "https://www.motor1.com/news/818528/dodge-charger-super-bee-six/",
+      "source_published_at": "2026-12-12T16:00:00+00:00",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "차고에 들어온 노란색",
+          "text": "12월 7일 공개된 ‘제이 레노의 차고(Jay Leno’s Garage)’에 닷지 최고경영자 맷 매클리어가 출연했다. 그가 가져온 차는 2027년형 차저 슈퍼 비 론치 에디션이다. 노란색의 이름은 서커 펀치(Sucker Punch). 지난 8월 로드킬 나이츠에서 첫선을 보인 이 차를 이번에는 레노가 직접 몰았다.",
+          "sources": [
+            "film",
+            "primary",
+            "dodge"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "옷걸이를 비트는 기분",
+          "text": "3.0리터 직렬 6기통 허리케인 엔진에 터보 두 개를 단 슈퍼 비의 최고출력은 600마력이다. 닷지가 밝힌 정지 상태에서 시속 60마일(약 97km)까지의 가속 시간은 3.6초다. 레노는 정작 급출발을 돕는 론치 컨트롤을 쓰지 않는다고 했다. 옷걸이를 비트는 기분이 든다는 것이다. 그는 차가 구르기 시작한 뒤 가속 페달을 부드럽게 밟아야 기계를 오래 쓸 수 있다고 설명했다.",
+          "sources": [
+            "dodge",
+            "film",
+            "primary"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "첫 바퀴의 시간",
+          "text": "검은 앞바퀴가 한 바퀴 도는 동안을 상상해 본다. 출발 기록을 다투는 사람이라면 어떻게든 줄이고 싶을 시간이다. 레노의 이야기에서 그 짧은 틈은 오히려 남겨 두고 싶은 여백처럼 들린다. 오른발을 얼마나 늦게 내리느냐에 차를 아끼는 마음이 묻어난다.",
+          "sources": [
+            "film",
+            "primary"
+          ]
+        }
+      ],
+      "references": {
+        "primary": {
+          "label": "Motor1 · 브라이언 포터의 12월 12일 보도",
+          "url": "https://www.motor1.com/news/818528/dodge-charger-super-bee-six/"
+        },
+        "film": {
+          "label": "Jay Leno’s Garage · 12월 7일 시승 영상",
+          "url": "https://www.youtube.com/watch?v=Qm6oe7UnNOs"
+        },
+        "dodge": {
+          "label": "닷지 · 8월 로드킬 나이츠 공개 기록",
+          "url": "https://www.dodge.com/news/roadkill-nights-2027-charger-super-bee-launch-edition.html"
+        }
+      },
+      "announcement_date": "2026-12-07",
+      "article_page": true
+    },
+    {
       "id": "trd-super-street-concept",
       "title": "지붕과 나란히, TRD의 날개",
       "summary": "붉은 후미등 위로 가느다란 흰 선이 두 개 보인다. 하나는 뒷유리를 따라 내려오고, 다른 하나는 허공을 가로지른다. TRD가 50주년을 맞아 공개한 ‘슈퍼 스트리트 콘셉트’의 뒷모습이다.",
