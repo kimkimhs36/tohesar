@@ -4,6 +4,104 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "nissan-skyline-twin-stripes",
+      "title": "스카이라인의 두 줄이 켜진다",
+      "summary": "은빛 스카이라인의 앞머리를 가로지르는 검은 띠가 양 끝에서 하얗게 빛난다. 바싹 다가가 보면 짧은 선이 두 줄씩 서 있다. 1969년 경주차에 그려 넣었던 무늬다.",
+      "manufacturer": "Nissan",
+      "topic": "design",
+      "image": "/journal/news/nissan-skyline-twin-stripes/skyline.jpg",
+      "image_source": "https://global.nissannews.com/ja-JP/photos/photo-4bc86d8686225483d0fc03debf011746",
+      "image_licence": "https://global.nissannews.com/ja-JP/pages/terms-of-use-jp",
+      "story_cover": {
+        "width": 928,
+        "height": 619,
+        "caption": "신형 닛산 스카이라인 · 12월 14일 공개 사진",
+        "alt": "흰 배경에서 비스듬히 바라본 은색 스카이라인. 검은 그릴 양 끝에 세로 조명이 보인다.",
+        "credit": "사진 닛산자동차",
+        "licence_label": "보도 이용 조건",
+        "changes": "닛산 제공 928px 사진, 편집 없음"
+      },
+      "image_usage": "닛산 뉴스룸의 12월 14일 스카이라인 사전 공개 자료 사진 세 장을 온라인 보도용으로 사용. 제공된 928px 파일 그대로 게재.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-14",
+      "registered_at": "2026-12-14",
+      "verified_at": "2026-12-14",
+      "verification": "닛산의 12월 14일 사전 공개 자료와 Car Watch의 현장 보도에서 조명의 유래와 정식 발표 예정 시점을 대조했다.",
+      "source": "Nissan",
+      "source_title": "「スカイライン」を先行公開",
+      "url": "https://global.nissannews.com/ja-JP/releases/261214-01-j",
+      "source_published_at": "2026-12-14T08:00:00+00:00",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "도쿄에서 벗은 위장막",
+          "text": "12월 14일, 닛산이 도쿄고속도로 KK선에서 신형 스카이라인을 미리 선보였다. 차체를 덮었던 위장막이 걷히고 나니 뒷문에서 뒷바퀴 쪽으로 치솟는 선이 드러났다. 닛산이 역대 스카이라인에서 가져온 ‘서핑 라인’이다. 정식 발표는 2027년 봄으로 예정돼 있다.",
+          "sources": [
+            "primary",
+            "press"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "경주차의 줄무늬가 불빛이 되기까지",
+          "text": "닛산은 헤드램프 안에 세로로 나란히 놓인 두 줄의 출처를 1969년 일본자동차연맹(JAF) 그랑프리에서 찾았다. 당시 출전 차량에 그려 넣은 두 줄의 스트라이프를 이번에는 조명으로 옮겼다. 뒤쪽에는 여러 세대의 스카이라인을 거쳐 온 둥근 후미등 네 개가 남았다.",
+          "sources": [
+            "primary",
+            "press"
+          ],
+          "plate": {
+            "image": "/journal/news/nissan-skyline-twin-stripes/stripes.jpg",
+            "image_source": "https://global.nissannews.com/ja-JP/photos/photo-4bc86d8686225483d0fc03debf00d270",
+            "image_licence": "https://global.nissannews.com/ja-JP/pages/terms-of-use-jp",
+            "story_cover": {
+              "width": 928,
+              "height": 619,
+              "caption": "헤드램프 바깥쪽에 나란히 선 두 줄",
+              "alt": "검은 배경에서 헤드램프 안쪽의 밝은 광점과 그 옆 두 줄의 흰 조명이 드러난다.",
+              "credit": "사진 닛산자동차",
+              "licence_label": "보도 이용 조건",
+              "changes": "닛산 제공 928px 사진, 편집 없음"
+            }
+          }
+        },
+        {
+          "kind": "analysis",
+          "heading": "세 번째 고리",
+          "text": "닛산이 공개한 사진 한 장에는 후미등이 두 개만 보인다. 빨간 고리 옆, 차체가 한 번 접히는 곳에 검은 필기체로 Skyline이라고 적혀 있다. 첫 글자 S의 아랫부분이 길게 돌아 나와 납작한 고리를 하나 더 만든다. 빨간 두 개를 세고 난 뒤에야 눈에 들어오는, 불이 켜지지 않는 세 번째 고리다.",
+          "sources": [
+            "primary"
+          ],
+          "plate": {
+            "image": "/journal/news/nissan-skyline-twin-stripes/script.jpg",
+            "image_source": "https://global.nissannews.com/ja-JP/photos/photo-4bc86d8686225483d0fc03debf00bd04",
+            "image_licence": "https://global.nissannews.com/ja-JP/pages/terms-of-use-jp",
+            "story_cover": {
+              "width": 928,
+              "height": 619,
+              "caption": "차체 옆면의 필기체와 둥근 후미등",
+              "alt": "은색 차체의 검은 Skyline 글씨 옆에 붉은 고리 두 개가 빛난다.",
+              "credit": "사진 닛산자동차",
+              "licence_label": "보도 이용 조건",
+              "changes": "닛산 제공 928px 사진, 편집 없음"
+            }
+          }
+        }
+      ],
+      "references": {
+        "primary": {
+          "label": "닛산 · 신형 스카이라인 사전 공개와 디자인 해설",
+          "url": "https://global.nissannews.com/ja-JP/releases/261214-01-j"
+        },
+        "press": {
+          "label": "Car Watch · 도쿄 KK선 공개 현장",
+          "url": "https://car.watch.impress.co.jp/docs/news/2164408.html"
+        }
+      },
+      "announcement_date": "2026-12-14",
+      "article_page": true
+    },
+    {
       "id": "bmw-m3-open-cockpit",
       "title": "전기 M3를 옆에서 보는 법",
       "summary": "붉고 푸른 위장막이 앞문까지 감싼 M3가 미라마스의 코너를 돈다. BMW가 라스베이거스에서 이 차와 함께 선보일 시뮬레이터에는 문이 달릴 자리가 훤히 비어 있다.",
