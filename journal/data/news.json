@@ -4,6 +4,90 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "n-van-one-seat",
+      "title": "운전석만 남은 방",
+      "summary": "혼다 N-VAN의 뒷문 너머로 등받이 하나가 보인다. 그 왼편에는 적갈색 매트가 대시보드 아래까지 길게 깔렸다. 조수석에 앉으면 무릎이 오던 자리에, 이제는 발끝이 온다.",
+      "manufacturer": "Honda",
+      "topic": "culture",
+      "image": "/journal/news/n-van-one-seat/one-seat.webp",
+      "image_source": "https://prcdn.freetls.fastly.net/release_image/46750/692/46750-692-bc37c0e7e5912037c40d52f2fdbc1c52-1448x1086.png",
+      "image_licence": "https://prtimes.jp/main/html/kiyaku",
+      "story_cover": {
+        "width": 1448,
+        "height": 1086,
+        "caption": "혼다 N-VAN용 넥스트 캠퍼 · 선택 사양을 포함한 설치 예시",
+        "alt": "뒷문에서 바라본 혼다 N-VAN. 오른쪽 운전석 옆으로 적갈색 매트가 이어지고 앞유리 너머에 풀이 보인다.",
+        "credit": "자료 제공 블레이즈",
+        "licence_label": "PR TIMES 보도 이용 조건",
+        "changes": "원본 크기 유지 · WebP 변환"
+      },
+      "image_usage": "블레이즈가 PR TIMES에 공개한 설치 예시와 길이 표시 자료 2매. 보도 규약 제3조에 따라 보도용으로 사용. 원본 크기 그대로 WebP 변환.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-15",
+      "registered_at": "2026-12-15",
+      "verified_at": "2026-12-15",
+      "verification": "블레이즈의 12월 10일 출시 자료 및 실내 이미지와 모터원의 12월 15일 보도를 대조했다.",
+      "source": "블레이즈",
+      "source_title": "「N-VANで車中泊したい」を商品化。構想2年半、Honda N-VAN対応「ネクストキャンパー」ついに発売",
+      "url": "https://prtimes.jp/main/html/rd/p/000000692.000046750.html",
+      "source_published_at": "2026-12-10T10:00:00+09:00",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "두 문을 활짝 열면",
+          "text": "조수석 문을 열고 그 뒤의 문을 밀면 두 문 사이에 기둥이 없다. 차 옆에 서서 접어 둔 조수석 위에 매트를 얹을 수 있다. 이렇게 뒷문에서 조수석 끝까지 이은 침대의 길이는 최대 2,260㎜다. 일본의 블레이즈가 혼다 카즈 하카타와 함께 개발해 12월 10일 출시한 차박 키트 ‘넥스트 캠퍼’의 N-VAN용 모델이다. 가솔린 모델과 전기차 N-VAN e:에 모두 맞는다.",
+          "sources": [
+            "primary",
+            "press"
+          ],
+          "plate": {
+            "image": "/journal/news/n-van-one-seat/bed-length.webp",
+            "image_source": "https://prcdn.freetls.fastly.net/release_image/46750/692/46750-692-80dce42d6130c89529dddf1422721712-1600x1200.png",
+            "image_licence": "https://prtimes.jp/main/html/kiyaku",
+            "story_cover": {
+              "width": 1600,
+              "height": 1200,
+              "caption": "조수석 쪽을 따라 잰 침대의 최대 길이",
+              "alt": "조수석 위까지 펼친 매트에 블레이즈가 흰 화살표로 최대 길이 2,260㎜를 표시했다.",
+              "credit": "자료 제공 블레이즈",
+              "licence_label": "PR TIMES 보도 이용 조건",
+              "changes": "원본 크기 유지 · WebP 변환"
+            }
+          }
+        },
+        {
+          "kind": "reporting",
+          "heading": "잠들기 전, 짐은 어디로 갈까",
+          "text": "침대를 펴고 나면 가방을 둘 자리가 필요하다. 블레이즈는 매트를 바닥에서 띄워 그 아래에 높이 약 23㎝의 수납공간을 만들었다. 짐칸 바닥 밑에도 별도의 수납칸이 있다. 사진처럼 매트를 다섯 조각으로 나눠 쓰려면 선택 사양을 더해야 한다. 매트를 걷고 시트를 세우면 가구를 그대로 둔 채 네 사람이 탈 수 있다.",
+          "sources": [
+            "primary",
+            "press"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "아침에 가장 먼저 보이는 것",
+          "text": "낮에는 운전석과 조수석에서 거의 같은 풍경을 본다. 이 차에서 하룻밤을 보내고 나면 어떨까. 눈을 떠서 고개를 조금 들면 대시보드가 지평선처럼 높아지고, 그 위로 풀잎 끝이 보일 것 같다. 어제저녁 주차할 때 어느 쪽으로 차를 세웠는지가 아침에야 중요해진다.",
+          "sources": [
+            "primary"
+          ]
+        }
+      ],
+      "references": {
+        "primary": {
+          "label": "블레이즈 · 혼다 N-VAN용 넥스트 캠퍼 출시 자료와 실내 이미지",
+          "url": "https://prtimes.jp/main/html/rd/p/000000692.000046750.html"
+        },
+        "press": {
+          "label": "모터원 · 조수석을 접고 침대를 펴는 구조",
+          "url": "https://www.motor1.com/news/818848/honda-n-van-blaze-kei-camper/"
+        }
+      },
+      "announcement_date": "2026-12-10",
+      "article_page": true
+    },
+    {
       "id": "boxster-981-sound",
       "title": "박스터의 등 뒤에서",
       "summary": "파란 박스터의 왼쪽 후미등에서 시작한 선이 트렁크를 가로지른다. 그 위로 좌석 뒤의 둥근 바 두 개가 솟아 있다. 운전자가 여기에 앉아 시동을 걸면, 등 바로 뒤에서 엔진이 깨어난다.",
