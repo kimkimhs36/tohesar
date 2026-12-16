@@ -1,8 +1,117 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-15",
+  "verified_at": "2026-12-16",
   "mode": "curated-snapshot",
   "items": [
+    {
+      "id": "bingo-911-wing-tips",
+      "title": "세 대의 911, 날개 끝의 색",
+      "summary": "60번 포르쉐의 보닛을 주황색 머리카락이 가로지른다. 뒷바퀴 바로 앞에는 파란 별이 있다. 그림으로 빼곡한 이 차의 바탕색이 궁금하다면 검은 리어 윙의 양 끝을 보면 된다.",
+      "manufacturer": "Porsche",
+      "topic": "culture",
+      "image": "/journal/news/bingo-911-wing-tips/yellow-60.jpg",
+      "image_source": "https://prcdn.freetls.fastly.net/release_image/125955/14/125955-14-1a4e71d57b1606cb37223019b21ea0e2-1280x960.jpg",
+      "image_licence": "https://prtimes.jp/main/html/kiyaku",
+      "story_cover": {
+        "width": 1280,
+        "height": 960,
+        "caption": "포르쉐 911 GT3 컵 60번 · 미니 GT 1/64 모형",
+        "alt": "검은 바닥에 놓인 노란 60번 포르쉐 모형. 차체를 그림으로 덮고 리어 윙 끝에 노란 판을 달았다.",
+        "credit": "사진 제공 BINGO",
+        "licence_label": "PR TIMES 보도 이용 조건",
+        "changes": "원본 그대로 게재"
+      },
+      "image_usage": "BINGO가 PR TIMES로 배포한 미니 GT 모형 사진 3매. 보도 규약 제3조에 따라 원본 그대로 게재하고 본문에서 60번을 부분 확대했다.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-16",
+      "registered_at": "2026-12-16",
+      "verified_at": "2026-12-16",
+      "verification": "12월 15일 빙고 발표와 신택스 다이캐스트, 델로스 뉴스의 보도를 대조했다.",
+      "source": "BINGO",
+      "source_title": "MINI GTとBINGO SPORTS、チャリティー企画でポルシェ 911 GT3 Cupの限定ミニカーを発売",
+      "url": "https://prtimes.jp/main/html/rd/p/000000014.000125955.html",
+      "source_published_at": "2026-12-15T20:00:00+09:00",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "스즈카에서 손바닥 위로",
+          "text": "일본 스즈카 서킷에서 선보인 빙고 레이싱의 포르쉐 911 GT3 컵 세 대가 손바닥에 올라갈 크기로 작아졌다. 12월 15일 빙고 스포츠와 미니 GT가 공개한 모형은 실차에 아티스트가 입힌 그림을 64분의 1 크기로 옮겼다. 파란 차는 9번, 노란 차는 60번, 흰 차는 88번이다.",
+          "sources": [
+            "primary",
+            "press"
+          ],
+          "plate": {
+            "image": "/journal/news/bingo-911-wing-tips/blue-9.jpg",
+            "image_source": "https://prcdn.freetls.fastly.net/release_image/125955/14/125955-14-53cb950d0dc05614db6a0739006dfb8d-1280x960.jpg",
+            "image_licence": "https://prtimes.jp/main/html/kiyaku",
+            "story_cover": {
+              "width": 1280,
+              "height": 960,
+              "caption": "9번 · 파란색으로 칠한 윙의 양 끝",
+              "alt": "파란 차체 위로 여러 색의 그림이 이어지는 빙고 레이싱 9번 911 모형.",
+              "credit": "사진 제공 BINGO",
+              "licence_label": "PR TIMES 보도 이용 조건",
+              "changes": "원본 그대로 게재"
+            }
+          }
+        },
+        {
+          "kind": "reporting",
+          "heading": "세 번의 저녁 아홉 시",
+          "text": "일본 빙고 스토어는 12월 18일 9번을 시작으로 19일에 60번, 20일에 88번의 예약을 받는다. 예약은 사흘 모두 오후 9시에 열리며 이 매장은 일본 안에서만 배송한다. 생산 수량은 모델마다 전 세계 8천 대다. 미니 GT와 빙고 스포츠는 노토반도 지진 피해 지역의 복구를 돕기 위해 이번 기획에서 생기는 이익 전액을 PYM 재단에 기부할 예정이다.",
+          "sources": [
+            "primary",
+            "press",
+            "jp"
+          ],
+          "plate": {
+            "image": "/journal/news/bingo-911-wing-tips/white-88.jpg",
+            "image_source": "https://prcdn.freetls.fastly.net/release_image/125955/14/125955-14-e3c63764ed83f032aaeedd2bf1908e79-1280x960.jpg",
+            "image_licence": "https://prtimes.jp/main/html/kiyaku",
+            "story_cover": {
+              "width": 1280,
+              "height": 960,
+              "caption": "88번 · 붉은 윙과 흰색 끝판",
+              "alt": "흰 바탕에 인물 그림을 입히고 빨간 리어 윙 양쪽에 흰 판을 단 88번 모형.",
+              "credit": "사진 제공 BINGO",
+              "licence_label": "PR TIMES 보도 이용 조건",
+              "changes": "원본 그대로 게재"
+            }
+          }
+        },
+        {
+          "kind": "analysis",
+          "heading": "눈높이를 책상까지 낮추면",
+          "text": "세 장의 사진을 차례로 넘기면 그림 속 얼굴들이 먼저 바뀐다. 시선을 날개 끝에 붙들어 두고 다시 넘겨 본다. 작은 판 두 개가 노랑에서 파랑으로, 다시 흰색으로 바뀐다. 관중석에서라면 지붕 위의 그림을 다 읽기도 전에 차가 코너로 사라졌을 테다. 책상 위에서는 마음에 드는 한 대를 손끝으로 천천히 돌려 볼 수 있다.",
+          "sources": [
+            "primary"
+          ],
+          "cover_detail": {
+            "x": 51,
+            "y": 48,
+            "zoom": 2.2,
+            "caption": "60번의 사이드미러와 윙 끝에 남은 노란색"
+          }
+        }
+      ],
+      "references": {
+        "primary": {
+          "label": "BINGO · 스즈카에서 공개한 세 대와 MINI GT의 모형 사진",
+          "url": "https://prtimes.jp/main/html/rd/p/000000014.000125955.html"
+        },
+        "press": {
+          "label": "신택스 다이캐스트 · 세 모델의 색과 차량 번호",
+          "url": "https://syntaxdiecast.com/news/mini-gt-give-x-bingo-sports-charity-porsche-911-gt3-cups/"
+        },
+        "jp": {
+          "label": "델로스 뉴스 · 일본 예약 일정과 구호 기금 전달 계획",
+          "url": "https://news.dellows.jp/1689552/"
+        }
+      },
+      "announcement_date": "2026-12-15",
+      "article_page": true
+    },
     {
       "id": "n-van-one-seat",
       "title": "운전석만 남은 방",
