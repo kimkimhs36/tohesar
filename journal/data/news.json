@@ -4,6 +4,108 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "mini-spike-carbonara",
+      "title": "미니에 뜬 카르보나라",
+      "summary": "둥근 화면에 노란 글씨로 ‘Hey’가 뜬다. 그 아래로 귀를 쫑긋 세운 강아지가 고개를 내민다. 미니 쿠퍼 SE의 운전자가 이 작은 개에게 물어본 건 스파게티 카르보나라에 들어가는 재료다.",
+      "manufacturer": "MINI",
+      "topic": "culture",
+      "image": "/journal/news/mini-spike-carbonara/hey.png",
+      "image_source": "https://content.presspage.com/uploads/3228/71d90212-3e75-4724-a1ac-d3555a804d82/DI26_000611449.png?10000",
+      "image_licence": "https://newsroom.bmwgroup.com/global/legal-notice/",
+      "story_cover": {
+        "width": 800,
+        "height": 600,
+        "caption": "미니 쿠퍼 SE · 음성 비서 사용 예시",
+        "alt": "미니 쿠퍼 SE의 원형 화면에 노란색 Hey와 귀를 세운 스파이크가 보인다.",
+        "credit": "자료 BMW 그룹",
+        "licence_label": "보도 이용 조건",
+        "changes": "제공 파일 그대로 게재"
+      },
+      "image_usage": "BMW 그룹 뉴스룸에서 보도용으로 배포한 MINI Cooper SE 실내 화면 예시 3매. 800픽셀 PNG 그대로 게재.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-16",
+      "registered_at": "2026-12-16",
+      "verified_at": "2026-12-16",
+      "verification": "미니의 12월 16일 발표와 모터원 보도, 미니 디자인팀의 스파이크 소개를 대조했다.",
+      "source": "MINI",
+      "source_title": "Digital milestone: MINI Intelligent Personal Assistant will be powered by Alexa+.",
+      "url": "https://newsroom.bmwgroup.com/global/digital-milestone-mini-intelligent-personal-assistant-will-be-powered-by-alexa/",
+      "source_published_at": "2026-12-16T00:01:00+01:00",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "이름은 스파이크",
+          "text": "미니가 12월 16일 공개한 음성 비서의 사용 예시다. 화면 속 강아지 스파이크는 2001년부터 미니와 함께한 캐릭터다. 미니 디자인팀은 종이에 그린 이 개를 차 안의 디지털 비서로 옮겼다. 이번에 공개한 사진에서는 운전자의 말이 두 줄로 적히자 스파이크가 그 옆에서 고개를 갸웃한다.",
+          "sources": [
+            "primary",
+            "spike"
+          ],
+          "plate": {
+            "image": "/journal/news/mini-spike-carbonara/carbonara.png",
+            "image_source": "https://content.presspage.com/uploads/3228/5a54a3cf-2bf0-4e76-8087-b53b4b65fff8/DI26_000611450.png?10000",
+            "image_licence": "https://newsroom.bmwgroup.com/global/legal-notice/",
+            "story_cover": {
+              "width": 800,
+              "height": 600,
+              "caption": "스파이크 옆에 두 줄로 적힌 질문",
+              "alt": "멈춰 있는 쿠퍼 SE의 운전자가 카르보나라 재료를 묻는 예시 화면. 노란 따옴표 아래 영문이 두 줄로 보인다.",
+              "credit": "자료 BMW 그룹",
+              "licence_label": "보도 이용 조건",
+              "changes": "제공 파일 그대로 게재"
+            }
+          }
+        },
+        {
+          "kind": "reporting",
+          "heading": "첫 질문 다음에 오는 말",
+          "text": "미니는 아마존의 알렉사 플러스를 도입해 여러 부탁을 한 번에 하거나 앞선 대화에 이어 질문할 수 있도록 할 계획이다. 2027년 3월부터 독일과 미국, 이탈리아, 스페인, 프랑스, 영국에서 미니 운영체제 9 이상을 갖춘 호환 차량에 순차 적용한다. 한국 도입 시점은 이번 발표에 담기지 않았다. 라스베이거스 CES 2027에서 시연할 차는 컨트리맨 언테임드 에디션이다.",
+          "sources": [
+            "primary",
+            "press"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "지도 한 귀퉁이에 남은 저녁",
+          "text": "지도가 화면 가운데로 돌아온 사진을 보면 아까 그 질문이 아래쪽 테두리에 작게 남아 있다. 그 옆에 강아지도 자리를 잡았다. 이 장면에 한마디를 더 보태고 싶어진다. “그럼 집에 가는 길에 어디서 살 수 있을까?” 저녁거리를 떠올린 순간부터 늘 다니던 길에 들를 곳이 하나 생긴다.",
+          "sources": [
+            "primary"
+          ],
+          "plate": {
+            "image": "/journal/news/mini-spike-carbonara/map.png",
+            "image_source": "https://content.presspage.com/uploads/3228/062f90d9-81ed-45f7-bd23-e1a7e8a7f3ba/DI26_000611453.png?10000",
+            "image_licence": "https://newsroom.bmwgroup.com/global/legal-notice/",
+            "story_cover": {
+              "width": 800,
+              "height": 600,
+              "caption": "지도 아래로 옮겨 간 카르보나라 재료 질문",
+              "alt": "원형 화면 중앙에 지도가 있고 아래에 질문과 스파이크가 작게 보인다.",
+              "credit": "자료 BMW 그룹",
+              "licence_label": "보도 이용 조건",
+              "changes": "제공 파일 그대로 게재"
+            }
+          }
+        }
+      ],
+      "references": {
+        "primary": {
+          "label": "미니 · 알렉사 플러스 도입 계획과 쿠퍼 SE의 화면",
+          "url": "https://newsroom.bmwgroup.com/global/digital-milestone-mini-intelligent-personal-assistant-will-be-powered-by-alexa/"
+        },
+        "press": {
+          "label": "모터원 · 미니의 음성 비서 적용 대상과 시연 일정",
+          "url": "https://www.motor1.com/news/819017/mini-alexa-plus-ai-assistant/"
+        },
+        "spike": {
+          "label": "미니 디자인팀 · 종이 위의 스케치에서 화면 속 스파이크까지",
+          "url": "https://www.mini.com/en_MS/home/new-family/meet-Spike.html"
+        }
+      },
+      "announcement_date": "2026-12-16",
+      "article_page": true
+    },
+    {
       "id": "paul-bracq-pagoda",
       "title": "폴 브라크가 그린 지붕",
       "summary": "유리 벽 앞에 흰색 메르세데스 벤츠 230 SL이 서 있다. 유리에 비친 한 대까지, 지붕은 두 개다. 13초 뒤에 찍힌 사진에서는 그 지붕이 왜 파고다라는 이름을 얻었는지 조금 더 잘 보인다.",
