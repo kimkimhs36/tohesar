@@ -4,6 +4,90 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "denza-z-nordschleife",
+      "title": "덴자 Z 아래로 번진 흰 글씨",
+      "summary": "주황색 보닛 위의 가느다란 틈까지 또렷하다. 바로 옆 아스팔트에 누군가 큼지막하게 쓴 글씨는 한 자도 읽기 어렵다. 뉘르부르크링이 공개한 덴자 Z의 한 바퀴는 6분 50초 964다.",
+      "manufacturer": "DENZA",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "KtChoarH-Lc",
+        "caption": "덴자 Z 레이싱 · 뉘르부르크링 공식 주행 영상",
+        "links": [
+          {
+            "label": "타이칸의 한 바퀴와 비교하기",
+            "url": "https://www.youtube.com/watch?v=0FgpSNmE5TQ"
+          }
+        ]
+      },
+      "image_usage": "뉘르부르크링 공식 유튜브 영상의 미리보기를 변경 없이 원본 영상에 연결. 별도 복제 없음.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-17",
+      "registered_at": "2026-12-17",
+      "verified_at": "2026-12-17",
+      "verification": "뉘르부르크링의 두 공지와 공식 영상, BYD 발표 및 모터원 보도를 대조했다. 9월 주행과 12월 발표를 구분했다.",
+      "source": "Nürburgring",
+      "source_title": "Denza Z: The Nordschleife in 6:50.964 minutes!",
+      "url": "https://www.nuerburgring.de/news/denza-z-die-nordschleife-in-6-50-964-minuten?locale=en",
+      "source_published_at": "2026-12-17",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "9월에 달린 기록이 12월에 도착했다",
+          "text": "프랑크 슈티플러가 덴자 Z 레이싱을 몰고 독일 뉘르부르크링의 노르트슐라이페 20.832km를 돈 날은 9월 23일이다. 서킷은 12월 17일 이 주행을 양산 전기차 신기록으로 발표하고 운전석에서 찍은 영상을 공개했다. 라르스 케른이 만타이 키트를 장착한 포르쉐 타이칸 터보 GT로 세운 6분 55초 533에서 4.569초를 줄였다.",
+          "sources": [
+            "primary",
+            "press",
+            "previous",
+            "byd"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "비가 내린 열하루",
+          "text": "BYD에 따르면 개발팀은 이 코스에 맞춰 차를 다듬는 데 여섯 달을 썼다. 실제 서킷에서 시험한 44일 가운데 11일은 비의 영향을 받았다. 기록을 세운 날 슈티플러가 가장 빠르게 달린 곳은 한 바퀴를 거의 다 돌아 만나는 긴 직선, 되팅어 회에였다. 이곳에서 시속 336km를 찍었다.",
+          "sources": [
+            "byd",
+            "press"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "한 글자를 읽는 사이",
+          "text": "시속 336km라면 1초에 약 93미터를 간다. 그 숫자를 머리에 두고 영상의 표지로 돌아가 본다. 앞유리에 비친 나뭇가지와 지붕 뒤로 솟은 날개에 먼저 눈이 간다. 그러다 차 양옆으로 길게 번진 흰 획을 따라가게 된다. 이 사진에서 속도가 가장 선명한 곳은 글씨가 가장 흐린 자리다.",
+          "sources": [
+            "film",
+            "byd"
+          ]
+        }
+      ],
+      "references": {
+        "primary": {
+          "label": "뉘르부르크링 · 덴자 Z의 기록과 공식 주행 영상",
+          "url": "https://www.nuerburgring.de/news/denza-z-die-nordschleife-in-6-50-964-minuten?locale=en"
+        },
+        "press": {
+          "label": "모터원 · 두 차의 기록 차이와 시험 주행",
+          "url": "https://www.motor1.com/news/819172/denza-z-racing-nurburgring-record/"
+        },
+        "byd": {
+          "label": "BYD · 덴자 Z 레이싱의 44일간의 서킷 테스트와 최고속도",
+          "url": "https://media.byd.com/denza-z-sets-new-electric-production-car-lap-record-at-the-nurburgring-nordschleife/?lang=eng"
+        },
+        "previous": {
+          "label": "뉘르부르크링 · 라르스 케른의 타이칸 터보 GT 기록",
+          "url": "https://www.nuerburgring.de/news/taycan-turbo-gt-mit-manthey-kit-faehrt-neuen-rekord-in-06-55-533-minuten?locale=en"
+        },
+        "film": {
+          "label": "뉘르부르크링 공식 채널 · 덴자 Z 온보드",
+          "url": "https://www.youtube.com/watch?v=KtChoarH-Lc"
+        }
+      },
+      "announcement_date": "2026-12-17",
+      "article_page": true
+    },
+    {
       "id": "fairlady-z-green-piping",
       "title": "페어레이디 Z, 문을 열면 초록이 가늘어진다",
       "summary": "앞바퀴 위로 넓게 번진 초록빛이 뒷바퀴에 이르러 한 번 더 부푼다. 문을 열고 나면 그 넓은 색이 검은 가죽 시트 가장자리에 한 줄로 남는다.",
