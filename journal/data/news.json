@@ -4,6 +4,140 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "pajero-masuoka-dakar",
+      "title": "파제로 옆에서 다시 헬멧을 든 마스오카",
+      "summary": "빨간 재킷을 입은 마스오카 히로시가 파제로 앞바퀴 옆에 서서 두 손으로 헬멧을 받쳐 들었다. 다카르 랠리에서 두 번 우승한 그가 다시 다카르로 간다. 이번에는 시간을 재지 않는다.",
+      "manufacturer": "Mitsubishi",
+      "topic": "culture",
+      "image": "/journal/news/pajero-masuoka-dakar/masuoka.webp",
+      "image_source": "https://www.mitsubishi-motors.com/jp/newsroom/newsrelease/2026/img/20261217_2_03.png",
+      "image_licence": "https://www.mitsubishi-motors.com/en/newsroom/newsrelease/2026/20261217_2.html",
+      "story_cover": {
+        "width": 1200,
+        "height": 800,
+        "caption": "마스오카 히로시와 2027년 아프리카 에코 레이스에 나설 파제로",
+        "alt": "흙길에 세운 빨간 파제로 옆에서 마스오카 히로시가 흰색과 빨간색 헬멧을 들고 있다.",
+        "credit": "사진 제공 미쓰비시자동차",
+        "licence_label": "보도 이용 조건",
+        "changes": "WebP 변환"
+      },
+      "image_usage": "미쓰비시자동차의 참가 발표 사진 두 장은 보도용으로 WebP 변환했다. TTTNIS의 CC0 전시차 사진은 축소 후 WebP로 변환했다.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-18",
+      "registered_at": "2026-12-18",
+      "verified_at": "2026-12-18",
+      "verification": "미쓰비시의 12월 17일 참가 발표와 카 워치 현장 보도, 모터원, 대회 주최 측의 일정과 부문 규정, 2002년 우승 기록을 대조했다.",
+      "source": "Mitsubishi Motors",
+      "source_title": "三菱自動車、アフリカエコレース2027に新型『パジェロ』で出場",
+      "url": "https://www.mitsubishi-motors.com/jp/newsroom/newsrelease/2026/20261217_2.html",
+      "source_published_at": "2026-12-17",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "46시간 11분 30초",
+          "text": "2002년 다카르 랠리 자동차 부문 순위표 맨 위에 적힌 시간이다. 1987년 파제로를 몰고 다카르 랠리에 출전하기 시작한 마스오카가 15년 만에 거둔 첫 우승이었다. 2003년에도 종합 우승은 그의 몫이었다. 12월 17일 미쓰비시는 그가 팀 미쓰비시 랠리아트의 총감독 겸 드라이버로 5세대 파제로를 몰고 2027년 아프리카 에코 레이스에 참가한다고 밝혔다. 2007년 이후 20년 만에 아프리카 랠리로 돌아가는 길이다.",
+          "sources": [
+            "past",
+            "result",
+            "primary",
+            "press"
+          ],
+          "plate": {
+            "image": "/journal/news/pajero-masuoka-dakar/dakar.webp",
+            "image_source": "https://commons.wikimedia.org/wiki/File:2002_Mitsubishi_Pajero_of_Hiroshi_Masuoka.jpg",
+            "image_licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "story_cover": {
+              "width": 1600,
+              "height": 1144,
+              "caption": "2002년 다카르 랠리 우승차 파제로 · 2025년 촬영",
+              "alt": "전시된 흰색 파제로의 문에 검은 숫자 201이 보인다.",
+              "credit": "사진 TTTNIS",
+              "licence_label": "CC0 1.0",
+              "changes": "축소 및 WebP 변환"
+            }
+          }
+        },
+        {
+          "kind": "reporting",
+          "heading": "탕헤르에서 락 로즈까지",
+          "text": "1월 24일 모로코의 항구 도시 탕헤르를 떠나 모리타니를 거쳐 2월 6일 세네갈 다카르 근교의 락 로즈에 닿는 약 6,000km의 여정이다. 마스오카가 참가할 레이드 트래블은 경기 코스를 달리되 주행 시간을 재지 않는 부문이다. 팀은 시판 파제로의 서스펜션과 휠, 타이어를 바꾸고 차체 하부와 연료탱크에 보호대를 달았다. 사하라의 모래언덕과 돌밭을 지나며 차가 얼마나 잘 버티는지 살필 계획이다.",
+          "sources": [
+            "primary",
+            "route",
+            "raid",
+            "press",
+            "detail"
+          ],
+          "plate": {
+            "image": "/journal/news/pajero-masuoka-dakar/pajero.webp",
+            "image_source": "https://www.mitsubishi-motors.com/jp/newsroom/newsrelease/2026/img/20261217_2_02.png",
+            "image_licence": "https://www.mitsubishi-motors.com/en/newsroom/newsrelease/2026/20261217_2.html",
+            "story_cover": {
+              "width": 1200,
+              "height": 800,
+              "caption": "위에서 본 신형 파제로 · 대회 전 공개 사진",
+              "alt": "진흙이 묻은 앞바퀴와 빨간 보닛 위로 랠리아트 글자가 보인다.",
+              "credit": "사진 제공 미쓰비시자동차",
+              "licence_label": "보도 이용 조건",
+              "changes": "WebP 변환"
+            }
+          }
+        },
+        {
+          "kind": "analysis",
+          "heading": "바퀴 옆의 두 발",
+          "text": "흰 파제로의 문에는 201이라는 번호가 큼직하다. 빨간 파제로의 사진에서 그 자리에 서 있는 건 마스오카다. 처음엔 재킷과 차체의 빨강이 눈에 들어온다. 둘이 더 닮은 곳은 발밑이다. 타이어 홈을 메운 갈색 흙이 그의 신발 가장자리에도 얇게 묻어 있다.",
+          "sources": [
+            "primary",
+            "old"
+          ],
+          "cover_detail": {
+            "x": 56,
+            "y": 78,
+            "zoom": 2.75,
+            "caption": "앞바퀴와 마스오카의 신발에 묻은 흙"
+          }
+        }
+      ],
+      "references": {
+        "primary": {
+          "label": "미쓰비시자동차 · 마스오카 히로시와 신형 파제로의 아프리카 복귀 계획",
+          "url": "https://www.mitsubishi-motors.com/jp/newsroom/newsrelease/2026/20261217_2.html"
+        },
+        "press": {
+          "label": "카 워치 · 12월 17일 도쿄 발표회 현장 취재",
+          "url": "https://car.watch.impress.co.jp/docs/news/2165741.html"
+        },
+        "route": {
+          "label": "아프리카 에코 레이스 · 2027년 일정과 경로",
+          "url": "https://www.africarace.com/en/2027-edition/"
+        },
+        "raid": {
+          "label": "대회 조직위 · 레이드 트래블 부문",
+          "url": "https://www.africarace.com/en/categories/"
+        },
+        "past": {
+          "label": "미쓰비시 모터스포츠 · 2002년 다카르 랠리 공식 팀 기록",
+          "url": "https://www.mitsubishi-motors.com/en/brand/motorsports/dakar/2002/index.html"
+        },
+        "result": {
+          "label": "데어 슈탄다르트 · 2002년 자동차 부문 최종 순위",
+          "url": "https://www.derstandard.at/story/817266/dakar-siege-fuer-masuoka-und-meoni"
+        },
+        "old": {
+          "label": "TTTNIS · 파제로 201번 전시 차량 사진",
+          "url": "https://commons.wikimedia.org/wiki/File:2002_Mitsubishi_Pajero_of_Hiroshi_Masuoka.jpg"
+        },
+        "detail": {
+          "label": "모터원 · 파제로 하부와 연료탱크 보호 장비",
+          "url": "https://www.motor1.com/news/819157/mitsubishi-pajero-african-eco-race-2027/"
+        }
+      },
+      "announcement_date": "2026-12-17",
+      "article_page": true
+    },
+    {
       "id": "maserati-birdcage-blue",
       "title": "마세라티의 파랑과 흰색이 자리를 바꿨다",
       "summary": "바다를 등지고 마세라티 세 대가 섰다. 가운데 차의 코끝에서 시작한 파란 줄을 따라가다 양옆으로 눈을 돌리면, 방금까지 줄이었던 색이 차 한 대를 덮고 있다.",
