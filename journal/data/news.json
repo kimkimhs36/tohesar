@@ -1,8 +1,117 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-17",
+  "verified_at": "2026-12-18",
   "mode": "curated-snapshot",
   "items": [
+    {
+      "id": "maserati-birdcage-blue",
+      "title": "마세라티의 파랑과 흰색이 자리를 바꿨다",
+      "summary": "바다를 등지고 마세라티 세 대가 섰다. 가운데 차의 코끝에서 시작한 파란 줄을 따라가다 양옆으로 눈을 돌리면, 방금까지 줄이었던 색이 차 한 대를 덮고 있다.",
+      "manufacturer": "Maserati",
+      "topic": "design",
+      "image": "/journal/news/maserati-birdcage-blue/cover.jpg",
+      "image_source": "https://www.media.stellantis.com/cache/0/5/4/0/3/05403db4ec08b61973f58b5d8dea525244f43ac0.jpeg",
+      "image_licence": "https://www.media.stellantis.com/em-en/page/legal-notes",
+      "story_cover": {
+        "width": 1200,
+        "height": 740,
+        "caption": "왼쪽부터 GT2 스트라달레, 티포 61, GT2",
+        "alt": "바다가 내려다보이는 돌담 앞, 흰 바탕에 파란 줄을 두른 티포 61 양옆으로 흰색 코를 가진 파란 마세라티 두 대가 서 있다.",
+        "credit": "이미지 제공 마세라티",
+        "licence_label": "보도 이용 조건",
+        "changes": "원본 사용"
+      },
+      "image_usage": "마세라티의 12월 17일 보도용 이미지와 티포 61 자료 사진 두 장. 촬영자와 이용 조건을 사진마다 표기하고 제공 파일을 변경 없이 사용했다.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-18",
+      "registered_at": "2026-12-18",
+      "verified_at": "2026-12-18",
+      "verification": "마세라티의 공식 발표와 ANSA 보도, 티포 61의 박물관 사진 및 강관 프레임 사진을 대조했다.",
+      "source": "Maserati",
+      "source_title": "The legendary Birdcage returns with new liveries for the Maserati GT2 and GT2 Stradale",
+      "url": "https://www.media.stellantis.com/em-en/maserati/press/the-legendary-birdcage-returns-with-new-liveries-for-the-maserati-gt2-and-gt2-stradale",
+      "source_published_at": "2026-12-17T11:00:00+01:00",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "흰 바탕에 파란 줄",
+          "text": "1960년대 초 미국의 카모라디 팀은 흰색 마세라티 티포 61에 파란 줄을 두르고 경주에 나섰다. 12월 17일 마세라티가 공개한 GT2와 GT2 스트라달레에서는 파란색이 바탕이 되고 흰색이 코끝을 감싼다. 마세라티는 이 색을 입힌 경주용 GT2를 한 대만 제작하고, 도로용 GT2 스트라달레는 한정판으로 내놓는다. 삼지창 엠블럼 100주년을 기념하는 세 가지 디자인 가운데 250F와 엘도라도에 이은 마지막 주인공은 티포 61, 일명 버드케이지다.",
+          "sources": [
+            "primary",
+            "press",
+            "museum"
+          ],
+          "plate": {
+            "image": "/journal/news/maserati-birdcage-blue/museum.jpg",
+            "image_source": "https://commons.wikimedia.org/wiki/File:Maserati_Birdcage.jpg",
+            "image_licence": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+            "story_cover": {
+              "width": 869,
+              "height": 571,
+              "caption": "티포 61 · 뉘르부르크링 모터스포츠 박물관, 1993년",
+              "alt": "흰 차체 위로 파란 줄이 이어지고 운전석 옆에 카모라디라고 쓰여 있다.",
+              "credit": "사진 Lothar Spurzem",
+              "licence_label": "CC BY-SA 2.0 DE",
+              "changes": "원본 사용"
+            }
+          }
+        },
+        {
+          "kind": "reporting",
+          "heading": "알루미늄 껍질 아래의 새장",
+          "text": "버드케이지라는 별명은 차체 안쪽에서 왔다. 당시 마세라티의 기술 책임자 줄리오 알피에리는 차를 가볍게 만들기 위해 지름 10~15mm의 가느다란 강관을 골랐다. 약 200개를 서로 엇갈리게 용접해 새장처럼 촘촘한 골격을 짜고, 그 위에 손으로 두드려 만든 알루미늄 외판을 씌웠다. 티포 61은 1960년과 1961년 뉘르부르크링 1,000km 경주에서 잇따라 우승했다.",
+          "sources": [
+            "primary",
+            "press",
+            "frame"
+          ],
+          "plate": {
+            "image": "/journal/news/maserati-birdcage-blue/tube.jpg",
+            "image_source": "https://commons.wikimedia.org/wiki/File:Maserati_Birdcage_Tipo_61_2459_Frame.jpg",
+            "image_licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "story_cover": {
+              "width": 700,
+              "height": 330,
+              "caption": "외판을 벗긴 티포 61의 골격 · 2013년 자료 사진",
+              "alt": "바퀴 사이를 가로지르는 가느다란 강관이 여러 크기의 삼각형을 만든다.",
+              "credit": "사진 Thomasbrianwright",
+              "licence_label": "CC BY-SA 3.0",
+              "changes": "원본 사용"
+            }
+          }
+        },
+        {
+          "kind": "analysis",
+          "heading": "줄이 넓어지는 자리",
+          "text": "세 대의 차를 다시 보면 줄은 저마다 다른 곳에서 휜다. 티포 61에서는 둥근 두 헤드램프 사이로 파랑이 부드럽게 퍼진다. GT2의 흰 줄은 보닛 한가운데를 곧게 내려오다 범퍼에 닿자마자 양쪽으로 꺾인다. 같은 두 색을 따라 손가락으로 한 번씩 그어 보면, 그 사이에 마세라티의 얼굴이 얼마나 달라졌는지 손끝에 남는다.",
+          "sources": [
+            "primary",
+            "museum"
+          ]
+        }
+      ],
+      "references": {
+        "primary": {
+          "label": "마세라티 · 버드케이지에서 가져온 GT2의 두 가지 색",
+          "url": "https://www.media.stellantis.com/em-en/maserati/press/the-legendary-birdcage-returns-with-new-liveries-for-the-maserati-gt2-and-gt2-stradale"
+        },
+        "press": {
+          "label": "ANSA · 삼지창 100주년과 티포 61의 골격",
+          "url": "https://www.ansa.it/canale_motori/notizie/novita_anticipazione/2026/12/17/maserati-la-birdcage-ispira-lultima-livrea-fuoriserie-per-i-100-anni-del_d6538d00-73de-4d77-97a9-e0ca09a25bbb.html"
+        },
+        "museum": {
+          "label": "로타 슈푸르쳄 · 1993년 뉘르부르크링의 티포 61",
+          "url": "https://commons.wikimedia.org/wiki/File:Maserati_Birdcage.jpg"
+        },
+        "frame": {
+          "label": "Thomasbrianwright · 티포 61의 강관 프레임",
+          "url": "https://commons.wikimedia.org/wiki/File:Maserati_Birdcage_Tipo_61_2459_Frame.jpg"
+        }
+      },
+      "announcement_date": "2026-12-17",
+      "article_page": true
+    },
     {
       "id": "denza-z-nordschleife",
       "title": "덴자 Z 아래로 번진 흰 글씨",
