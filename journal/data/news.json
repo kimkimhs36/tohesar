@@ -4,6 +4,100 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "mitsuoka-m55-mooneyes",
+      "title": "M55 옆면을 가로지르는 두 개의 눈",
+      "summary": "노란 차체에 검은 글자가 앞뒤 문을 가로지른다. 앞바퀴 바로 위에는 글자보다 먼저 눈에 들어오는 두 눈이 있다. 미쓰오카와 문아이즈가 함께 꾸민 M55가 내년 1월 도쿄 오토살롱에 선다.",
+      "manufacturer": "Mitsuoka",
+      "topic": "design",
+      "image": "/journal/news/mitsuoka-m55-mooneyes/m55.jpg",
+      "image_source": "https://mitsuoka-global.com/hill/media/2026/12/news261218og_img3-800x373.jpg",
+      "image_licence": "https://mitsuoka-global.com/en/site-policy/",
+      "story_cover": {
+        "width": 2400,
+        "height": 1117,
+        "caption": "M55 × MOONEYES · 도쿄 오토살롱 2027 출품 예정",
+        "alt": "노란 차에 검은 글자와 문아이즈의 눈 모양 로고, 은색 원판 바퀴, 뒤에서 아래로 꺾이는 주황 띠가 보인다.",
+        "credit": "사진 제공 미쓰오카자동차",
+        "licence_label": "보도 이용 조건",
+        "changes": "원본 사용"
+      },
+      "image_usage": "미쓰오카 공식 보도용 이미지 두 장. 비상업적 저널 보도에 제공 파일 그대로 사용.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-18",
+      "registered_at": "2026-12-18",
+      "verified_at": "2026-12-18",
+      "verification": "미쓰오카와 카 워치의 12월 18일 발표 및 보도, M55 공개 기록과 문아이즈 일본점 연혁을 대조했다.",
+      "source": "Mitsuoka Motor",
+      "source_title": "「東京オートサロン２０２７」 出展概要",
+      "url": "https://mitsuoka-global.com/info/2026_3749/",
+      "source_published_at": "2026-12-18",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "1970년대에 미국 차를 바라보던 일본",
+          "text": "미쓰오카는 1970년대 일본의 자동차 디자인에 스며든 미국 문화에서 M55의 출발점을 찾았다. 창업 55주년을 맞은 2023년 11월 콘셉트로 공개했고, 이듬해 11월 판매를 시작했다. 미쓰오카가 12월 18일 공개한 문아이즈 협업 모델은 2027년 1월 15일부터 17일까지 지바의 마쿠하리 멧세에 전시될 예정이다. 미쓰오카의 첫 도쿄 오토살롱 출품으로, LA1과 현장에서 처음 공개할 프로토타입도 같은 부스에 선다.",
+          "sources": [
+            "primary",
+            "press",
+            "m55"
+          ],
+          "plate": {
+            "image": "/journal/news/mitsuoka-m55-mooneyes/la1.jpg",
+            "image_source": "https://mitsuoka-global.com/hill/media/2026/12/news261218og_img2-800x373.jpg",
+            "image_licence": "https://mitsuoka-global.com/en/site-policy/",
+            "story_cover": {
+              "width": 2400,
+              "height": 1350,
+              "caption": "미쓰오카가 같은 부스에 전시할 LA1",
+              "alt": "둥근 헤드램프 네 개와 흰색 옆면이 보이는 검은 오픈카.",
+              "credit": "사진 제공 미쓰오카자동차",
+              "licence_label": "보도 이용 조건",
+              "changes": "원본 사용"
+            }
+          }
+        },
+        {
+          "kind": "reporting",
+          "heading": "요코하마의 2층 가게",
+          "text": "1986년 5월 17일, 문아이즈는 요코하마 모토마치 플라자 2층에서 문을 열었다. 당시 선반에는 바퀴를 원판처럼 덮는 문 디스크가 있었고, 가게에는 캔암과 일본 그랑프리의 오래된 포스터도 있었다. 일본에서 40주년을 맞은 문아이즈가 참여한 이번 M55의 공개 사진에서도 은빛 원판 두 개가 옆모습을 받친다.",
+          "sources": [
+            "moon",
+            "primary",
+            "press"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "문을 넘어 앞바퀴까지",
+          "text": "옆모습을 보면 굵은 검은 글자는 손잡이 높이에서 문짝의 경계를 건너 앞 펜더까지 간다. 은색 앞바퀴 바로 위에 얹힌 두 눈은 그 글자와 살짝 겹친다. 뒤쪽의 주황색 띠는 반대로 아래로 꺾여 문턱을 따라간다. 한 장의 사진에서도 위쪽 글자와 아래쪽 띠를 따라 시선이 차의 길이를 두 번 재게 된다.",
+          "sources": [
+            "primary"
+          ]
+        }
+      ],
+      "references": {
+        "primary": {
+          "label": "미쓰오카 · 도쿄 오토살롱 2027 출품 발표와 보도 사진",
+          "url": "https://mitsuoka-global.com/info/2026_3749/"
+        },
+        "press": {
+          "label": "카 워치 · 미쓰오카의 첫 오토살롱 출품 차량 세 대",
+          "url": "https://car.watch.impress.co.jp/docs/news/2165951.html"
+        },
+        "moon": {
+          "label": "문아이즈 · 1986년 요코하마 첫 매장의 기록",
+          "url": "https://www.mooneyes.co.jp/express/2006/05/20th-anniversary-mooneyes/"
+        },
+        "m55": {
+          "label": "미쓰오카 · M55와 1970년대 자동차 문화",
+          "url": "https://www.mitsuoka-motor.com/life/from/16485/"
+        }
+      },
+      "announcement_date": "2026-12-18",
+      "article_page": true
+    },
+    {
       "id": "pajero-masuoka-dakar",
       "title": "파제로 옆에서 다시 헬멧을 든 마스오카",
       "summary": "빨간 재킷을 입은 마스오카 히로시가 파제로 앞바퀴 옆에 서서 두 손으로 헬멧을 받쳐 들었다. 다카르 랠리에서 두 번 우승한 그가 다시 다카르로 간다. 이번에는 시간을 재지 않는다.",
