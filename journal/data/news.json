@@ -4,6 +4,87 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "genesis-hyperspeed-le-mans",
+      "title": "스크린 옆에 세워둔 19번",
+      "summary": "주황색 하늘 아래, 헬멧을 든 사람 옆으로 경주차의 뒷날개가 검게 솟아 있다. 제네시스의 다큐멘터리 하이퍼스피드의 표지다. 캘리포니아 시사회에서는 르망을 달리고 돌아온 차 한 대가 관객과 함께 스크린 곁에 있었다.",
+      "manufacturer": "Genesis",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "vzTjtmA02PI",
+        "caption": "하이퍼스피드 · 제네시스 마그마 레이싱 공식 본편",
+        "links": [
+          {
+            "label": "시사회 기록 보기",
+            "url": "https://motorsport.hyundai.com/media-center/news/2026/wec/genesis-magma-racing-premieres-hyperspeed-documentary"
+          }
+        ]
+      },
+      "image_usage": "제네시스 마그마 레이싱 공식 유튜브 미리보기를 원본 영상에 연결. 별도 복제나 편집 없음.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-18",
+      "registered_at": "2026-12-18",
+      "verified_at": "2026-12-18",
+      "verification": "12월 17일 현대 모터스포츠와 FIA WEC의 시사회 기록, 오토레이싱 보도 및 12월 18일 공개된 공식 본편 페이지와 미리보기를 대조했다.",
+      "source": "Hyundai Motorsport",
+      "source_title": "Genesis Magma Racing premieres Hyperspeed documentary",
+      "url": "https://motorsport.hyundai.com/media-center/news/2026/wec/genesis-magma-racing-premieres-hyperspeed-documentary",
+      "source_published_at": "2026-12-17",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "시동을 걸기까지",
+          "text": "제네시스 마그마 레이싱이 12월 18일 공식 유튜브 채널에 하이퍼스피드 본편을 공개했다. 영화는 2024년 12월 두바이에서 팀을 처음 알린 때로 돌아간다. 첫 GMR-001 섀시를 완성하고 엔진에 처음 불을 붙이고, 2025년 8월 트랙에 차를 내보내는 과정이 이어진다. 약 500일을 준비한 끝에 팀은 2026년 이몰라 6시간에서 세계 내구 선수권 데뷔전을 치렀다. 두 대 모두 그날 결승선을 넘었다.",
+          "sources": [
+            "primary",
+            "press",
+            "wec",
+            "film"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "6월의 차를 12월의 상영관으로",
+          "text": "공개에 앞서 12월 12일 캘리포니아 엘세군도의 제네시스 디자인 스튜디오에서 시사회가 열렸다. 스크린 곁에 놓인 차는 6월 첫 르망 24시간을 완주한 GMR-001 19번이었다. 주최 측은 경주에서 생긴 자국을 그대로 남겨 전시했다. 영화에는 트랙 영상과 함께 피트 안에서 찍은 장면과 팀원 인터뷰가 담겼다.",
+          "sources": [
+            "primary",
+            "wec"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "불이 켜진 뒤에도 남는 것",
+          "text": "공식 포스터에서는 역광에 잠긴 차의 윤곽을 먼저 보게 된다. 그 안의 긁힘이나 얼룩을 알아보기는 어렵다. 스크린 옆의 19번에는 포스터에서 볼 수 없던 것이 있었다. 르망에서 하루를 달리고 돌아온 차의 표면이다. 영상은 장면을 바꾸며 시간을 건너뛰지만, 차체의 자국은 그 긴 하루를 한자리에 남겨두었다.",
+          "sources": [
+            "film",
+            "primary",
+            "wec"
+          ]
+        }
+      ],
+      "references": {
+        "primary": {
+          "label": "현대 모터스포츠 · 캘리포니아 시사회와 공개 일정",
+          "url": "https://motorsport.hyundai.com/media-center/news/2026/wec/genesis-magma-racing-premieres-hyperspeed-documentary"
+        },
+        "press": {
+          "label": "오토레이싱 · 하이퍼스피드 공개와 첫 시즌",
+          "url": "https://www.autoracing.co.kr/news/articleView.html?idxno=50840"
+        },
+        "wec": {
+          "label": "FIA WEC · GMR-001의 개발 과정과 첫 시즌",
+          "url": "https://www.fiawec.com/en/news/genesis-magma-racing-premieres-hyperspeed-documentary/14000"
+        },
+        "film": {
+          "label": "제네시스 마그마 레이싱 · 하이퍼스피드 본편",
+          "url": "https://www.youtube.com/watch?v=vzTjtmA02PI"
+        }
+      },
+      "announcement_date": "2026-12-17",
+      "article_page": true
+    },
+    {
       "id": "mitsuoka-m55-mooneyes",
       "title": "M55 옆면을 가로지르는 두 개의 눈",
       "summary": "노란 차체에 검은 글자가 앞뒤 문을 가로지른다. 앞바퀴 바로 위에는 글자보다 먼저 눈에 들어오는 두 눈이 있다. 미쓰오카와 문아이즈가 함께 꾸민 M55가 내년 1월 도쿄 오토살롱에 선다.",
