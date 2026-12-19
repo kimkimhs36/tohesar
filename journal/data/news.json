@@ -4,6 +4,115 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "sard-supra-39-jack-doohan",
+      "title": "39번 수프라, 창 위의 두 이름",
+      "summary": "하얀 문에 적힌 39는 멀리서도 읽힌다. 그 차를 누가 모는지 보려면 옆창 위의 빨간 띠까지 눈을 가까이 대야 한다. 내년에는 세키구치 유지 옆에 잭 두한의 이름이 온다.",
+      "manufacturer": "Toyota",
+      "topic": "culture",
+      "image": "/journal/news/sard-supra-39-jack-doohan/suzuka.webp",
+      "image_source": "https://commons.wikimedia.org/wiki/File:No.39_DENSO_KOBELCO_SARD_GR_Supra_after_2024_SUZUKA_GT_300km_RACE_GRAND_FINAL.jpg",
+      "image_licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "story_cover": {
+        "width": 1600,
+        "height": 1200,
+        "caption": "2024년 스즈카 최종전 직후의 39번 덴소 코벨코 사드 GR 수프라",
+        "alt": "흰 문에 검은 39가 적혀 있고 옆창 위 붉은 띠에 세키구치와 나카야마의 이름이 보인다.",
+        "credit": "사진 Tokumeigakarinoaoshima · Wikimedia Commons",
+        "licence_label": "CC0 1.0",
+        "changes": "원본 2560×1920 · 축소 및 WebP 변환"
+      },
+      "image_usage": "스즈카 사진은 CC0 1.0, 세팡 사진은 CC BY-SA 3.0으로 제공. 축소 및 WebP 변환, 스즈카 사진 부분 확대.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-19",
+      "registered_at": "2026-12-19",
+      "verified_at": "2026-12-19",
+      "verification": "토요타의 12월 18일 명단과 모터스포트닷컴 보도, 슈퍼 GT의 2026년 팀 기록과 2024년 스즈카 결과를 대조했다.",
+      "source": "Toyota Motor Corporation",
+      "source_title": "GAZOO Racing Announces 2027 Motorsport Program",
+      "url": "https://global.toyota/en/newsroom/corporate/45081116.html",
+      "source_published_at": "2026-12-18",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "잭 두한의 첫 슈퍼 GT 시즌",
+          "text": "토요타가 12월 18일 발표한 2027년 슈퍼 GT 명단에서 잭 두한은 사드의 39번 덴소 코벨코 GR 수프라를 세키구치 유지와 함께 몬다. F1에서 알핀을 몰았던 두한은 일본 슈퍼 GT의 최상위 클래스인 GT500에서 첫 시즌을 치를 예정이다. 올해 세키구치와 39번을 나눠 탄 사샤 페네스트라즈는 14번 수프라로 옮겨 오시마 가즈야와 짝을 이룬다.",
+          "sources": [
+            "primary",
+            "press",
+            "gt"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "스즈카의 열일곱 번째 바퀴",
+          "text": "맨 위 사진은 2024년 스즈카 최종전이 끝난 뒤의 39번이다. 창 위에 세키구치와 나란히 적힌 이름은 나카야마 유이치다. 그날 39번은 열일곱 바퀴를 돌고 드라이버를 바꾸러 피트에 들어갔다. 두 사람이 달린 거리는 합쳐서 51바퀴. 결과표에는 두 이름 옆에 순위 하나가 적혔다. 10위였다.",
+          "sources": [
+            "race",
+            "suzuka"
+          ],
+          "plate": {
+            "image": "/journal/news/sard-supra-39-jack-doohan/sepang.webp",
+            "image_source": "https://commons.wikimedia.org/wiki/File:2003_Toyota_DENSO_SARD_Supra_(JGTC)_No.39_at_Sepang_Intl._Circuit,_Malaysia.jpg",
+            "image_licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "story_cover": {
+              "width": 1400,
+              "height": 1096,
+              "caption": "2012년 6월 말레이시아 세팡에 전시된 2003년형 덴소 사드 수프라 39번",
+              "alt": "빨간 바퀴의 흰 수프라 앞에 붉은 통제선이 지나고 보닛과 뒤쪽 현수막에 39가 보인다.",
+              "credit": "사진 Aero777 · Wikimedia Commons",
+              "licence_label": "CC BY-SA 3.0",
+              "changes": "원본 2305×1804 · 축소 및 WebP 변환"
+            }
+          }
+        },
+        {
+          "kind": "analysis",
+          "heading": "사진의 연도를 읽는 법",
+          "text": "세팡의 전시 사진을 보면 붉은 통제선이 문에 적힌 숫자를 반쯤 가린다. 그래도 보닛에 한 번, 뒤에 걸린 현수막에 한 번 더 39가 보인다. 2003년형 수프라다. 두 사진을 번갈아 보다 스즈카의 차를 다시 확대해 본다. 어느 팀인지 알아보는 데는 큰 숫자 두 자면 충분했다. 어느 해의 누구와 누구였는지가 궁금해지자, 가장 작은 글씨 앞에서 한참을 보냈다.",
+          "sources": [
+            "sepang",
+            "suzuka",
+            "race"
+          ],
+          "cover_detail": {
+            "x": 35,
+            "y": 39,
+            "zoom": 3,
+            "caption": "옆창 위, 두 개의 일장기 옆에 적힌 Y. SEKIGUCHI와 Y. NAKAYAMA"
+          }
+        }
+      ],
+      "references": {
+        "primary": {
+          "label": "토요타 · 2027년 모터스포츠 참가 명단",
+          "url": "https://global.toyota/en/newsroom/corporate/45081116.html"
+        },
+        "press": {
+          "label": "모터스포트닷컴 · 잭 두한의 슈퍼 GT 합류",
+          "url": "https://www.motorsport.com/supergt/news/ex-f1-driver-jack-doohan-secures-factory-toyota-drive-in-super-gt/10883582/"
+        },
+        "gt": {
+          "label": "슈퍼 GT · 2026년 사드 39번의 두 드라이버",
+          "url": "https://supergt.net/team_detail/2026-round7-tgr-team-sard"
+        },
+        "race": {
+          "label": "가주 레이싱 · 2024년 스즈카 최종전 기록",
+          "url": "https://toyotagazooracing.com/jp/supergt/release/2024/rd05-race/"
+        },
+        "suzuka": {
+          "label": "스즈카 · 창 위에 두 이름이 보이는 39번",
+          "url": "https://commons.wikimedia.org/wiki/File:No.39_DENSO_KOBELCO_SARD_GR_Supra_after_2024_SUZUKA_GT_300km_RACE_GRAND_FINAL.jpg"
+        },
+        "sepang": {
+          "label": "세팡 · 2012년에 전시된 2003년형 덴소 사드 수프라",
+          "url": "https://commons.wikimedia.org/wiki/File:2003_Toyota_DENSO_SARD_Supra_(JGTC)_No.39_at_Sepang_Intl._Circuit,_Malaysia.jpg"
+        }
+      },
+      "announcement_date": "2026-12-18",
+      "article_page": true
+    },
+    {
       "id": "hyundai-project-n-gt-under-cover",
       "title": "천 아래 드러난 프로젝트 N GT의 윤곽",
       "summary": "검은 천이 지붕에 걸렸다가 차체 양끝으로 흘러내린다. 빛이 닿는 건 천의 윗면뿐이다. 현대 N은 이 옆모습과 함께 고객 레이싱팀을 위한 새 후륜구동 경주차 개발 계획을 공개했다.",
