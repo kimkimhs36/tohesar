@@ -4,6 +4,85 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "hyundai-project-n-gt-under-cover",
+      "title": "천 아래 드러난 프로젝트 N GT의 윤곽",
+      "summary": "검은 천이 지붕에 걸렸다가 차체 양끝으로 흘러내린다. 빛이 닿는 건 천의 윗면뿐이다. 현대 N은 이 옆모습과 함께 고객 레이싱팀을 위한 새 후륜구동 경주차 개발 계획을 공개했다.",
+      "manufacturer": "Hyundai N",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "XdAQfweXpTk",
+        "caption": "천으로 덮인 프로젝트 N GT · 현대 N 공식 예고편",
+        "links": [
+          {
+            "label": "공식 티저 이미지와 발표 보기",
+            "url": "https://www.hyundaimotorgroup.co.kr/en/news/hyundai-n-new-purpose-built-race-car-entry-level-customer-gt-racing"
+          }
+        ]
+      },
+      "image_usage": "현대 N 공식 유튜브 미리보기를 원본 영상에 연결. 별도 복제나 편집 없음.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-19",
+      "registered_at": "2026-12-19",
+      "verified_at": "2026-12-19",
+      "verification": "현대자동차그룹의 한국어 및 영어 발표, 공식 예고편과 더 드라이브 보도를 대조했다. 현재 알려진 개발 구성과 2027년 공개 예정 사양을 구분했다.",
+      "source": "Hyundai Motor Company",
+      "source_title": "현대차, 커스터머 GT 레이싱 진출",
+      "url": "https://hyundaimotorgroup.co.kr/ko/news/hyundai-motor-company-customer-gt-racing-entry",
+      "source_published_at": "2026-12-18",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "경주를 위해 처음부터 짜는 차",
+          "text": "현대차는 12월 18일 프로젝트 N GT 개발 계획을 발표했다. 현대 모터스포츠와 연구개발 부문이 입문급 GT 경주 규정에 맞춰 개발하는 차다. 모터스포츠 전용 플랫폼을 새로 만들고 엔진은 앞에, 구동 바퀴는 뒤에 둔다. 구체적인 사양과 참가 시리즈는 2027년 중 공개할 예정이다.",
+          "sources": [
+            "primary",
+            "press",
+            "english"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "팀이 사서 달리는 GT",
+          "text": "커스터머 레이싱에서는 독립 팀이 제조사로부터 경주차를 구입해 출전한다. 현대 N은 2017년 i30 N TCR로 이 시장에 들어왔고 이후 벨로스터 N과 아반떼 N의 TCR 경주차로 프로그램을 넓혔다. 회사는 새 GT 프로젝트를 기존 프로그램의 드라이버가 스포츠카 경기로 옮겨갈 수 있는 기회로 설명했다.",
+          "sources": [
+            "primary",
+            "english"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "선만 남겨둔 옆모습",
+          "text": "예고편 표지에서 지붕을 타고 팽팽하게 당겨지던 천은 아래로 떨어지는 곳마다 깊은 주름을 만든다. 보통의 신차 사진이라면 먼저 찾을 헤드램프나 휠의 모양은 여기서 읽을 수 없다. 무엇을 닮았는지 따지는 대신, 빛을 받은 윗선을 따라가다 보면 현대가 이 첫 장면에 얼마나 적은 정보를 남겼는지가 보인다.",
+          "sources": [
+            "film",
+            "english"
+          ]
+        }
+      ],
+      "references": {
+        "primary": {
+          "label": "현대자동차 · 커스터머 GT 레이싱 진출 발표",
+          "url": "https://hyundaimotorgroup.co.kr/ko/news/hyundai-motor-company-customer-gt-racing-entry"
+        },
+        "press": {
+          "label": "더 드라이브 · 새 후륜구동 경주차와 공개된 실루엣",
+          "url": "https://www.thedrive.com/news/hyundai-is-making-a-rwd-gt-race-car-and-a-production-n-model-might-follow"
+        },
+        "english": {
+          "label": "현대자동차그룹 · 차체 티저와 세부 공개 범위",
+          "url": "https://www.hyundaimotorgroup.co.kr/en/news/hyundai-n-new-purpose-built-race-car-entry-level-customer-gt-racing"
+        },
+        "film": {
+          "label": "현대 N · N Day 2026 공식 예고편",
+          "url": "https://www.youtube.com/watch?v=XdAQfweXpTk"
+        }
+      },
+      "announcement_date": "2026-12-18",
+      "article_page": true
+    },
+    {
       "id": "rimac-nevera-factory-portrait",
       "title": "은색 네베라 곁에 모인 사람들",
       "summary": "공장 바닥의 파란 선 끝에 은색 네베라가 서 있다. 차 양옆에서 사람들이 어깨를 맞댄다. 리막이 생산 종료를 알린 뒤 공개한 영상은 그렇게 차와 사람을 한 프레임에 담았다.",
