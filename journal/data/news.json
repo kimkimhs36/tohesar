@@ -1,8 +1,87 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-19",
+  "verified_at": "2026-12-20",
   "mode": "curated-snapshot",
   "items": [
+    {
+      "id": "mustang-saleen-unapplied-stripes",
+      "title": "돌돌 말아 둔 머스탱의 줄무늬",
+      "summary": "검은 머스탱의 보닛 한가운데에 노란 띠가 넓게 지나간다. 같은 차고에 있는 또 한 대의 머스탱은 줄무늬를 보려면 문을 열어야 한다.",
+      "manufacturer": "Ford",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "mKjWcZpg-jM",
+        "caption": "노란 띠를 두른 검은 머스탱과 애슈빌의 컬렉션 · KASL Customs",
+        "links": [
+          {
+            "label": "1989년형 살린 사양표 보기",
+            "url": "https://soec.org/datasheets/mustang/1989_mustang_spec_sheet.pdf"
+          }
+        ]
+      },
+      "image_usage": "KASL Customs가 촬영해 공개한 유튜브 영상의 공식 미리보기 및 원본 링크. 별도 복제나 편집 없음.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-20",
+      "registered_at": "2026-12-20",
+      "verified_at": "2026-12-20",
+      "verification": "KASL Customs의 현장 영상 설명과 한국 시간 공개일, 모터원 보도, 1989년형 살린 사양표와 메컴 행사 일정을 대조했다.",
+      "source": "KASL Customs",
+      "source_title": "This Ultra Rare 1 of 1 Mustang Collection Is Going Up For Sale",
+      "url": "https://youtu.be/mKjWcZpg-jM",
+      "source_published_at": "2026-12-14",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "체육관에 모인 머스탱들",
+          "text": "미국 노스캐롤라이나주 애슈빌의 옛 치어리딩 체육관. 벽을 따라 머스탱이 두 층으로 늘어서 있다. 한국 시간 12월 14일 KASL Customs가 공개한 이곳의 방문 영상에는 포드가 4.6리터 코브라 엔진을 얹어 만든 노치백 시험차와 여러 대의 살린 머스탱이 등장한다. 영상 제작진에 따르면 이 컬렉션은 내년 1월 플로리다주 키시미에서 열리는 메컴 경매에 나올 예정이다. 경매는 5일부터 17일까지 열린다.",
+          "sources": [
+            "primary",
+            "press",
+            "auction"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "흰 차 한 대에 세 가지 색",
+          "text": "1989년형 살린 머스탱의 사양표를 펼치면 차체 색 옆에 그래픽 색이 붙어 있다. 옥스퍼드 화이트가 세 줄 연달아 나온다. 옆에 적힌 색은 차례로 파랑, 은색, 금색이다. 그해 살린은 앞유리 윗단의 띠와 트렁크 덮개의 그래픽, 차체에 붙이는 줄무늬를 모두 새로 그렸다. 모터원에 따르면 애슈빌에 있는 1989년형 한 대는 외장 그래픽을 빼고 주문한 차다. 출고 당시의 줄무늬는 돌돌 말린 채 차 안에 남아 있다.",
+          "sources": [
+            "catalog",
+            "press"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "다음 주인의 손에 남은 일",
+          "text": "사양표에 적힌 색을 하나씩 흰 차 위에 얹어 본다. 파란 선을 붙이면 여름의 경주차 같고, 은색을 붙이면 흐린 날엔 선이 거의 안 보일 것 같다. 상상 속에서는 색을 몇 번이고 바꿨는데, 막상 애슈빌의 머스탱에서 그 말린 띠를 건네받는다면 한참 망설일 듯하다. 첫 줄을 붙이는 순간, 누군가 이 차를 주문하며 굳이 비워 둔 자리가 사라진다.",
+          "sources": [
+            "catalog",
+            "press"
+          ]
+        }
+      ],
+      "references": {
+        "primary": {
+          "label": "KASL Customs · 머스탱 컬렉션 현장 영상",
+          "url": "https://www.youtube.com/watch?v=mKjWcZpg-jM"
+        },
+        "press": {
+          "label": "모터원 · 애슈빌의 차고와 1989년형 살린",
+          "url": "https://www.motor1.com/news/819388/ford-mustang-collection-video/"
+        },
+        "auction": {
+          "label": "메컴 · 2027년 키시미 경매 일정",
+          "url": "https://www.mecum.com/auctions/kissimmee-2027/"
+        },
+        "catalog": {
+          "label": "살린 오너스 클럽 · 1989년형 머스탱 사양표",
+          "url": "https://soec.org/datasheets/mustang/1989_mustang_spec_sheet.pdf"
+        }
+      },
+      "announcement_date": "2026-12-14",
+      "article_page": true
+    },
     {
       "id": "sard-supra-39-jack-doohan",
       "title": "39번 수프라, 창 위의 두 이름",
