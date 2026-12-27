@@ -4,6 +4,74 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "paddon-impreza-wrc",
+      "title": "임프레자 WRC, 스위치까지 다시 만들다",
+      "summary": "파란 차체에 금빛 휠, 문을 가로지르는 노란 궤적과 별들. 뉴질랜드에서 1990년대 스바루 랠리카를 재현한 한 대가 완성됐다. 이 차의 1990년대는 운전석에 앉아야 비로소 완성된다.",
+      "manufacturer": "Subaru",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "K5uLBnNFP9Q",
+        "caption": "임프레자 WRC 레플리카 · 패든 레이싱 그룹",
+        "links": [
+          {
+            "label": "모터원 기사 보기",
+            "url": "https://www.motor1.com/news/820051/hayden-paddon-impreza-wrc-tribute/"
+          }
+        ]
+      },
+      "image_usage": "패든 레이싱 그룹 공식 유튜브 영상 미리보기. 복제나 편집 없이 원본으로 연결.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-28",
+      "registered_at": "2026-12-28",
+      "verified_at": "2026-12-28",
+      "verification": "제작팀의 영상 설명과 모터원의 보도를 대조했다. 공개일은 뉴질랜드 현지 기준이다.",
+      "source": "Paddon Racing Group",
+      "source_title": "Building a Subaru WRC Replica",
+      "url": "https://youtu.be/K5uLBnNFP9Q",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "출발선에 설 두 도어 쿠페",
+          "text": "뉴질랜드의 패든 레이싱 그룹이 현지 시각 12월 23일 임프레자 WRC 레플리카의 제작 영상을 공개했다. 랠리 드라이버 헤이든 패든의 팀이 개인 고객을 위해 완성한 차다. 팀은 이 차로 뉴질랜드의 자갈길과 포장도로에서 열리는 경기에 출전할 계획이라고 밝혔다.",
+          "sources": [
+            "film",
+            "press"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "스위치는 새로 찍어냈다",
+          "text": "모터원에 따르면 출발점은 문이 두 개 달린 도로용 임프레자 WRX STI였다. 차체를 넓혀 스바루가 1997년부터 2000년까지 세계랠리선수권에 내보낸 경주차의 윤곽을 살렸다. 변속기는 6단 시퀀셜을 골랐다. 운전석에서는 두 시대가 한 화면에 겹친다. 모텍의 디지털 계기판에 당시의 그래픽을 입히고, 대시보드의 스위치와 손잡이는 3D 프린터로 뽑았다.",
+          "sources": [
+            "press"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "관중석에서 보이지 않는 것",
+          "text": "길가에 서 있다면 파란 차가 굽이를 빠져나오는 잠깐 사이에 금빛 휠과 노란 별까지는 볼 수 있을 것이다. 스위치의 모양을 알아볼 거리는 아니다. 그 작은 부품을 굳이 다시 만든 수고가 가장 반가울 사람은 출발 신호를 기다리며 장갑 낀 손으로 스위치를 더듬는 한 사람일 테다.",
+          "sources": [
+            "film",
+            "press"
+          ]
+        }
+      ],
+      "references": {
+        "film": {
+          "label": "패든 레이싱 그룹 · 제작 영상",
+          "url": "https://www.youtube.com/watch?v=K5uLBnNFP9Q"
+        },
+        "press": {
+          "label": "모터원 · 임프레자 WRC 레플리카의 제작 과정",
+          "url": "https://www.motor1.com/news/820051/hayden-paddon-impreza-wrc-tribute/"
+        }
+      },
+      "announcement_date": "2026-12-23",
+      "article_page": true
+    },
+    {
       "id": "corvette-c3-susie",
       "title": "수지의 콜벳이 차고를 나왔다",
       "summary": "먼지로 뒤덮인 긴 보닛 위에 두 개의 사각형이 또렷하다. 1981년식 쉐보레 콜벳의 팝업 헤드램프다. 수년 만에 다시 달린 이 차에, 이제 운전자가 한 명 더 생길 예정이다.",
