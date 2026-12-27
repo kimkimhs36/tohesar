@@ -1,8 +1,76 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-20",
+  "verified_at": "2026-12-28",
   "mode": "curated-snapshot",
   "items": [
+    {
+      "id": "corvette-c3-susie",
+      "title": "수지의 콜벳이 차고를 나왔다",
+      "summary": "먼지로 뒤덮인 긴 보닛 위에 두 개의 사각형이 또렷하다. 1981년식 쉐보레 콜벳의 팝업 헤드램프다. 수년 만에 다시 달린 이 차에, 이제 운전자가 한 명 더 생길 예정이다.",
+      "manufacturer": "Chevrolet",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "Xllbsei-Cw0",
+        "caption": "1981년식 쉐보레 콜벳 C3 · WD Detailing 작업 영상",
+        "links": [
+          {
+            "label": "모터원 기사 보기",
+            "url": "https://www.motor1.com/news/819959/1981-corvette-detailing-revival/"
+          }
+        ]
+      },
+      "image_usage": "WD Detailing 공식 유튜브 영상 미리보기. 복제나 편집 없이 원본으로 연결.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-28",
+      "registered_at": "2026-12-28",
+      "verified_at": "2026-12-28",
+      "verification": "WD 디테일링의 원본 영상 설명과 모터원의 12월 26일 보도를 대조했다.",
+      "source": "WD Detailing",
+      "source_title": "Mom Surprises Son With DREAM Corvette CLEANED After YEARS!",
+      "url": "https://youtu.be/Xllbsei-Cw0",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "가끔은 시동을 걸었다",
+          "text": "한때 수지는 이 차를 매일 몰았다. 모터원에 따르면 생활의 우선순위가 바뀌면서 콜벳은 차고에 머무는 날이 길어졌다. 그렇게 몇 해가 흘렀다. 그동안에도 수지는 이따금 차고에 들어가 시동을 걸었다. 엔진은 돌았지만 차는 차고를 벗어나지 않았다.",
+          "sources": [
+            "press"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "먼지 아래 남은 것들",
+          "text": "12월 19일, 미국의 자동차 디테일링 팀 WD 디테일링이 이 콜벳의 안팎을 청소하는 영상을 공개했다. 26일 모터원이 전한 작업 결과는 부위마다 달랐다. 외장은 때를 걷어낸 뒤에도 빛바랜 도장과 흠집이 남았다. 곰팡이가 핀 실내는 오히려 시트와 바닥의 보존 상태가 좋았다. 작업팀은 새 연료를 넣어 V8 엔진을 깨웠고, 차는 다시 달렸다. 수지는 직접 운전할 생각이다. 아들에게도 운전대를 맡겨 볼 참이다.",
+          "sources": [
+            "film",
+            "press"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "운전석을 내어주는 날",
+          "text": "앞바퀴 위로 솟은 능선을 따라가다 보면 시선이 운전석 문에 닿는다. 아들이 처음 그 문을 열고 들어가면 뭘 먼저 할까. 페달까지 발을 뻗어 보고, 시트를 조금 당기거나 뒤로 밀 것이다. 수지가 늘 타던 차에 아들의 다리 길이가 처음으로 기록되는 순간이다.",
+          "sources": [
+            "film",
+            "press"
+          ]
+        }
+      ],
+      "references": {
+        "film": {
+          "label": "WD Detailing · 1981년식 콜벳 작업 영상",
+          "url": "https://www.youtube.com/watch?v=Xllbsei-Cw0"
+        },
+        "press": {
+          "label": "Motor1 · 수지의 콜벳이 다시 달리기까지",
+          "url": "https://www.motor1.com/news/819959/1981-corvette-detailing-revival/"
+        }
+      },
+      "announcement_date": "2026-12-19",
+      "article_page": true
+    },
     {
       "id": "brussels-ferrari-citroen-lights",
       "title": "페라리의 밤을 밝힌 시트로엥",
