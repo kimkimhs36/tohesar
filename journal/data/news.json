@@ -4,6 +4,74 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "valhalla-quarter-mile",
+      "title": "발할라가 402m를 달린 9.66초",
+      "summary": "초록빛 차체 아래로 노란 선이 지면을 스칠 듯 이어진다. 애스턴마틴 발할라의 앞바퀴 바로 너머에 드래그 레이스의 출발 신호등이 서 있다.",
+      "manufacturer": "Aston Martin",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "lXPHc3qREO4",
+        "caption": "애스턴마틴 발할라 · 드래그타임스 가속 시험",
+        "links": [
+          {
+            "label": "모터원 보도 보기",
+            "url": "https://www.motor1.com/news/819995/aston-martin-valhalla-drag-record/"
+          }
+        ]
+      },
+      "image_usage": "드래그타임스 유튜브 원본 영상 미리보기. 별도 복제와 편집 없이 연결.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-28",
+      "registered_at": "2026-12-28",
+      "verified_at": "2026-12-28",
+      "verification": "드래그타임스 원본 영상 설명과 모터원 기록 대조. 공개일은 한국 기준.",
+      "source": "DragTimes",
+      "source_title": "Drag Racing the $1.3M Aston Martin Valhalla 1/4 Mile * 0-60 in 2.1 Seconds * Quickest Aston EVER!",
+      "url": "https://youtu.be/lXPHc3qREO4",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "결승선에서 시속 229km",
+          "text": "드래그타임스가 12월 23일 공개한 영상에 등장하는 차는 셰인이라는 차주가 트랙에 가져온 발할라다. 이튿날 모터원이 전한 주행 기록은 ¼마일 9.66초. 약 402m를 달린 끝에 계측된 속도는 시속 142.49마일, 우리 단위로 약 229km/h였다.",
+          "sources": [
+            "film",
+            "press"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "앞바퀴에 하나씩",
+          "text": "발할라의 앞바퀴 두 개에는 각각 전기 모터가 하나씩 붙는다. 뒤에서는 4.0리터 V8 트윈터보 엔진과 세 번째 전기 모터가 함께 뒷바퀴를 돌린다. 드래그타임스는 이렇게 네 바퀴를 굴리는 차를 출발선에 세우고, 정지 상태에서 빠르게 출발하도록 돕는 런치 컨트롤을 시험했다.",
+          "sources": [
+            "film",
+            "press"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "초록빛이 한 번 더",
+          "text": "출발선 사진을 보면 뒷바퀴 위로 부풀어 오른 차체에 연둣빛이 길게 번져 있다. 시선을 조금 아래로 내리면 같은 빛이 바닥에 한 번 더 비친다. 두 번째 발할라는 한 뼘 남짓한 초록색 얼룩이다. 저렇게 가느다란 빛 한 줄로도 차가 얼마나 낮게 앉아 있는지 짐작할 수 있다.",
+          "sources": [
+            "film"
+          ]
+        }
+      ],
+      "references": {
+        "film": {
+          "label": "드래그타임스 · 발할라 가속 시험 영상",
+          "url": "https://www.youtube.com/watch?v=lXPHc3qREO4"
+        },
+        "press": {
+          "label": "모터원 · 발할라의 ¼마일 주행 기록",
+          "url": "https://www.motor1.com/news/819995/aston-martin-valhalla-drag-record/"
+        }
+      },
+      "announcement_date": "2026-12-23",
+      "article_page": true
+    },
+    {
       "id": "paddon-impreza-wrc",
       "title": "임프레자 WRC, 스위치까지 다시 만들다",
       "summary": "파란 차체에 금빛 휠, 문을 가로지르는 노란 궤적과 별들. 뉴질랜드에서 1990년대 스바루 랠리카를 재현한 한 대가 완성됐다. 이 차의 1990년대는 운전석에 앉아야 비로소 완성된다.",
