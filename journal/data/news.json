@@ -4,6 +4,74 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "sally-carrera-windshield",
+      "title": "샐리의 눈높이에 맞춘 911",
+      "summary": "파란 포르쉐의 앞유리 한가운데 눈동자 두 개가 놓였다. 샐리와 눈을 맞추려면 보통의 911을 볼 때보다 시선을 조금 더 높여야 한다.",
+      "manufacturer": "Porsche",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "YHWOTZeN5pI",
+        "caption": "샐리 카레라 · 포르쉐와 픽사의 제작 이야기",
+        "links": [
+          {
+            "label": "모터원 기사 보기",
+            "url": "https://www.motor1.com/news/819724/pixar-sally-carrera-porsche-911/"
+          }
+        ]
+      },
+      "image_usage": "포르쉐 공식 유튜브 영상 미리보기. 복제나 편집 없이 원본에 연결.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-28",
+      "registered_at": "2026-12-28",
+      "verified_at": "2026-12-28",
+      "verification": "포르쉐 공식 영상 설명과 모터원 취재 내용을 대조했다. 발표일은 영상 공개일로 한국 시각 기준이다.",
+      "source": "Porsche",
+      "source_title": "Porsche x Pixar | The making of Sally Carrera",
+      "url": "https://youtu.be/YHWOTZeN5pI",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "눈높이를 정하는 일",
+          "text": "포르쉐가 한국 시각 12월 22일 공개한 영상에서 픽사의 제작진은 영화 〈카〉의 샐리 카레라가 탄생한 과정을 돌아본다. 모터원에 따르면 조각가 제롬 랜프트는 그림을 점토 모형으로 옮기면서 앞뒤 바퀴 사이의 거리를 조정했다. 눈이 알맞은 자리에 오도록 앞유리도 높였다. 그렇게 비례를 바꾸면서도 한눈에 911로 알아볼 수 있어야 했다.",
+          "sources": [
+            "film",
+            "press"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "미소 하나에 범퍼 하나",
+          "text": "영화 개봉에 맞춰 홍보용으로 만든 샐리는 직접 운전할 수 있는 차였다. 출발점은 996 세대의 2002년식 911 카레라. 제작진은 실제 차체를 둘로 잘라 샐리의 몸에 맞게 다시 조립했다. 입이 통째로 들어갈 자리를 마련하려고 앞범퍼를 새로 만들었다. 펜더와 유리, 헤드램프도 달라진 차체에 맞춰 다시 만들었다.",
+          "sources": [
+            "press",
+            "film"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "시선이 머무는 곳",
+          "text": "사진 속 샐리의 앞유리를 손가락으로 잠시 가려 본다. 그러자 두 개의 헤드램프가 금세 눈처럼 보인다. 손을 떼면 시선은 보닛을 타고 다시 위로 올라간다. 그 짧은 사이에 헤드램프는 제자리에서 불을 밝히는 본래의 일을 되찾는다.",
+          "sources": [
+            "film"
+          ]
+        }
+      ],
+      "references": {
+        "film": {
+          "label": "포르쉐와 픽사 · 샐리 카레라 제작 영상",
+          "url": "https://www.youtube.com/watch?v=YHWOTZeN5pI"
+        },
+        "press": {
+          "label": "모터원 · 샐리의 차체를 만든 과정",
+          "url": "https://www.motor1.com/news/819724/pixar-sally-carrera-porsche-911/"
+        }
+      },
+      "announcement_date": "2026-12-22",
+      "article_page": true
+    },
+    {
       "id": "valhalla-quarter-mile",
       "title": "발할라가 402m를 달린 9.66초",
       "summary": "초록빛 차체 아래로 노란 선이 지면을 스칠 듯 이어진다. 애스턴마틴 발할라의 앞바퀴 바로 너머에 드래그 레이스의 출발 신호등이 서 있다.",
