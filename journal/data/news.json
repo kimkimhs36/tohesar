@@ -4,6 +4,80 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "william-business-card",
+      "title": "소년이 받은 명함, 22년 뒤의 포르쉐",
+      "summary": "손에는 여전히 연필을 쥐고 있는데 소년의 눈은 벌써 교실 밖을 향한다. 포르쉐가 한 소년의 시선에서 시작한 광고에 22년 만에 다음 장면을 붙였다.",
+      "manufacturer": "Porsche",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "k32v3O0Jt-c",
+        "caption": "A Decade or Two in Between · 포르쉐 단편 영화",
+        "links": [
+          {
+            "label": "제작 이야기",
+            "url": "https://newsroom.porsche.com/en/2026/company/porsche-business-card-commercial-20-years-later-44009.html"
+          }
+        ]
+      },
+      "image_usage": "포르쉐 공식 유튜브 영상 미리보기. 복제나 편집 없이 원본에 연결.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-28",
+      "registered_at": "2026-12-28",
+      "verified_at": "2026-12-28",
+      "verification": "포르쉐 뉴스룸 발표와 단편 설명, 모터원 보도를 대조했다.",
+      "source": "Porsche Newsroom",
+      "source_title": "See you in about twenty years: Porsche continues the story of a special promise",
+      "url": "https://newsroom.porsche.com/en/2026/company/porsche-business-card-commercial-20-years-later-44009.html",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "명함 한 장만 주세요",
+          "text": "2004년 포르쉐 광고 〈비즈니스 카드〉에서 윌리엄은 교실 밖으로 지나가는 911을 본다. 수업이 끝나자 자전거를 타고 포르쉐 전시장까지 간다. 운전석에 한번 앉아 본 소년이 돌아가기 전 직원에게 부탁한 건 명함 한 장. 한 20년 뒤에 다시 보자는 인사도 잊지 않는다.",
+          "sources": [
+            "primary",
+            "press"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "그 소년이 다시 카메라 앞에 섰다",
+          "text": "포르쉐가 12월 15일 소개한 단편 〈A Decade or Two in Between〉은 그 약속의 빈칸을 일곱 장으로 나눠 보여준다. 21일 모터원이 짚은 첫해는 2007년, 마지막 해는 2026년이다. 카트를 타던 학생이 졸업을 하고 아버지가 된다. 윌리엄 암스트롱 감독은 전편을 35mm 필름으로 찍었다. 마지막 장면들에서 어른이 된 윌리엄을 연기한 사람은 2004년 그 운전석에 앉았던 배우 윌리엄 울리히다.",
+          "sources": [
+            "primary",
+            "film",
+            "press"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "명함을 건넨 쪽의 시간",
+          "text": "처음엔 소년이 그 종이를 얼마나 오래 간직했을지 궁금했다. 두 편의 시간을 나란히 놓고 보니 이번엔 전시장 직원 쪽이 궁금해진다. 그날 퇴근해서 집에 가는 길에, 스무 해 뒤에 다시 오겠다는 손님 얘기를 누구에게 들려줬을까.",
+          "sources": [
+            "press",
+            "primary"
+          ]
+        }
+      ],
+      "references": {
+        "primary": {
+          "label": "포르쉐 뉴스룸 · 윌리엄의 약속",
+          "url": "https://newsroom.porsche.com/en/2026/company/porsche-business-card-commercial-20-years-later-44009.html"
+        },
+        "film": {
+          "label": "포르쉐 · 단편 영화 전편",
+          "url": "https://www.youtube.com/watch?v=k32v3O0Jt-c"
+        },
+        "press": {
+          "label": "모터원 · 2004년 광고와 후속편",
+          "url": "https://www.motor1.com/news/819523/porsche-911-commercial-william/"
+        }
+      },
+      "announcement_date": "2026-12-15",
+      "article_page": true
+    },
+    {
       "id": "corvette-quarter-mile-paradox",
       "title": "더 빠르게 통과한 콜벳이 늦었다",
       "summary": "파란 그랜드 스포츠와 회색 Z06가 등을 맞댔다. 두 콜벳의 직선 가속 시험에서 결승선을 더 빠른 속도로 지난 차는 0.1초 늦게 도착했다.",
