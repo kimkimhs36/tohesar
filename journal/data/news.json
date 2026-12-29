@@ -1,8 +1,75 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-28",
+  "verified_at": "2026-12-29",
   "mode": "curated-snapshot",
   "items": [
+    {
+      "id": "diablo-gt-lake-orta",
+      "title": "열 살에 그린 주황색 디아블로",
+      "summary": "먼지가 유리창을 덮고 지붕 위 흡기구까지 올라왔다. 이탈리아 산마을의 차고 앞에 선 디아블로 GT를 발견한 사람은 이 색을 종이 위에 먼저 그려 본 적이 있다.",
+      "manufacturer": "Lamborghini",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "J4_xLl1O7WA",
+        "caption": "람보르기니 디아블로 GT · 레오폴트 슈바르츠푸르트너 · 영상 Hangar11",
+        "links": [
+          {
+            "label": "모터원 보도 보기",
+            "url": "https://www.motor1.com/news/820122/lamborghini-diablo-gt-barn-find/"
+          }
+        ]
+      },
+      "image_usage": "레오폴트 슈바르츠푸르트너의 유튜브 원본 영상 미리보기. 제작 Hangar11. 복제나 편집 없이 연결.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-29",
+      "registered_at": "2026-12-29",
+      "verified_at": "2026-12-29",
+      "verification": "발견자의 원본 영상 설명과 모터원 보도를 대조하고 발견 시점과 영상 공개일을 구분했다.",
+      "source": "Leopold Schwarzfurtner",
+      "source_title": "Long Lost Lamborghini Diablo GT found in an Italian Mountain Village - Barn Find",
+      "url": "https://youtu.be/J4_xLl1O7WA",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "열 살 때 고른 색",
+          "text": "오랫동안 차고에 잠든 자동차를 찾아다니는 레오폴트 슈바르츠푸르트너가 12월 23일 영상 한 편을 공개했다. 그는 열 살 때 람보르기니 디아블로 GT를 그렸다고 회상한다. 단 80대만 만들어진 차다. 그가 이탈리아 북부 오르타 호수 근처에서 만난 한 대는 어린 시절 그림에 칠했던 색과 똑같은 주황색이었다.",
+          "sources": [
+            "film",
+            "press"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "마지막 주행이 될 줄 모르고",
+          "text": "28일 모터원이 전한 발견 시점은 영상 공개보다 약 2년 앞선 2024년 말이다. 호수가 내려다보이는 산마을 마돈나 델 사소의 작은 차고에 디아블로가 들어간 지 이미 20년이 넘었다. 모터원에 따르면 고장 때문에 세워 둔 차도 아니었다. 어느 날 운전을 마치고 차를 넣은 뒤로 다음 외출이 없었다.",
+          "sources": [
+            "press"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "지붕에서 멈춘 빛",
+          "text": "영상 표지에서 가장 선명한 주황색은 뒷바퀴 위에 있다. 그 위로 시선을 옮기면 지붕과 유리창이 비슷한 잿빛을 띤다. 오래 쌓인 먼지가 차의 윗면만 따로 칠해 놓은 듯하다. 오늘 이 차를 다시 그린다면 주황색 연필 한 자루로는 모자라겠다.",
+          "sources": [
+            "film"
+          ]
+        }
+      ],
+      "references": {
+        "film": {
+          "label": "레오폴트 슈바르츠푸르트너 · 오르타 호수에서 찾은 디아블로 GT",
+          "url": "https://www.youtube.com/watch?v=J4_xLl1O7WA"
+        },
+        "press": {
+          "label": "모터원 · 마돈나 델 사소의 차고",
+          "url": "https://www.motor1.com/news/820122/lamborghini-diablo-gt-barn-find/"
+        }
+      },
+      "announcement_date": "2026-12-23",
+      "article_page": true
+    },
     {
       "id": "william-business-card",
       "title": "소년이 받은 명함, 22년 뒤의 포르쉐",
