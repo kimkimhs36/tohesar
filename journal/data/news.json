@@ -4,6 +4,79 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "toyota-directorscut-flower-crown",
+      "title": "꽃봉오리 안에 세단을 숨긴 〈화관〉",
+      "summary": "갈색 꽃봉오리 하나가 옆으로 누웠다. 껍질이 맞물린 자리에 가느다란 빛이 맺힌다. 토요타의 영상 공모전에 noa가 출품한 단편 〈화관〉의 표지다.",
+      "manufacturer": "Toyota",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "tWgMzZkCUBU",
+        "caption": "noa 〈花冠〉 · 토요타 디렉터스컷 제5회 출품작",
+        "links": [
+          {
+            "label": "제작 자료 보기",
+            "url": "https://toyota.jp/toyotadirectorscut/toyotadesignway/"
+          }
+        ]
+      },
+      "image_usage": "토요타 디렉터스컷 공식 채널의 noa 출품작 미리보기. 복제나 편집 없이 원본에 연결.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-29",
+      "registered_at": "2026-12-29",
+      "verified_at": "2026-12-29",
+      "verification": "공식 출품작 정보와 공모 요강, 모터원 보도를 대조했다. 공개일은 일본 현지 기준이다.",
+      "source": "TOYOTA DIRECTORSCUT",
+      "source_title": "【TOYOTA DIRECTORSCUT 第5弾 トヨタデザインウェイ篇】#29 noa 「花冠」",
+      "url": "https://youtu.be/tWgMzZkCUBU",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "356개의 재료, 60초의 시간",
+          "text": "토요타가 12월 23일 디렉터스컷 공식 채널에 공개한 29번 출품작의 제목은 〈화관〉이다. 다섯 번째 공모전의 주제는 ‘토요타 디자인 웨이’. 토요타는 자동차를 디자인하는 과정에서 나온 모형과 컴퓨터 그래픽, 인터뷰 등을 담은 영상과 사진 356점을 참가자에게 제공했다. 한 편에 허락된 시간은 길어야 1분이었다.",
+          "sources": [
+            "film",
+            "rules"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "꽃이 열리는 40초 무렵",
+          "text": "29일 모터원이 주목한 장면은 영화가 시작되고 약 40초가 흐른 뒤에 나온다. 꽃을 닮은 구조물 사이로 흰색 세단의 3D 모델이 모습을 드러낸다. 차체와 같은 색의 지붕과 다섯 갈래 휠 등 지난해 토요타가 선보인 코롤라 콘셉트와 다른 부분이 눈에 띈다. 토요타가 공개한 이 영상은 참가자가 편집한 작품이다. 화면 속 차가 차기 코롤라의 양산 디자인인지는 확인되지 않았다.",
+          "sources": [
+            "press",
+            "film"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "그림자가 먼저 그린 차",
+          "text": "표지로 돌아와 갈색 물체의 윗선을 따라가 본다. 왼쪽에서 완만하게 올라가다가 오른쪽 끝에서 급하게 떨어진다. 아래쪽의 긴 그림자를 도로 삼아 보니 어느새 지붕과 뒷유리가 보인다. 흰 세단을 한 번 보고 나면 처음의 꽃봉오리를 다시 꽃으로만 보기가 어렵다.",
+          "sources": [
+            "film",
+            "press"
+          ]
+        }
+      ],
+      "references": {
+        "film": {
+          "label": "토요타 디렉터스컷 · noa의 〈花冠〉",
+          "url": "https://www.youtube.com/watch?v=tWgMzZkCUBU"
+        },
+        "rules": {
+          "label": "토요타 디자인 웨이 · 제공 자료와 제작 규칙",
+          "url": "https://toyota.jp/toyotadirectorscut/toyotadesignway/"
+        },
+        "press": {
+          "label": "모터원 · 〈화관〉의 40초 지점",
+          "url": "https://www.motor1.com/news/820255/toyota-corolla-contest-video-reveal/"
+        }
+      },
+      "announcement_date": "2026-12-23",
+      "article_page": true
+    },
+    {
       "id": "sadairs-spear-stig-lap",
       "title": "발키리를 0.8초 앞선 코닉세그",
       "summary": "검은 차체 위로 솟은 뒷날개가 두 개의 붉은 후미등을 한꺼번에 덮을 만큼 넓다. 이 날개를 단 사다이스 스피어가 탑기어 트랙을 한 바퀴 도는 데 걸린 시간은 68.8초였다.",
