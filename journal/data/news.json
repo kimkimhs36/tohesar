@@ -4,6 +4,74 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "ferrari-eighty-mark",
+      "title": "페라리의 말 옆에 선 숫자 80",
+      "summary": "검은 바탕 위에 흰 말 한 마리가 앞발을 들었다. 바로 옆에는 모서리만 둥글게 깎은 두 숫자가 나란히 놓였다. 페라리가 공개한 80주년 엠블럼이다.",
+      "manufacturer": "Ferrari",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "VKielbFVgBE",
+        "caption": "페라리 80주년 기념 엠블럼 · 페라리 공식 영상",
+        "links": [
+          {
+            "label": "모터원 보도 보기",
+            "url": "https://www.motor1.com/news/819524/ferrari-80th-anniversary-emblem-trademark/"
+          }
+        ]
+      },
+      "image_usage": "페라리 공식 유튜브 영상 미리보기. 복제나 편집 없이 원본에 연결.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-29",
+      "registered_at": "2026-12-29",
+      "verified_at": "2026-12-29",
+      "verification": "공식 영상의 공개일과 엠블럼, 모터원 보도를 대조하고 2027년 기념 시점과 구분했다.",
+      "source": "Ferrari",
+      "source_title": "Ferrari's 80th anniversary: a new emblem",
+      "url": "https://youtu.be/VKielbFVgBE",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "마지막에 남는 두 자리",
+          "text": "페라리가 12월 17일 공개한 영상은 2027년에 맞는 80주년의 첫인사다. 21일 모터원이 짚은 영상 속 주인공만 해도 슈퍼카 F80과 포뮬러 원 경주차 SF-26, 르망을 달린 499P에 이른다. 화면은 바다 위 요트 하이퍼세일과 옷으로도 옮겨 간다. 마지막에 숫자 80 아래로 작은 글씨가 붙는다. SINCE 1947.",
+          "sources": [
+            "film",
+            "press"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "어느 차에 붙을까",
+          "text": "페라리는 이번 기념 엠블럼에 레이싱과 스포츠카, 라이프스타일 세 분야에서 일하는 사람들의 헌신을 함께 담았다고 설명했다. 모터원에 따르면 이번 영상에서 이 표식을 달고 나올 구체적인 차종이나 제품은 공개되지 않았다.",
+          "sources": [
+            "film",
+            "press"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "두 숫자 사이의 틈",
+          "text": "숫자 안쪽의 검은 공간을 들여다본다. 길고 납작한 창 두 개를 포개면 8이 되고, 그 사이의 흰 가로획을 지우면 옆에 있는 0에 가까워진다. 이렇게 반듯한 숫자 곁에 두고 보니 말의 갈기와 꼬리 끝이 유난히 잘 보인다. 이 작은 그림 안에서 바람이 부는 곳은 왼쪽뿐이다.",
+          "sources": [
+            "film"
+          ]
+        }
+      ],
+      "references": {
+        "film": {
+          "label": "페라리 · 80주년 엠블럼 공개 영상",
+          "url": "https://www.youtube.com/watch?v=VKielbFVgBE"
+        },
+        "press": {
+          "label": "모터원 · 80주년 기념 영상과 엠블럼",
+          "url": "https://www.motor1.com/news/819524/ferrari-80th-anniversary-emblem-trademark/"
+        }
+      },
+      "announcement_date": "2026-12-17",
+      "article_page": true
+    },
+    {
       "id": "diablo-gt-lake-orta",
       "title": "열 살에 그린 주황색 디아블로",
       "summary": "먼지가 유리창을 덮고 지붕 위 흡기구까지 올라왔다. 이탈리아 산마을의 차고 앞에 선 디아블로 GT를 발견한 사람은 이 색을 종이 위에 먼저 그려 본 적이 있다.",
