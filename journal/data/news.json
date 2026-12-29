@@ -4,6 +4,74 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "sadairs-spear-stig-lap",
+      "title": "발키리를 0.8초 앞선 코닉세그",
+      "summary": "검은 차체 위로 솟은 뒷날개가 두 개의 붉은 후미등을 한꺼번에 덮을 만큼 넓다. 이 날개를 단 사다이스 스피어가 탑기어 트랙을 한 바퀴 도는 데 걸린 시간은 68.8초였다.",
+      "manufacturer": "Koenigsegg",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "mqNfx6RLjfY",
+        "caption": "코닉세그 사다이스 스피어 · 탑기어 테스트 트랙",
+        "links": [
+          {
+            "label": "모터원 보도 보기",
+            "url": "https://www.motor1.com/news/820291/koenigsegg-sadairs-spear-lap-record/"
+          }
+        ]
+      },
+      "image_usage": "탑기어 공식 유튜브 영상 미리보기. 복제나 편집 없이 원본에 연결.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-29",
+      "registered_at": "2026-12-29",
+      "verified_at": "2026-12-29",
+      "verification": "탑기어의 영상 설명과 모터원 보도를 대조했다. 영상 공개일은 한국 시각 기준이며 기록 차량은 시제차다.",
+      "source": "Top Gear",
+      "source_title": "New 1603bhp Koenigsegg Sadair’s Spear vs Top Gear Test Track! | 4K",
+      "url": "https://youtu.be/mqNfx6RLjfY",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "발키리보다 0.8초 먼저",
+          "text": "탑기어가 한국 시각 12월 27일 공개한 영상에서 흰 헬멧을 쓴 스티그가 코닉세그 사다이스 스피어의 운전대를 잡았다. 29일 모터원이 전한 한 바퀴 기록은 1분 08초 8. 탑기어 테스트 트랙에서 도로 주행이 가능한 양산차 부문 종전 기록을 갖고 있던 애스턴마틴 발키리의 1분 09초 6을 0.8초 단축했다.",
+          "sources": [
+            "film",
+            "press"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "스티그가 탄 건 시제차였다",
+          "text": "모터원에 따르면 현장에는 고객 인도 사양의 차와 최종 사양을 반영한 시제차가 함께 있었다. 스티그가 기록을 낸 쪽은 시제차였다. 탑기어는 예스코를 바탕으로 만든 이 차에 미쉐린 컵 2 R 타이어를 끼웠다고 설명했다. 이날 최고 속도가 나온 곳은 해머헤드 코너 직전이었다. 시속 163마일, 약 262km에 닿은 뒤 곧바로 속도를 줄여야 했다.",
+          "sources": [
+            "press",
+            "film"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "날개 아래로 보이는 하늘",
+          "text": "영상 표지에서 왼쪽 사이드미러부터 지붕을 따라 손가락을 움직여 본다. 선이 뒤쪽으로 낮아지려는 순간 커다란 날개에 가려진다. 그 아래로 파란 하늘이 한 줄 보인다. 날개의 크기보다 저 가느다란 틈 덕에 차체가 바닥에 얼마나 납작하게 붙어 있는지 실감이 난다.",
+          "sources": [
+            "film"
+          ]
+        }
+      ],
+      "references": {
+        "film": {
+          "label": "탑기어 · 스티그의 사다이스 스피어 주행 영상",
+          "url": "https://www.youtube.com/watch?v=mqNfx6RLjfY"
+        },
+        "press": {
+          "label": "모터원 · 랩타임과 시험차 사양",
+          "url": "https://www.motor1.com/news/820291/koenigsegg-sadairs-spear-lap-record/"
+        }
+      },
+      "announcement_date": "2026-12-27",
+      "article_page": true
+    },
+    {
       "id": "ferrari-eighty-mark",
       "title": "페라리의 말 옆에 선 숫자 80",
       "summary": "검은 바탕 위에 흰 말 한 마리가 앞발을 들었다. 바로 옆에는 모서리만 둥글게 깎은 두 숫자가 나란히 놓였다. 페라리가 공개한 80주년 엠블럼이다.",
