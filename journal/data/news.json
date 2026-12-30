@@ -4,6 +4,83 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "balocco-first-metres",
+      "title": "알파 로메오를 알아보는 첫 몇 미터",
+      "summary": "붉은 토날레 옆으로 흰 줄리아 콰드리폴리오가 바짝 붙었다. 키도 무게중심도 다른 두 차를 몰며 같은 알파 로메오를 느끼게 하려면 어디서부터 손을 봐야 할까.",
+      "manufacturer": "Alfa Romeo",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "JdzFwnlZWCc",
+        "caption": "발로코의 토날레와 줄리아 콰드리폴리오 · 모터원 이탈리아",
+        "links": [
+          {
+            "label": "코스 보기",
+            "url": "https://www.baloccoprovingground.com/en-us/Pages/Track/Alfa-Romeo-Track.aspx"
+          }
+        ]
+      },
+      "image_usage": "모터원 이탈리아 공식 유튜브 미리보기. 복제나 편집 없이 원본에 연결.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-30",
+      "registered_at": "2026-12-30",
+      "verified_at": "2026-12-30",
+      "verification": "영상 원본과 영문 인터뷰, 발로코 공식 코스 안내와 아우토의 과거 취재를 대조했다.",
+      "source": "Motor1 Italia",
+      "source_title": "In PISTA con il COLLAUDATORE ALFA ROMEO | Lo sviluppo dalla Giulia Quadrifoglio alla Tonale",
+      "url": "https://youtu.be/JdzFwnlZWCc",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "출발하고 몇 미터 안에",
+          "text": "모터원 이탈리아가 12월 17일 공개한 자동차 제작 다큐멘터리의 마지막 편은 발로코 시험장으로 향한다. 22일 영문판에 실린 인터뷰에서 주행 특성을 검증하는 도메니코 바냐스코는 운전자가 출발하고 몇 미터 안에 편안함을 느끼면 일이 잘된 것이라고 설명했다. 그가 꼽은 기준은 운전대를 돌릴 때 손에 전해지는 감각과 차체의 안정감, 그리고 운전의 즐거움이다.",
+          "sources": [
+            "film",
+            "press"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "한 바퀴 안에 몬차와 잔트보르트",
+          "text": "발로코의 알파 로메오 코스에는 이탈리아 몬차의 첫 번째 레스모 코너와 네덜란드 잔트보르트의 후겐홀츠 코너를 본뜬 구간이 있다. 서로 다른 시대의 차도 이곳에서 만난다. 2022년 이탈리아 자동차 매체 아우토는 1965년형 GTA와 2021년형 GTAm을 발로코에서 함께 달려 봤다.",
+          "sources": [
+            "track",
+            "archive"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "주차장을 나서는 속도",
+          "text": "유명한 서킷의 코너를 골라 옮겨 놓은 곳에서 일하는 사람이 정작 처음 몇 미터를 이야기한다. 그 정도 거리라면 우리에게도 익숙하다. 주차 칸에서 빠져나오며 왼손으로 운전대를 감았다가 손바닥을 살짝 펴는 순간. 바퀴가 제자리로 돌아오며 손금을 스치는 속도가 차마다 조금씩 다르다.",
+          "sources": [
+            "press",
+            "track"
+          ]
+        }
+      ],
+      "references": {
+        "film": {
+          "label": "모터원 이탈리아 · 알파 로메오 시험 주행 동행기",
+          "url": "https://www.youtube.com/watch?v=JdzFwnlZWCc"
+        },
+        "press": {
+          "label": "모터원 · 도메니코 바냐스코 인터뷰",
+          "url": "https://www.motor1.com/news/819403/alfa-romeo-production-italy-balocco-development/"
+        },
+        "track": {
+          "label": "발로코 시험장 · 알파 로메오 코스 안내",
+          "url": "https://www.baloccoprovingground.com/en-us/Pages/Track/Alfa-Romeo-Track.aspx"
+        },
+        "archive": {
+          "label": "아우토 · 2022년 발로코 비교 주행",
+          "url": "https://www.auto.it/news/prove/strumentali/2022/06/30-5525243/alfa_romeo_giulia_gtam_test_esclusivo_alla_pista_di_balocco"
+        }
+      },
+      "announcement_date": "2026-12-17",
+      "article_page": true
+    },
+    {
       "id": "dk-workshop-one-minute-thirty-five",
       "title": "파란 경주차가 떠 있는 정비실",
       "summary": "파란 경주차의 뒷바퀴가 흰 차의 지붕보다 높이 떠 있다. DK 엔지니어링이 올해 연말 영상의 표지로 고른 신축 정비실 풍경이다.",
