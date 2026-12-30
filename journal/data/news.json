@@ -1,8 +1,76 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-29",
+  "verified_at": "2026-12-30",
   "mode": "curated-snapshot",
   "items": [
+    {
+      "id": "mustang-gtd-four-horsepower",
+      "title": "머스탱 GTD에 모자랐던 4마력",
+      "summary": "짙은 녹색 쿠페 위로 G1100R이라는 이름이 떠 있다. 이름에 새긴 1,100마력을 눈앞에 두고 이 머스탱은 한 번 더 동력계 위에서 뒷바퀴를 굴렸다.",
+      "manufacturer": "Ford",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "QT5_cAcKs6M",
+        "caption": "포드 머스탱 GTD · 팜비치 다이노 G1100R",
+        "links": [
+          {
+            "label": "모터원 보도 보기",
+            "url": "https://www.motor1.com/news/820357/tuned-mustang-gtd-1111-horsepower/"
+          }
+        ]
+      },
+      "image_usage": "팜비치 다이노 공식 유튜브 영상 미리보기. 복제나 편집 없이 원본에 연결.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-30",
+      "registered_at": "2026-12-30",
+      "verified_at": "2026-12-30",
+      "verification": "제작사 영상 설명과 모터원 보도를 대조하고 엔진 출력과 뒷바퀴 출력을 구분했다.",
+      "source": "Palm Beach Dyno",
+      "source_title": "We Built the World's Most Powerful Mustang GTD!",
+      "url": "https://youtu.be/QT5_cAcKs6M",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "815가 아니라 716에서 시작했다",
+          "text": "미국 플로리다의 팜비치 다이노가 한국 시각 12월 27일 공개한 영상 속 차는 고객이 맡긴 포드 머스탱 GTD다. 포드가 밝힌 815마력은 엔진의 크랭크축에서 잰 출력이다. 모터원이 29일 보도한 작업 기록을 보면, 이 차를 손보기 전 동력계에서 측정한 뒷바퀴 출력은 716마력이었다. 작업팀은 같은 뒷바퀴에서 1,100마력을 얻고 싶었다.",
+          "sources": [
+            "film",
+            "press"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "네 자리가 모두 1이 되기까지",
+          "text": "5.2리터 V8 엔진의 내부 부품은 그대로 뒀다. 기존 슈퍼차저를 가공하고 냉각과 흡배기, 연료 공급 계통을 손봤다. 모터원에 따르면 경주용 연료 MS109로 조율을 거듭했을 때 뒷바퀴에서 나온 출력은 1,063마력. 연료를 E85로 바꾸자 첫 측정에서 1,096마력이 나왔다. 목표까지 남은 건 4마력. 한 차례 더 설정을 다듬은 뒤 동력계에 찍힌 숫자는 1,111마력이었다.",
+          "sources": [
+            "press"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "사진의 가장자리",
+          "text": "표지에서 가장 먼저 눈에 들어오는 건 차보다 밝은 은색 글자다. 그 아래로 시선을 내리면 앞바퀴 뒤쪽의 검은 틈을 지나 문에 비친 하늘이 보인다. 정작 1,111마력을 받아 낸 뒷바퀴는 차체 그늘에 묻혀 윤곽만 간신히 드러난다.",
+          "sources": [
+            "film",
+            "press"
+          ]
+        }
+      ],
+      "references": {
+        "film": {
+          "label": "팜비치 다이노 · G1100R 작업 영상",
+          "url": "https://www.youtube.com/watch?v=QT5_cAcKs6M"
+        },
+        "press": {
+          "label": "모터원 · 연료별 뒷바퀴 출력 측정 결과",
+          "url": "https://www.motor1.com/news/820357/tuned-mustang-gtd-1111-horsepower/"
+        }
+      },
+      "announcement_date": "2026-12-27",
+      "article_page": true
+    },
     {
       "id": "toyota-directorscut-flower-crown",
       "title": "꽃봉오리 안에 세단을 숨긴 〈화관〉",
