@@ -4,6 +4,74 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "dk-workshop-one-minute-thirty-five",
+      "title": "파란 경주차가 떠 있는 정비실",
+      "summary": "파란 경주차의 뒷바퀴가 흰 차의 지붕보다 높이 떠 있다. DK 엔지니어링이 올해 연말 영상의 표지로 고른 신축 정비실 풍경이다.",
+      "manufacturer": "DK Engineering",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "gWaz5pvdyFI",
+        "caption": "〈The Boss 2026〉 · DK 엔지니어링 정비실",
+        "links": [
+          {
+            "label": "모터원 보도 보기",
+            "url": "https://www.motor1.com/news/819928/ferrari-enzo-manual-project-video/"
+          }
+        ]
+      },
+      "image_usage": "DK Engineering TV 공식 유튜브 미리보기. 복제나 편집 없이 원본에 연결.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-30",
+      "registered_at": "2026-12-30",
+      "verified_at": "2026-12-30",
+      "verification": "DK의 영상 설명과 모터원의 작업실 보도를 대조했다. 미확인 개조 내용은 제외했다.",
+      "source": "DK Engineering TV",
+      "source_title": "Keep Your Eyes Peeled... | DK Engineering Presents: The Boss 2026",
+      "url": "https://youtu.be/gWaz5pvdyFI",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "차를 맡기는 곳에 정비실을 들였다",
+          "text": "영국의 자동차 전문 업체 DK 엔지니어링이 12월 19일 연말 영상 〈The Boss 2026〉을 공개했다. 올해 촬영 무대는 자체 정비실을 갖춘 새 차량 보관 시설이다. 영상 제목 앞에는 짧은 당부가 붙었다. 두 눈을 크게 뜨고 보라는 뜻의 ‘Keep Your Eyes Peeled’.",
+          "sources": [
+            "film",
+            "press"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "1분 35초에 멈춰 보면",
+          "text": "12월 23일 모터원이 짚은 대목은 카메라가 작업실을 지나는 1분 35초 무렵이다. 차체 외판을 거의 다 걷어 낸 페라리 엔초가 잠깐 등장한다. 운전석을 감싸는 탄소섬유 모노코크와 그 앞뒤로 이어지는 서브프레임, 등 뒤의 6.0리터 자연흡기 V12 엔진까지 한눈에 들어온다. DK는 이 차에 어떤 작업을 하고 있는지 영상 설명에 따로 밝히지 않았다.",
+          "sources": [
+            "press",
+            "film"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "바퀴 네 개가 떠 있는 높이",
+          "text": "표지 사진 속 세 대를 바닥에 나란히 세웠다면 어땠을까. 왼쪽 흰 차의 열린 덮개와 오른쪽 흰 차의 둥근 헤드램프 사이로 파란 차의 옆모습을 온전히 보기 어려웠을 것이다. 리프트 한 대가 세 차의 높이를 절묘하게 나눴다. 작업실다운 단체사진이다.",
+          "sources": [
+            "film"
+          ]
+        }
+      ],
+      "references": {
+        "film": {
+          "label": "DK 엔지니어링 · 〈The Boss 2026〉",
+          "url": "https://www.youtube.com/watch?v=gWaz5pvdyFI"
+        },
+        "press": {
+          "label": "모터원 · 작업실 영상 속 엔초",
+          "url": "https://www.motor1.com/news/819928/ferrari-enzo-manual-project-video/"
+        }
+      },
+      "announcement_date": "2026-12-19",
+      "article_page": true
+    },
+    {
       "id": "mustang-gtd-four-horsepower",
       "title": "머스탱 GTD에 모자랐던 4마력",
       "summary": "짙은 녹색 쿠페 위로 G1100R이라는 이름이 떠 있다. 이름에 새긴 1,100마력을 눈앞에 두고 이 머스탱은 한 번 더 동력계 위에서 뒷바퀴를 굴렸다.",
