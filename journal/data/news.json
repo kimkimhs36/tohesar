@@ -4,6 +4,79 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "bmw-m3-paul-ricard",
+      "title": "직선에선 전기 M3, 한 바퀴는 M4",
+      "summary": "폴 리카르의 파란 줄무늬 위로 두 대의 BMW가 코를 맞댔다. 위장 무늬를 두른 전기 M3와 커다란 뒷날개를 단 M4 GT4 에보. 결승선을 어디에 긋느냐에 따라 먼저 들어온 차가 달랐다.",
+      "manufacturer": "BMW",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "mb7wJ0uPufQ",
+        "caption": "전기 M3 시제차와 M4 GT4 에보 · BMW M",
+        "links": [
+          {
+            "label": "계측 기록 보기",
+            "url": "https://www.bmwblog.com/2026/12/18/electric-bmw-m3-quarter-mile-time/"
+          }
+        ]
+      },
+      "image_usage": "BMW M 공식 유튜브 영상 미리보기. 복제나 편집 없이 원본에 연결.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-30",
+      "registered_at": "2026-12-30",
+      "verified_at": "2026-12-30",
+      "verification": "BMW M의 영상 설명과 모터원, BMW블로그의 계측 보도를 대조했다. 영상 공개일은 UTC 기준이다.",
+      "source": "BMW M",
+      "source_title": "BMW M Electrified - Episode 9. Challenges Special: BMW M4 GT4 vs. BMW M3.",
+      "url": "https://youtu.be/mb7wJ0uPufQ",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "402m 앞에 그은 결승선",
+          "text": "BMW M이 12월 18일 공개한 개발 영상 〈M 일렉트리파이드〉 9편에서 전기 M3 시제차가 M4 GT4 에보와 만났다. BMW블로그가 정리한 기록을 보면 정지 상태에서 출발해 약 402m를 달리는 데 M3는 9.91초, M4는 11.52초가 걸렸다. 시속 200km까지 가속한 뒤 완전히 멈추는 시험에서도 M3가 13.15초, M4가 17.88초로 두 차의 간격은 더 벌어졌다.",
+          "sources": [
+            "film",
+            "data"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "출발선으로 돌아오자",
+          "text": "프랑스 폴 리카르 서킷을 한 바퀴 도는 시험에서는 경주차가 앞섰다. 21일 모터원이 전한 M4 GT4 에보의 랩타임은 2분 5초 30. 전기 M3는 2분 7초 81로 한 바퀴에 2.51초를 더 썼다. 이번 기록은 개발 중인 M3로 이 코스에서 얻은 결과다.",
+          "sources": [
+            "press",
+            "film"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "같은 자리에 두 번 긋는 선",
+          "text": "직선에서는 결승선을 어디까지 멀리 옮기면 M4가 따라잡을까 궁금했다. 서킷에서의 답이 더 재미있다. 선을 출발한 자리에 그대로 두면 된다. 두 차가 거기까지 돌아오는 길에 굽이가 몇 개나 놓여 있는지가 그제야 눈에 들어온다.",
+          "sources": [
+            "data",
+            "press"
+          ]
+        }
+      ],
+      "references": {
+        "film": {
+          "label": "BMW M · M 일렉트리파이드 9편",
+          "url": "https://www.youtube.com/watch?v=mb7wJ0uPufQ"
+        },
+        "press": {
+          "label": "모터원 · 폴 리카르 랩타임 비교",
+          "url": "https://www.motor1.com/news/819506/bmw-m3-electric-quarter-mile/"
+        },
+        "data": {
+          "label": "BMW블로그 · 가속과 제동 기록",
+          "url": "https://www.bmwblog.com/2026/12/18/electric-bmw-m3-quarter-mile-time/"
+        }
+      },
+      "announcement_date": "2026-12-18",
+      "article_page": true
+    },
+    {
       "id": "balocco-first-metres",
       "title": "알파 로메오를 알아보는 첫 몇 미터",
       "summary": "붉은 토날레 옆으로 흰 줄리아 콰드리폴리오가 바짝 붙었다. 키도 무게중심도 다른 두 차를 몰며 같은 알파 로메오를 느끼게 하려면 어디서부터 손을 봐야 할까.",
