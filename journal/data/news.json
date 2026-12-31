@@ -4,6 +4,74 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "boxster-flight-log",
+      "title": "박스터에 비행 기록이 뜬다",
+      "summary": "은빛 박스터의 빨간 시트 두 개 사이로 작은 관제실이 들어왔다. 운전석에서 시동을 걸면 화면 속 숫자를 움직이는 건 등 뒤의 엔진이다.",
+      "manufacturer": "Porsche",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "ibIfujfqg-4",
+        "caption": "툴 오어 다이 · 조엘 존슨의 박스터. 화면 시연은 2분 54초부터.",
+        "links": [
+          {
+            "label": "더 드라이브 기사 보기",
+            "url": "https://www.thedrive.com/news/this-porsches-homemade-anime-dashboard-has-more-soul-than-any-new-car-touchscreen"
+          }
+        ]
+      },
+      "image_usage": "차주가 공개한 유튜브 영상의 원본 미리보기. 별도 복제나 편집 없이 연결.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-31",
+      "registered_at": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verification": "차주 영상의 설명과 장별 시각을 확인하고 더 드라이브 보도와 대조했다. 공개일은 미국 현지 기준이다.",
+      "source": "Tool Or Die",
+      "source_title": "I Built a Stupidly Overengineered Evangelion Screen for My $11,000 Porsche",
+      "url": "https://youtu.be/ibIfujfqg-4",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "카플레이를 달려다가",
+          "text": "조엘 존슨이 처음 원한 건 애플 카플레이였다. 1만 1천 달러에 산 포르쉐 박스터에 넣으려고 저렴한 안드로이드 오디오를 하나 샀다. 12월 30일 유튜브 채널 툴 오어 다이에 그가 공개한 결과물은 애니메이션 《신세기 에반게리온》에 나올 법한 관제 화면이다. 더 드라이브가 같은 날 소개한 이 차는 2008년식 박스터 RS 60 스파이더다.",
+          "sources": [
+            "film",
+            "press"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "7분 53초, 비행 기록",
+          "text": "존슨은 화면을 만드는 데 구글의 제미나이 네온을 썼다. 더 드라이브에 따르면 그림과 움직이는 GIF 수십 개에 직접 설명을 달아 원하는 모양을 알려 줬다. 화면에는 입체 지형도가 뜨고 엔진에서 읽어 온 값이 실시간으로 바뀐다. 영상 7분 53초부터는 그가 ‘비행 기록’이라고 이름 붙인 메뉴와 실제 차량 데이터를 볼 수 있다.",
+          "sources": [
+            "film",
+            "press"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "아직 엔진이 차갑습니다",
+          "text": "존슨은 엔진이 아직 덜 데워졌다는 걸 알려 주는 방법을 지나치게 많이 만들어 뒀다고 썼다. 그 대목에서 웃음이 났다. 거창한 관제실을 차려 놓고 아침마다 조종사가 받는 첫 지시가 눈앞에 그려져서다. 조금만 더 기다릴 것.",
+          "sources": [
+            "film"
+          ]
+        }
+      ],
+      "references": {
+        "film": {
+          "label": "툴 오어 다이 · 조엘 존슨의 박스터 제작기",
+          "url": "https://www.youtube.com/watch?v=ibIfujfqg-4"
+        },
+        "press": {
+          "label": "더 드라이브 · 앤드루 콜린스의 12월 30일 보도",
+          "url": "https://www.thedrive.com/news/this-porsches-homemade-anime-dashboard-has-more-soul-than-any-new-car-touchscreen"
+        }
+      },
+      "announcement_date": "2026-12-30",
+      "article_page": true
+    },
+    {
       "id": "model-3-second-set",
       "title": "모델 3의 주말용 바퀴 네 짝",
       "summary": "차고 바닥에 빨간 보닛이 비친다. 어둠에 가려 잘 보이지 않는 바퀴 쪽에, 테슬라가 모델 3 퍼포먼스 차주를 위해 마련한 4,950달러짜리 선택지가 있다.",
