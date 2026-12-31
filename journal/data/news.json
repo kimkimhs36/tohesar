@@ -1,8 +1,81 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-30",
+  "verified_at": "2026-12-31",
   "mode": "curated-snapshot",
   "items": [
+    {
+      "id": "onstar-cold-hands",
+      "title": "온스타에 손이 시리다고 말하면",
+      "summary": "파란 화면 한가운데 온스타 로고가 떠 있다. 그 아래에는 시작 버튼 하나. 이 화면을 지나면 운전자는 운전대 열선 버튼의 위치를 몰라도 된다.",
+      "manufacturer": "Cadillac",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "UkKt3uGSoww",
+        "caption": "온스타 AI 비서 첫 설정 화면 · 온스타 공식 영상",
+        "links": [
+          {
+            "label": "대화 예시 보기",
+            "url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2026/dec/1222-onstar-ai.html"
+          }
+        ]
+      },
+      "image_usage": "온스타 공식 유튜브 설정 영상 미리보기. 복제나 편집 없이 원본에 연결.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2026-12-31",
+      "registered_at": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verification": "GM 미국 발표의 영어 예시와 온스타 설정 영상, 모터원 보도를 대조했다.",
+      "source": "GM",
+      "source_title": "Explore OnStar AI Assistant in the 2027 LYRIQ",
+      "url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2026/dec/1222-onstar-ai.html",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "겨울 아침의 첫마디",
+          "text": "“헤이 온스타, 손이 시려.” GM이 12월 22일 미국에서 소개한 음성 비서 사용 예시다. 2027년형 캐딜락 리릭에서 운전대 열선을 켜고 싶을 때 이렇게 말해도 된다는 설명이다. 이튿날 모터원은 GM이 무선 소프트웨어 업데이트로 온스타 AI 비서를 순차 배포하고 있다고 전했다.",
+          "sources": [
+            "gm",
+            "press"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "충전기에 도착하기 전과 후",
+          "text": "충전소로 가는 길에는 지금 얼마나 더 달릴 수 있는지 물을 수 있다. 온스타는 리릭의 배터리와 충전 상태를 실시간으로 읽어 답한다. 충전기 앞에 차를 세운 뒤에는 충전구 덮개를 열어 달라고 하면 된다. GM이 공개한 대화 예시는 영어로, 한국어 지원이나 국내 도입 일정은 이번 미국 발표에 나오지 않았다.",
+          "sources": [
+            "gm",
+            "press"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "버튼에 적히지 않은 말",
+          "text": "운전대에 물결 세 줄을 그려 넣은 작은 그림을 떠올린다. 처음 타는 차라면 그 그림이 어디에 붙어 있는지부터 찾아야 한다. 옆자리에 앉은 사람에게는 그럴 일이 없다. 두 손을 비비며 춥다고 하면 된다. 이번에 GM이 고른 예문 가운데 유독 그 한마디가 귀에 남았다.",
+          "sources": [
+            "gm",
+            "film"
+          ]
+        }
+      ],
+      "references": {
+        "film": {
+          "label": "온스타 · 음성 비서 첫 설정 영상",
+          "url": "https://www.youtube.com/watch?v=UkKt3uGSoww"
+        },
+        "press": {
+          "label": "모터원 · 온스타 AI 비서의 차량 제어 기능",
+          "url": "https://www.motor1.com/news/819845/cadillac-lyriq-onstar-ai-assistant/"
+        },
+        "gm": {
+          "label": "GM 미국 뉴스룸 · 온스타에 건네는 말들",
+          "url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2026/dec/1222-onstar-ai.html"
+        }
+      },
+      "announcement_date": "2026-12-22",
+      "article_page": true
+    },
     {
       "id": "bmw-m3-paul-ricard",
       "title": "직선에선 전기 M3, 한 바퀴는 M4",
