@@ -1,8 +1,80 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-31",
+  "verified_at": "2027-01-02",
   "mode": "curated-snapshot",
   "items": [
+    {
+      "id": "slate-shoebox",
+      "title": "슬레이트는 왜 짧아 보일까",
+      "summary": "적재함 끝에 낮은 해가 걸렸다. 맥라렌 P1의 디자이너가 신발 상자에 빗댄 슬레이트의 옆모습을 따라가 봤다.",
+      "manufacturer": "Slate",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "Jb_5jonOin0",
+        "caption": "슬레이트 오토 · 사막을 달리는 슬레이트 픽업 (2026년 9월)",
+        "links": [
+          {
+            "label": "톱기어 비평 원문 보기",
+            "url": "https://www.topgear.com/car-news/opinion/hot-or-not-what-does-frank-stephenson-think-slate-auto-truck"
+          }
+        ]
+      },
+      "image_usage": "슬레이트 오토 공식 사막 주행 영상의 유튜브 미리보기. 별도 복제와 편집 없이 연결.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2027-01-02",
+      "registered_at": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "verification": "톱기어 비평 공개일과 모터원 보도를 대조하고 9월 영상은 차체를 살펴보는 자료로 구분했다.",
+      "source": "Top Gear",
+      "source_title": "Hot or not: what does Frank Stephenson think of the Slate Auto Truck?",
+      "url": "https://www.topgear.com/car-news/opinion/hot-or-not-what-does-frank-stephenson-think-slate-auto-truck",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "쟁반 위의 신발 상자",
+          "text": "맥라렌 P1을 디자인한 프랭크 스티븐슨이 12월 31일 톱기어에 실린 글에서 슬레이트 픽업의 운전석 공간을 쟁반 위에 올려놓은 신발 상자에 빗댔다. 적재함 위로 솟은 운전석이 짧고 높아 보인다는 얘기다. 그가 좋은 예로 든 초기 토요타 하이럭스는 운전석과 적재함, 두 바퀴의 자리가 단번에 그려낸 듯 어울린다.",
+          "sources": [
+            "column",
+            "press"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "문 아래 검은 띠",
+          "text": "스티븐슨은 가짜 공기 흡입구도, 문짝을 가르는 불필요한 주름도 없다는 점을 반겼다. 다만 차체 아래를 감싼 검은 보호판에는 정반대의 평가를 내렸다. 차가 땅에 낮게 붙어 보이기는커녕 옆면이 위아래로 나뉘어 한층 짧고 무거워 보인다는 것이다. 모터원도 같은 날 이 비평을 소개했다.",
+          "sources": [
+            "column",
+            "press"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "해가 걸린 자리",
+          "text": "슬레이트가 9월에 공개한 사막 주행 영상의 표지를 다시 본다. 적재함 윗선을 따라 왼쪽으로 눈을 옮기면 햇빛이 끊기는 자리에서 운전석 뒷벽이 직각으로 일어선다. 저 모서리만큼은 그대로 두고 싶다. 모눈종이에 단 세 획으로 픽업의 윤곽을 그린다면 저기서 한 번은 연필을 꺾어야 한다.",
+          "sources": [
+            "film"
+          ]
+        }
+      ],
+      "references": {
+        "film": {
+          "label": "슬레이트 오토 · 9월 23일 공개한 사막 주행 영상",
+          "url": "https://www.youtube.com/watch?v=Jb_5jonOin0"
+        },
+        "press": {
+          "label": "모터원 · 12월 31일 디자인 비평 보도",
+          "url": "https://www.motor1.com/news/820581/frank-stephenson-not-impressed-slate-truck-design/"
+        },
+        "column": {
+          "label": "톱기어 · 프랭크 스티븐슨의 슬레이트 디자인 비평",
+          "url": "https://www.topgear.com/car-news/opinion/hot-or-not-what-does-frank-stephenson-think-slate-auto-truck"
+        }
+      },
+      "announcement_date": "2026-12-31",
+      "article_page": true
+    },
     {
       "id": "boxster-flight-log",
       "title": "박스터에 비행 기록이 뜬다",
