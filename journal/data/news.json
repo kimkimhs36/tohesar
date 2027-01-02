@@ -4,6 +4,79 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "big-sky-48-hours",
+      "title": "빅 스카이, 지붕 위의 산등성이",
+      "summary": "해가 산 너머로 기울고, 짐을 지붕까지 실은 차 한 대가 눈밭에 서 있다. 빈티지 모던이 올해 100대만 만들기로 한 빅 스카이다.",
+      "manufacturer": "Vintage Modern",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "-_Hs5KEyurM",
+        "caption": "빈티지 모던 · 빅 스카이 공식 소개 영상 (2026년 12월 17일)",
+        "links": [
+          {
+            "label": "차량 사양 보기",
+            "url": "https://vintagemodern.co/big-sky/"
+          }
+        ]
+      },
+      "image_usage": "제작사 공식 유튜브 영상 미리보기를 복제나 편집 없이 연결.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2027-01-02",
+      "registered_at": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "verification": "영상 최초 공개일과 예약 보도일을 구분하고 제작사 예약 조건과 예정 인도 시기를 대조했다.",
+      "source": "Vintage Modern",
+      "source_title": "Big Sky | Vintage Modern",
+      "url": "https://vintagemodern.co/big-sky/",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "5천 달러로 확보하는 이틀",
+          "text": "지난해 12월 31일 모터원은 빈티지 모던이 빅 스카이의 예약을 받고 있다고 보도했다. 제작사가 안내한 절차에 따르면 예약금 5천 달러를 내면 일련번호가 붙은 100대 중 한 대를 48시간 동안 잡아 둔다. 그 안에 차량 가격의 절반까지 납부해야 주문이 확정된다. 첫 인도는 올해 여름으로 예정돼 있다.",
+          "sources": [
+            "order",
+            "press"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "지붕을 통째로 걷어 내면",
+          "text": "12월 17일 제작사가 공개한 영상 속 빅 스카이는 초기 포드 브롱코를 닮았다. 그 각진 차체 아래에는 2026년형 플랫폼이 깔린다. 빈티지 모던은 직접 설계한 탈착식 하드톱을 얹고 블랙 라이노 휠에 35인치 니토 트레일 그래플러 타이어를 끼웠다.",
+          "sources": [
+            "film",
+            "order",
+            "press"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "차 위에 얹힌 산등성이",
+          "text": "눈밭에 선 빅 스카이의 사진에서 지붕 위 짐의 윤곽을 따라가 본다. 검은 가방이 끝나는 자리에서 멀리 산등성이가 비슷한 높이로 이어진다. 이 차의 이름을 가장 잘 보여 주는 장면에 정작 지붕이 닫혀 있다는 게 재미있다.",
+          "sources": [
+            "film"
+          ]
+        }
+      ],
+      "references": {
+        "film": {
+          "label": "빈티지 모던 · 12월 17일 공개한 빅 스카이 영상",
+          "url": "https://www.youtube.com/watch?v=-_Hs5KEyurM"
+        },
+        "press": {
+          "label": "모터원 · 12월 31일 빅 스카이 예약 보도",
+          "url": "https://www.motor1.com/news/820549/vintage-modern-big-sky-suv/"
+        },
+        "order": {
+          "label": "빈티지 모던 · 예약 절차와 차량 사양",
+          "url": "https://vintagemodern.co/big-sky/"
+        }
+      },
+      "announcement_date": "2026-12-17",
+      "article_page": true
+    },
+    {
       "id": "gulf-mirage-14",
       "title": "걸프의 하늘색을 처음 입은 14번",
       "summary": "앞바퀴에서 코끝까지, 하늘색 차체 아래로 주황색이 비스듬히 파고든다. 걸프의 두 색이 지금처럼 밝아지던 시절의 포드 GT40이 경매에 나온다.",
