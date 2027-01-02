@@ -4,6 +4,74 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "jeep-backroads-to-moab",
+      "title": "빨간 지프, 뒷길로만 천 마일",
+      "summary": "앞유리를 보닛 위로 눕힌 빨간 지프가 모압의 바위를 오른다. 이 차를 직접 조립한 사람들이 여정에 붙인 제목은 ‘시속 40마일로 1,000마일’이다.",
+      "manufacturer": "Jeep",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "CYAa5gc96cI",
+        "caption": "디 오토피언 · 데이비드 트레이시의 모압 여정, 감독판",
+        "links": [
+          {
+            "label": "앤드루 콜린스의 관람기",
+            "url": "https://www.thedrive.com/news/david-tracy-takes-the-best-worst-jeep-road-trips-this-video-puts-you-in-the-passenger-seat"
+          }
+        ]
+      },
+      "image_usage": "디 오토피언 공식 유튜브 감독판의 원본 미리보기. 복제나 편집 없이 연결.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2027-01-02",
+      "registered_at": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "verification": "감독판 공개일과 후속 관람기 게재일을 미국 현지 기준으로 구분했다. 거리와 속도는 작품 제목에서 인용했다.",
+      "source": "The Autopian",
+      "source_title": "1,000 Miles at 40 MPH: Will the WWII Jeep Survive? (Director’s Cut)",
+      "url": "https://youtu.be/CYAa5gc96cI",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "뒷마당에서 아홉 달",
+          "text": "데이비드 트레이시와 디 오토피언 팀은 이베이에서 구한 부품으로 뒷마당에서 2차 대전 당시의 지프를 한 대 조립했다. 아홉 달이 걸렸다. 목적지는 미국 유타주 모압에서 열리는 이스터 지프 사파리. 로스앤젤레스를 떠나 모압까지 가는 동안 큰길을 피해 오로지 뒷길로 달렸다.",
+          "sources": [
+            "film",
+            "press"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "조수석에 앉아 본 사람",
+          "text": "디 오토피언은 지난해 12월 25일 그리핀 라일리가 연출한 42분 38초짜리 감독판을 공개했다. 새해 첫날 더 드라이브에 관람기를 쓴 앤드루 콜린스는 영상을 보며 트레이시와 함께 주유소에서 쪽잠을 청하던 일을 떠올렸다. 그때 둘이 미시간에서 유타까지 몰고 간 차는 바닥이 뚫린 1986년식 그랜드 왜고니어였다.",
+          "sources": [
+            "film",
+            "press"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "문 한 짝의 거리",
+          "text": "표지 사진에서 빨간 차체의 윗선을 손끝으로 따라가 본다. 보닛을 지나 운전석 앞에서 뚝 떨어진 선이 엉덩이 아래를 지나 뒷바퀴 앞에서야 다시 올라온다. 보통 차라면 문 한 짝이 차지할 자리에 길이 훤히 보인다. 시속 40마일이 꽤 빠르게 느껴질 만한 자리다.",
+          "sources": [
+            "film"
+          ]
+        }
+      ],
+      "references": {
+        "film": {
+          "label": "디 오토피언 · 그리핀 라일리의 감독판 42분 38초",
+          "url": "https://www.youtube.com/watch?v=CYAa5gc96cI"
+        },
+        "press": {
+          "label": "더 드라이브 · 앤드루 콜린스의 1월 1일 관람기",
+          "url": "https://www.thedrive.com/news/david-tracy-takes-the-best-worst-jeep-road-trips-this-video-puts-you-in-the-passenger-seat"
+        }
+      },
+      "announcement_date": "2026-12-25",
+      "article_page": true
+    },
+    {
       "id": "slate-shoebox",
       "title": "슬레이트는 왜 짧아 보일까",
       "summary": "적재함 끝에 낮은 해가 걸렸다. 맥라렌 P1의 디자이너가 신발 상자에 빗댄 슬레이트의 옆모습을 따라가 봤다.",
