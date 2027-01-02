@@ -4,6 +4,81 @@
   "mode": "curated-snapshot",
   "items": [
     {
+      "id": "gulf-mirage-14",
+      "title": "걸프의 하늘색을 처음 입은 14번",
+      "summary": "앞바퀴에서 코끝까지, 하늘색 차체 아래로 주황색이 비스듬히 파고든다. 걸프의 두 색이 지금처럼 밝아지던 시절의 포드 GT40이 경매에 나온다.",
+      "manufacturer": "Ford",
+      "topic": "culture",
+      "image": null,
+      "story_cover": {
+        "youtube": "6en5kkCUqt4",
+        "caption": "메컴 옥션스 · 키시미 경매에 출품되는 미라지 M1, 차대번호 M.10001",
+        "links": [
+          {
+            "label": "더 드라이브 보도 보기",
+            "url": "https://www.thedrive.com/news/the-first-car-to-wear-gulfs-powder-blue-and-orange-wasnt-a-porsche-now-its-up-for-auction"
+          }
+        ]
+      },
+      "image_usage": "메컴 옥션스 공식 출품 영상의 유튜브 미리보기. 별도 복제와 편집 없이 연결.",
+      "status": "published",
+      "fact_check_status": "verified",
+      "published_at": "2027-01-02",
+      "registered_at": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "verification": "메컴 출품 영상 공개일과 경매 예정일을 구분하고 차대번호와 색상 이력을 더 드라이브 보도와 대조했다.",
+      "source": "Mecum Auctions",
+      "source_title": "1967 Ford GT40 Mirage M1 // The Apex Collection // Mecum Kissimmee 2027",
+      "url": "https://youtu.be/6en5kkCUqt4",
+      "body_sections": [
+        {
+          "kind": "reporting",
+          "heading": "1월 16일, 플로리다",
+          "text": "메컴 옥션스가 지난해 12월 26일 공개한 영상 속 차는 1967년형 포드 GT40 미라지 M1이다. 차대번호는 M.10001. 메컴은 이 차가 걸프의 파우더 블루와 메리골드 오렌지를 처음 함께 입은 경주차라고 소개했다. 오는 1월 16일 미국 플로리다주 키시미 경매에 오를 예정이다.",
+          "sources": [
+            "film",
+            "press"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "관중석에서 알아볼 수 있게",
+          "text": "12월 29일 더 드라이브가 짚은 두 색의 역사는 1930년대까지 거슬러 올라간다. 당시 걸프가 후원한 차들은 지금보다 짙은 파랑과 주황을 썼다. 1960년대 후반 존 와이어의 팀이 GT40을 바탕으로 미라지 M1 세 대를 만들 무렵, 트랙에서 차를 쉽게 구별할 수 있도록 색이 한결 밝아졌다.",
+          "sources": [
+            "press"
+          ]
+        },
+        {
+          "kind": "reporting",
+          "heading": "같은 색, 다른 차",
+          "text": "이 차의 첫 르망은 짧았다. 1967년 데이비드 파이퍼와 딕 톰프슨이 번갈아 몰던 M.10001은 기계 고장으로 경기를 마치지 못했다. 이듬해와 그다음 해 르망을 연달아 제패한 걸프의 GT40은 같은 팀이 만든 다른 차였다.",
+          "sources": [
+            "press"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "사진을 작게 줄여 보면",
+          "text": "문에 적힌 14의 두 획이 뭉개질 만큼 사진을 줄여 본다. 그래도 어느 쪽이 앞인지 단번에 알 수 있다. 하늘색 덩어리 한쪽 끝에 주황색 쐐기가 박혀 있다. 먼 관중석에서 차를 찾던 눈과 작은 화면을 들여다보는 눈이 같은 데서 멈춘다.",
+          "sources": [
+            "film"
+          ]
+        }
+      ],
+      "references": {
+        "film": {
+          "label": "메컴 옥션스 · 1967년형 포드 GT40 미라지 M1 출품 영상",
+          "url": "https://www.youtube.com/watch?v=6en5kkCUqt4"
+        },
+        "press": {
+          "label": "더 드라이브 · 걸프의 두 색과 미라지 M1의 경주 이력",
+          "url": "https://www.thedrive.com/news/the-first-car-to-wear-gulfs-powder-blue-and-orange-wasnt-a-porsche-now-its-up-for-auction"
+        }
+      },
+      "announcement_date": "2026-12-26",
+      "article_page": true
+    },
+    {
       "id": "jeep-backroads-to-moab",
       "title": "빨간 지프, 뒷길로만 천 마일",
       "summary": "앞유리를 보닛 위로 눕힌 빨간 지프가 모압의 바위를 오른다. 이 차를 직접 조립한 사람들이 여정에 붙인 제목은 ‘시속 40마일로 1,000마일’이다.",
